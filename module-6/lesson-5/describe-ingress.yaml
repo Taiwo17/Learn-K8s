@@ -1,0 +1,9 @@
+Name: fleetrify-ingress
+Labels: <none>
+Namespace: ingress-lab
+Address:
+Ingress Class: traefik
+Default backend: <default>
+Rules: Host                   Path  Backends ----                   ----  -------- fleetrify.local /api   backend-service:80 (10.244.2.38:5678,10.244.1.38:5678) /      frontend-service:80 (10.244.1.39:5678,10.244.2.36:5678) admin.fleetrify.local /   admin-service:80 (10.244.2.37:5678)
+Annotations: <none>
+Events: <none>

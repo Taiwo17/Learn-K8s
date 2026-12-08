@@ -1,0 +1,4 @@
+local-message:
+  enabled: true
+  message:
+    text: "Configured by the parent chart"

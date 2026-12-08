@@ -1,0 +1,25 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  labels:
+    run: liveness-demo
+  name: liveness-demo
+  namespace: probes-lab
+spec:
+  containers:
+  - image: nginx:1.27
+    name: liveness-demo
+    resources: {}
+
+    livenessProbe:
+      httpGet:
+        path: /not-healthy
+        port: 80
+
+      periodSeconds: 5
+      failureThreshold: 3
+
+  dnsPolicy: ClusterFirst
+  restartPolicy: Always
+
+status: {}

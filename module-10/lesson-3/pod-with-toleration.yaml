@@ -1,0 +1,21 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: pod-with-toleration
+  namespace: taints-lab
+spec:
+  tolerations:
+  - key: workload
+    operator: Equal
+    value: dedicated
+    effect: NoSchedule
+  containers:
+  - name: nginx
+    image: nginx:1.27
+    resources:
+      requests:
+        cpu: 50m
+        memory: 64Mi
+      limits:
+        cpu: 200m
+        memory: 128Mi

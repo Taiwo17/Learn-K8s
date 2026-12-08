@@ -1,0 +1,13 @@
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: fleetrify-secret-reader-binding
+  namespace: secret-lab
+subjects:
+- kind: ServiceAccount
+  name: fleetrify-api
+  namespace: secret-lab
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: Role
+  name: fleetrify-secret-reader

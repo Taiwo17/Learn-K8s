@@ -1,0 +1,164 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  annotations:
+    cni.projectcalico.org/containerID: 22f972ebe8e81517dfffe826cebe614cd80be55a970e1e302dd403c74c0d0aa4
+    cni.projectcalico.org/podIP: 192.168.116.143/32
+    cni.projectcalico.org/podIPs: 192.168.116.143/32
+    kubectl.kubernetes.io/last-applied-configuration: |
+      {"apiVersion":"v1","kind":"Pod","metadata":{"annotations":{},"name":"defaulted-pod","namespace":"resource-policy-lab"},"spec":{"containers":[{"image":"nginx:1.27-alpine","name":"nginx"}]}}
+    kubernetes.io/limit-ranger: 'LimitRanger plugin set: cpu, memory request for container
+      nginx; cpu, memory limit for container nginx'
+  creationTimestamp: "2026-11-28T06:35:28Z"
+  generation: 1
+  name: defaulted-pod
+  namespace: resource-policy-lab
+  resourceVersion: "260923"
+  uid: 34efaeb4-4212-403b-8706-bcafeb105c43
+spec:
+  containers:
+  - image: nginx:1.27-alpine
+    imagePullPolicy: IfNotPresent
+    name: nginx
+    resources:
+      limits:
+        cpu: 300m
+        memory: 128Mi
+      requests:
+        cpu: 100m
+        memory: 64Mi
+    terminationMessagePath: /dev/termination-log
+    terminationMessagePolicy: File
+    volumeMounts:
+    - mountPath: /var/run/secrets/kubernetes.io/serviceaccount
+      name: kube-api-access-n8mg9
+      readOnly: true
+  dnsPolicy: ClusterFirst
+  enableServiceLinks: true
+  nodeName: network-policy-lab-control-plane
+  preemptionPolicy: PreemptLowerPriority
+  priority: 0
+  restartPolicy: Always
+  schedulerName: default-scheduler
+  securityContext: {}
+  serviceAccount: default
+  serviceAccountName: default
+  terminationGracePeriodSeconds: 30
+  tolerations:
+  - effect: NoExecute
+    key: node.kubernetes.io/not-ready
+    operator: Exists
+    tolerationSeconds: 300
+  - effect: NoExecute
+    key: node.kubernetes.io/unreachable
+    operator: Exists
+    tolerationSeconds: 300
+  volumes:
+  - name: kube-api-access-n8mg9
+    projected:
+      defaultMode: 420
+      sources:
+      - serviceAccountToken:
+          expirationSeconds: 3607
+          path: token
+      - configMap:
+          items:
+          - key: ca.crt
+            path: ca.crt
+          name: kube-root-ca.crt
+      - downwardAPI:
+          items:
+          - fieldRef:
+              apiVersion: v1
+              fieldPath: metadata.namespace
+            path: namespace
+status:
+  allocatedResources:
+    cpu: 100m
+    memory: 64Mi
+  conditions:
+  - lastProbeTime: null
+    lastTransitionTime: "2026-11-28T06:35:31Z"
+    observedGeneration: 1
+    status: "True"
+    type: PodReadyToStartContainers
+  - lastProbeTime: null
+    lastTransitionTime: "2026-11-28T06:35:28Z"
+    observedGeneration: 1
+    status: "True"
+    type: Initialized
+  - lastProbeTime: null
+    lastTransitionTime: "2026-11-28T06:35:32Z"
+    observedGeneration: 1
+    status: "True"
+    type: Ready
+  - lastProbeTime: null
+    lastTransitionTime: "2026-11-28T06:35:32Z"
+    observedGeneration: 1
+    status: "True"
+    type: ContainersReady
+  - lastProbeTime: null
+    lastTransitionTime: "2026-11-28T06:35:28Z"
+    observedGeneration: 1
+    status: "True"
+    type: PodScheduled
+  containerStatuses:
+  - allocatedResources:
+      cpu: 100m
+      memory: 64Mi
+    containerID: containerd://ca91c390b6cec539e8d52b7c117dae1a7cc8d3ae1ce2fb1fccd359fd6453168e
+    image: docker.io/library/nginx:1.27-alpine
+    imageID: docker.io/library/nginx@sha256:65645c7bb6a0661892a8b03b89d0743208a18dd2f3f17a54ef4b76fb8e2f2a10
+    lastState: {}
+    name: nginx
+    ready: true
+    resources:
+      limits:
+        cpu: 300m
+        memory: 128Mi
+      requests:
+        cpu: 100m
+        memory: 64Mi
+    restartCount: 0
+    started: true
+    state:
+      running:
+        startedAt: "2026-11-28T06:35:32Z"
+    user:
+      linux:
+        gid: 0
+        supplementalGroups:
+        - 0
+        - 1
+        - 2
+        - 3
+        - 4
+        - 6
+        - 10
+        - 11
+        - 20
+        - 26
+        - 27
+        uid: 0
+    volumeMounts:
+    - mountPath: /var/run/secrets/kubernetes.io/serviceaccount
+      name: kube-api-access-n8mg9
+      readOnly: true
+      recursiveReadOnly: Disabled
+  hostIP: 172.18.0.4
+  hostIPs:
+  - ip: 172.18.0.4
+  observedGeneration: 1
+  phase: Running
+  podIP: 192.168.116.143
+  podIPs:
+  - ip: 192.168.116.143
+  qosClass: Burstable
+  resources:
+    limits:
+      cpu: 300m
+      memory: 128Mi
+    requests:
+      cpu: 79m
+      memory: 64Mi
+  startTime: "2026-11-28T06:35:28Z"

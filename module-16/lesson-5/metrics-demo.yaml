@@ -1,0 +1,40 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: metrics-demo
+  namespace: observability-lab
+  labels:
+    app: metrics-demo
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: metrics-demo
+  template:
+    metadata:
+      labels:
+        app: metrics-demo
+    spec:
+      containers:
+        - name: metrics-demo
+          image: busybox:1.36
+          command:
+            - /bin/sh
+            - -c
+            - |
+              i=0
+              while true; do
+                i=$((i + 1))
+                echo "{\"level\":\"info\",\"app\":\"metrics-demo\",\"message\":\"request processed\",\"sequence\":${i}}"
+                if [ $((i % 5)) -eq 0 ]; then
+                  echo "{\"level\":\"error\",\"app\":\"metrics-demo\",\"message\":\"simulated upstream timeout\",\"sequence\":${i}}" >&2
+                fi
+                sleep 5
+              done
+          resources:
+            requests:
+              cpu: 10m
+              memory: 16Mi
+            limits:
+              cpu: 100m
+              memory: 64Mi

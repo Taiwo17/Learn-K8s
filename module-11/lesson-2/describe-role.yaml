@@ -1,0 +1,8 @@
+Name:         config-reader
+Labels:       <none>
+Annotations:  <none>
+PolicyRule:
+  Resources   Non-Resource URLs  Resource Names  Verbs
+  ---------   -----------------  --------------  -----
+  pods        []                 []              [get list watch]
+  configmaps  []                 [app-settings]  [get]

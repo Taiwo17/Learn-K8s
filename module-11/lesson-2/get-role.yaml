@@ -1,0 +1,28 @@
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  annotations:
+    kubectl.kubernetes.io/last-applied-configuration: |
+      {"apiVersion":"rbac.authorization.k8s.io/v1","kind":"Role","metadata":{"annotations":{},"name":"config-reader","namespace":"rbac-lab"},"rules":[{"apiGroups":[""],"resourceNames":["app-settings"],"resources":["configmaps"],"verbs":["get"]},{"apiGroups":[""],"resources":["pods"],"verbs":["get","list","watch"]}]}
+  creationTimestamp: "2026-11-29T11:26:10Z"
+  name: config-reader
+  namespace: rbac-lab
+  resourceVersion: "360541"
+  uid: 10ef7d61-1f97-42ee-88ac-d7ec08ca8e3c
+rules:
+- apiGroups:
+  - ""
+  resourceNames:
+  - app-settings
+  resources:
+  - configmaps
+  verbs:
+  - get
+- apiGroups:
+  - ""
+  resources:
+  - pods
+  verbs:
+  - get
+  - list
+  - watch

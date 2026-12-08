@@ -1,0 +1,23 @@
+apiVersion: v1
+kind: Pod
+
+metadata:
+  name: payment-api
+  namespace: development
+
+  labels:
+    app: payment-api
+    environment: development
+    tier: backend
+    team: payment
+
+  annotations:
+    description: "Payment API development workload"
+    owner: "Payments Engineering"
+
+spec:
+  containers:
+  - name: payment-api
+    image: nginx:1.27
+    ports:
+    - containerPort: 80

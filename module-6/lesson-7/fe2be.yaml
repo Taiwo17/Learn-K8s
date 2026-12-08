@@ -1,0 +1,13 @@
+Name:         allow-frontend-to-backend
+Namespace:    fleetrify
+Created on:   2026-11-24 17:25:53 +0100 WAT
+Labels:       <none>
+Annotations:  <none>
+Spec:
+  PodSelector:     app=backend
+  Allowing ingress traffic:
+    To Port: 5678/TCP
+    From:
+      PodSelector: app=frontend
+  Not affecting egress traffic
+  Policy Types: Ingress

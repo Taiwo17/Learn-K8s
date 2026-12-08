@@ -1,0 +1,153 @@
+---
+# Source: platform-web/templates/pdb.yaml
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: platform-web
+  labels:
+    helm.sh/chart: platform-web-1.0.0
+    app.kubernetes.io/name: platform-web
+    app.kubernetes.io/instance: platform-web
+    app.kubernetes.io/managed-by: Helm
+spec:
+  minAvailable: 2
+  selector:
+    matchLabels:
+      
+      app.kubernetes.io/name: platform-web
+      app.kubernetes.io/instance: platform-web
+---
+# Source: platform-web/templates/serviceaccount.yaml
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: platform-web
+  labels:
+    helm.sh/chart: platform-web-1.0.0
+    app.kubernetes.io/name: platform-web
+    app.kubernetes.io/instance: platform-web
+    app.kubernetes.io/managed-by: Helm
+automountServiceAccountToken: false
+---
+# Source: platform-web/templates/service.yaml
+apiVersion: v1
+kind: Service
+metadata:
+  name: platform-web
+  labels:
+    helm.sh/chart: platform-web-1.0.0
+    app.kubernetes.io/name: platform-web
+    app.kubernetes.io/instance: platform-web
+    app.kubernetes.io/managed-by: Helm
+spec:
+  type: ClusterIP
+  ports:
+    - port: 80
+      targetPort: http
+      protocol: TCP
+      name: http
+  selector:
+    app.kubernetes.io/name: platform-web
+    app.kubernetes.io/instance: platform-web
+---
+# Source: platform-web/templates/deployment.yaml
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: platform-web
+  labels:
+    helm.sh/chart: platform-web-1.0.0
+    app.kubernetes.io/name: platform-web
+    app.kubernetes.io/instance: platform-web
+    app.kubernetes.io/managed-by: Helm
+
+spec:
+  revisionHistoryLimit: 5
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: platform-web
+      app.kubernetes.io/instance: platform-web
+  template: 
+    metadata:
+      labels:
+        app.kubernetes.io/name: platform-web
+        app.kubernetes.io/instance: platform-web
+    spec: 
+      automountServiceAccountToken: false
+      serviceAccountName: platform-web
+      securityContext:
+        runAsGroup: 101
+        runAsNonRoot: true
+        runAsUser: 101
+        seccompProfile:
+          type: RuntimeDefault
+      containers:
+        - name: platform-web
+          image: "nginx:1.27.5"
+          imagePullPolicy: IfNotPresent
+          ports:
+            - name: http
+              containerPort: 8080
+              protocol: TCP
+          livenessProbe:
+            path: /
+            port: http
+            initialDelaySeconds: 10
+            periodSeconds: 10
+          readinessProbe:
+            path: /
+            port: http
+            initialDelaySeconds: 3
+            periodSeconds: 5
+          resources:
+            limits:
+              cpu: "1"
+              memory: 512Mi
+            requests:
+              cpu: 250m
+              memory: 256Mi
+---
+# Source: platform-web/templates/hpa.yaml
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: platform-web
+  labels:
+    helm.sh/chart: platform-web-1.0.0
+    app.kubernetes.io/name: platform-web
+    app.kubernetes.io/instance: platform-web
+    app.kubernetes.io/managed-by: Helm
+spec:
+  scaleTargetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: platform-web
+  minReplicas: 3
+  maxReplicas: 10
+  metrics:
+    - type: Resource
+      resource:
+        name: cpu
+        target:
+          type: Utilization
+          averageUtilization: 65
+---
+# Source: platform-web/templates/tests/test-connection.yaml
+apiVersion: v1
+kind: Pod
+metadata:
+  name: "platform-web-test-connection"
+  labels:
+    helm.sh/chart: platform-web-1.0.0
+    app.kubernetes.io/name: platform-web
+    app.kubernetes.io/instance: platform-web
+    app.kubernetes.io/managed-by: Helm
+  annotations:
+    "helm.sh/hook": test
+spec:
+  containers:
+    - name: wget
+      image: busybox
+      command: ['wget']
+      args: ['platform-web:80']
+  restartPolicy: Never

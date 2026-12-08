@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: fleetrify-green
+  namespace: blue-green-lab
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: fleetrify-api
+      version: green
+  template:
+    metadata:
+      labels:
+        app: fleetrify-api
+        version: green
+    spec:
+      containers:
+      - name: api
+        image: nginx:1.28
+        ports:
+        - containerPort: 80

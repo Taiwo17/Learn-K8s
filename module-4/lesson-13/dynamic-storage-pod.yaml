@@ -1,0 +1,25 @@
+apiVersion: v1
+kind: Pod
+
+metadata:
+  name: dynamic-storage-pod
+  namespace: dynamic-storage-lab
+
+spec:
+  containers:
+  - name: storage-container
+    image: busybox:1.36
+
+    command:
+    - sh
+    - -c
+    - "echo 'Dynamic provisioning works!' > /data/message.txt && sleep 3600"
+
+    volumeMounts:
+    - name: application-storage
+      mountPath: /data
+
+  volumes:
+  - name: application-storage
+    persistentVolumeClaim:
+      claimName: dynamic-storage-pvc

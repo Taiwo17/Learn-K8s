@@ -1,0 +1,206 @@
+Kubernetes Security Baseline
+2026-11-29T11:33:02+01:00
+
+Current context:
+kind-network-policy-lab
+
+Nodes:
+NAME                               STATUS   ROLES           AGE     VERSION   INTERNAL-IP   EXTERNAL-IP   OS-IMAGE                       KERNEL-VERSION                              CONTAINER-RUNTIME
+network-policy-lab-control-plane   Ready    control-plane   4d19h   v1.37.0   172.18.0.4    <none>        Debian GNU/Linux 13 (trixie)   6.18.54.1-microsoft-standard-WSL2 (amd64)   containerd://2.3.4
+
+Namespaces:
+NAME                      STATUS   AGE     LABELS
+app-config-lab            Active   2d17h   kubernetes.io/metadata.name=app-config-lab,purpose=configuration-secrets-training
+calico-system             Active   4d18h   app.kubernetes.io/component=Installation.operator.tigera.io,app.kubernetes.io/instance=default,app.kubernetes.io/managed-by=tigera-operator,app.kubernetes.io/name=calico-system,app.kubernetes.io/part-of=Calico,k8s-app=calico-system,kubernetes.io/metadata.name=calico-system,name=calico-system,pod-security.kubernetes.io/enforce-version=latest,pod-security.kubernetes.io/enforce=privileged
+config-lab                Active   4d1h    kubernetes.io/metadata.name=config-lab
+default                   Active   4d19h   kubernetes.io/metadata.name=default
+envoy-gateway-system      Active   4d17h   kubernetes.io/metadata.name=envoy-gateway-system,name=envoy-gateway-system
+external-secrets          Active   2d21h   kubernetes.io/metadata.name=external-secrets,name=external-secrets
+external-secrets-lab      Active   2d21h   kubernetes.io/metadata.name=external-secrets-lab
+fleetrify                 Active   4d18h   kubernetes.io/metadata.name=fleetrify
+kube-node-lease           Active   4d19h   kubernetes.io/metadata.name=kube-node-lease
+kube-public               Active   4d19h   kubernetes.io/metadata.name=kube-public
+kube-system               Active   4d19h   kubernetes.io/metadata.name=kube-system
+local-path-storage        Active   4d19h   kubernetes.io/metadata.name=local-path-storage
+resource-internals-lab    Active   41h     kubernetes.io/metadata.name=resource-internals-lab
+resource-lab              Active   41h     kubernetes.io/metadata.name=resource-lab
+resource-management-lab   Active   23h     kubernetes.io/metadata.name=resource-management-lab
+scheduler-lab             Active   21h     kubernetes.io/metadata.name=scheduler-lab
+secret-lab                Active   2d22h   kubernetes.io/metadata.name=secret-lab
+stateful-lab              Active   2d11h   kubernetes.io/metadata.name=stateful-lab
+storage-lab               Active   2d13h   kubernetes.io/metadata.name=storage-lab
+storage-ops-lab           Active   42h     kubernetes.io/metadata.name=storage-ops-lab
+tigera-operator           Active   4d19h   kubernetes.io/metadata.name=tigera-operator,name=tigera-operator,pod-security.kubernetes.io/enforce=privileged
+
+ServiceAccounts:
+NAMESPACE                 NAME                                                  AGE
+app-config-lab            default                                               2d17h
+calico-system             calico-cni-plugin                                     4d18h
+calico-system             calico-kube-controllers                               4d18h
+calico-system             calico-node                                           4d18h
+calico-system             calico-typha                                          4d18h
+calico-system             csi-node-driver                                       4d18h
+calico-system             default                                               4d18h
+config-lab                default                                               4d1h
+default                   backend                                               4d3h
+default                   default                                               4d19h
+envoy-gateway-system      default                                               4d17h
+envoy-gateway-system      eg-gateway-helm-certgen                               4d17h
+envoy-gateway-system      envoy-default-eg-e41e7b31                             4d3h
+envoy-gateway-system      envoy-gateway                                         4d17h
+external-secrets-lab      default                                               2d21h
+external-secrets          default                                               2d21h
+external-secrets          external-secrets                                      2d21h
+external-secrets          external-secrets-cert-controller                      2d21h
+external-secrets          external-secrets-webhook                              2d21h
+fleetrify                 default                                               4d18h
+kube-node-lease           default                                               4d19h
+kube-public               default                                               4d19h
+kube-system               attachdetach-controller                               4d19h
+kube-system               bootstrap-signer                                      4d19h
+kube-system               certificate-controller                                4d19h
+kube-system               clusterrole-aggregation-controller                    4d19h
+kube-system               coredns                                               4d19h
+kube-system               cronjob-controller                                    4d19h
+kube-system               daemon-set-controller                                 4d19h
+kube-system               default                                               4d19h
+kube-system               deployment-controller                                 4d19h
+kube-system               device-taint-eviction-controller                      4d19h
+kube-system               disruption-controller                                 4d19h
+kube-system               endpoint-controller                                   4d19h
+kube-system               endpointslice-controller                              4d19h
+kube-system               endpointslicemirroring-controller                     4d19h
+kube-system               ephemeral-volume-controller                           4d19h
+kube-system               expand-controller                                     4d19h
+kube-system               generic-garbage-collector                             4d19h
+kube-system               horizontal-pod-autoscaler                             4d19h
+kube-system               job-controller                                        4d19h
+kube-system               kube-apiserver-serving-clustertrustbundle-publisher   4d19h
+kube-system               kube-proxy                                            4d19h
+kube-system               legacy-service-account-token-cleaner                  4d19h
+kube-system               metrics-server                                        40h
+kube-system               namespace-controller                                  4d19h
+kube-system               node-controller                                       4d19h
+kube-system               persistent-volume-binder                              4d19h
+kube-system               pod-garbage-collector                                 4d19h
+kube-system               podcertificaterequestcleaner                          4d19h
+kube-system               pv-protection-controller                              4d19h
+kube-system               pvc-protection-controller                             4d19h
+kube-system               replicaset-controller                                 4d19h
+kube-system               replication-controller                                4d19h
+kube-system               resource-claim-controller                             4d19h
+kube-system               resourcequota-controller                              4d19h
+kube-system               root-ca-cert-publisher                                4d19h
+kube-system               service-account-controller                            4d19h
+kube-system               service-cidrs-controller                              4d19h
+kube-system               snapshot-controller                                   42h
+kube-system               statefulset-controller                                4d19h
+kube-system               storage-version-migrator-controller                   4d19h
+kube-system               token-cleaner                                         4d19h
+kube-system               ttl-after-finished-controller                         4d19h
+kube-system               ttl-controller                                        4d19h
+kube-system               validatingadmissionpolicy-status-controller           4d19h
+kube-system               volumeattributesclass-protection-controller           4d19h
+kube-system               vpa-admission-controller                              23h
+kube-system               vpa-recommender                                       23h
+kube-system               vpa-updater                                           23h
+local-path-storage        default                                               4d19h
+local-path-storage        local-path-provisioner-service-account                4d19h
+resource-internals-lab    default                                               41h
+resource-lab              default                                               41h
+resource-management-lab   default                                               23h
+scheduler-lab             default                                               21h
+secret-lab                default                                               2d22h
+secret-lab                fleetrify-api                                         2d22h
+stateful-lab              default                                               2d11h
+storage-lab               default                                               2d13h
+storage-ops-lab           default                                               42h
+tigera-operator           default                                               4d19h
+tigera-operator           tigera-operator                                       4d19h
+
+ClusterRoleBindings:
+NAME                                                                    ROLE                                                                                AGE
+calico-cni-plugin                                                       ClusterRole/calico-cni-plugin                                                       4d18h
+calico-kube-controllers                                                 ClusterRole/calico-kube-controllers                                                 4d18h
+calico-node                                                             ClusterRole/calico-node                                                             4d18h
+calico-typha                                                            ClusterRole/calico-typha                                                            4d18h
+cluster-admin                                                           ClusterRole/cluster-admin                                                           4d19h
+eg-gateway-helm-certgen:envoy-gateway-system                            ClusterRole/eg-gateway-helm-certgen:envoy-gateway-system                            4d17h
+eg-gateway-helm-envoy-gateway-rolebinding                               ClusterRole/eg-gateway-helm-envoy-gateway-role                                      4d17h
+external-secrets-cert-controller                                        ClusterRole/external-secrets-cert-controller                                        2d21h
+external-secrets-controller                                             ClusterRole/external-secrets-controller                                             2d21h
+kubeadm:apiserver-kubelet-client                                        ClusterRole/system:kubelet-api-admin                                                4d19h
+kubeadm:cluster-admins                                                  ClusterRole/cluster-admin                                                           4d19h
+kubeadm:get-nodes                                                       ClusterRole/kubeadm:get-nodes                                                       4d19h
+kubeadm:kubelet-bootstrap                                               ClusterRole/system:node-bootstrapper                                                4d19h
+kubeadm:node-autoapprove-bootstrap                                      ClusterRole/system:certificates.k8s.io:certificatesigningrequests:nodeclient        4d19h
+kubeadm:node-autoapprove-certificate-rotation                           ClusterRole/system:certificates.k8s.io:certificatesigningrequests:selfnodeclient    4d19h
+kubeadm:node-proxier                                                    ClusterRole/system:node-proxier                                                     4d19h
+local-path-provisioner-bind                                             ClusterRole/local-path-provisioner-role                                             4d19h
+metrics-server:system:auth-delegator                                    ClusterRole/system:auth-delegator                                                   40h
+snapshot-controller-role                                                ClusterRole/snapshot-controller-runner                                              42h
+system:basic-user                                                       ClusterRole/system:basic-user                                                       4d19h
+system:cluster-trust-bundle-discovery                                   ClusterRole/system:cluster-trust-bundle-discovery                                   4d19h
+system:controller:attachdetach-controller                               ClusterRole/system:controller:attachdetach-controller                               4d19h
+system:controller:certificate-controller                                ClusterRole/system:controller:certificate-controller                                4d19h
+system:controller:clusterrole-aggregation-controller                    ClusterRole/system:controller:clusterrole-aggregation-controller                    4d19h
+system:controller:cronjob-controller                                    ClusterRole/system:controller:cronjob-controller                                    4d19h
+system:controller:daemon-set-controller                                 ClusterRole/system:controller:daemon-set-controller                                 4d19h
+system:controller:deployment-controller                                 ClusterRole/system:controller:deployment-controller                                 4d19h
+system:controller:device-taint-eviction-controller                      ClusterRole/system:controller:device-taint-eviction-controller                      4d19h
+system:controller:disruption-controller                                 ClusterRole/system:controller:disruption-controller                                 4d19h
+system:controller:endpoint-controller                                   ClusterRole/system:controller:endpoint-controller                                   4d19h
+system:controller:endpointslice-controller                              ClusterRole/system:controller:endpointslice-controller                              4d19h
+system:controller:endpointslicemirroring-controller                     ClusterRole/system:controller:endpointslicemirroring-controller                     4d19h
+system:controller:ephemeral-volume-controller                           ClusterRole/system:controller:ephemeral-volume-controller                           4d19h
+system:controller:expand-controller                                     ClusterRole/system:controller:expand-controller                                     4d19h
+system:controller:generic-garbage-collector                             ClusterRole/system:controller:generic-garbage-collector                             4d19h
+system:controller:horizontal-pod-autoscaler                             ClusterRole/system:controller:horizontal-pod-autoscaler                             4d19h
+system:controller:job-controller                                        ClusterRole/system:controller:job-controller                                        4d19h
+system:controller:kube-apiserver-serving-clustertrustbundle-publisher   ClusterRole/system:controller:kube-apiserver-serving-clustertrustbundle-publisher   4d19h
+system:controller:legacy-service-account-token-cleaner                  ClusterRole/system:controller:legacy-service-account-token-cleaner                  4d19h
+system:controller:namespace-controller                                  ClusterRole/system:controller:namespace-controller                                  4d19h
+system:controller:node-controller                                       ClusterRole/system:controller:node-controller                                       4d19h
+system:controller:persistent-volume-binder                              ClusterRole/system:controller:persistent-volume-binder                              4d19h
+system:controller:pod-garbage-collector                                 ClusterRole/system:controller:pod-garbage-collector                                 4d19h
+system:controller:podcertificaterequestcleaner                          ClusterRole/system:controller:podcertificaterequestcleaner                          4d19h
+system:controller:pv-protection-controller                              ClusterRole/system:controller:pv-protection-controller                              4d19h
+system:controller:pvc-protection-controller                             ClusterRole/system:controller:pvc-protection-controller                             4d19h
+system:controller:replicaset-controller                                 ClusterRole/system:controller:replicaset-controller                                 4d19h
+system:controller:replication-controller                                ClusterRole/system:controller:replication-controller                                4d19h
+system:controller:resource-claim-controller                             ClusterRole/system:controller:resource-claim-controller                             4d19h
+system:controller:resourcequota-controller                              ClusterRole/system:controller:resourcequota-controller                              4d19h
+system:controller:root-ca-cert-publisher                                ClusterRole/system:controller:root-ca-cert-publisher                                4d19h
+system:controller:route-controller                                      ClusterRole/system:controller:route-controller                                      4d19h
+system:controller:selinux-warning-controller                            ClusterRole/system:controller:selinux-warning-controller                            4d19h
+system:controller:service-account-controller                            ClusterRole/system:controller:service-account-controller                            4d19h
+system:controller:service-cidrs-controller                              ClusterRole/system:controller:service-cidrs-controller                              4d19h
+system:controller:service-controller                                    ClusterRole/system:controller:service-controller                                    4d19h
+system:controller:statefulset-controller                                ClusterRole/system:controller:statefulset-controller                                4d19h
+system:controller:storage-version-migrator-controller                   ClusterRole/system:controller:storage-version-migrator-controller                   4d19h
+system:controller:ttl-after-finished-controller                         ClusterRole/system:controller:ttl-after-finished-controller                         4d19h
+system:controller:ttl-controller                                        ClusterRole/system:controller:ttl-controller                                        4d19h
+system:controller:validatingadmissionpolicy-status-controller           ClusterRole/system:controller:validatingadmissionpolicy-status-controller           4d19h
+system:controller:volumeattributesclass-protection-controller           ClusterRole/system:controller:volumeattributesclass-protection-controller           4d19h
+system:coredns                                                          ClusterRole/system:coredns                                                          4d19h
+system:discovery                                                        ClusterRole/system:discovery                                                        4d19h
+system:kube-controller-manager                                          ClusterRole/system:kube-controller-manager                                          4d19h
+system:kube-dns                                                         ClusterRole/system:kube-dns                                                         4d19h
+system:kube-scheduler                                                   ClusterRole/system:kube-scheduler                                                   4d19h
+system:metrics-reader                                                   ClusterRole/system:metrics-reader                                                   23h
+system:metrics-server                                                   ClusterRole/system:metrics-server                                                   40h
+system:monitoring                                                       ClusterRole/system:monitoring                                                       4d19h
+system:node                                                             ClusterRole/system:node                                                             4d19h
+system:node-proxier                                                     ClusterRole/system:node-proxier                                                     4d19h
+system:public-info-viewer                                               ClusterRole/system:public-info-viewer                                               4d19h
+system:service-account-issuer-discovery                                 ClusterRole/system:service-account-issuer-discovery                                 4d19h
+system:volume-scheduler                                                 ClusterRole/system:volume-scheduler                                                 4d19h
+system:vpa-actor                                                        ClusterRole/system:vpa-actor                                                        23h
+system:vpa-admission-controller                                         ClusterRole/system:vpa-admission-controller                                         23h
+system:vpa-checkpoint-actor                                             ClusterRole/system:vpa-checkpoint-actor                                             23h
+system:vpa-evictioner-binding                                           ClusterRole/system:evictioner                                                       23h
+system:vpa-status-actor                                                 ClusterRole/system:vpa-status-actor                                                 23h
+system:vpa-status-reader-binding                                        ClusterRole/system:vpa-status-reader                                                23h
+system:vpa-target-reader-binding                                        ClusterRole/system:vpa-target-reader                                                23h
+system:vpa-updater-in-place-binding                                     ClusterRole/system:vpa-updater-in-place                                             23h
+tigera-operator                                                         ClusterRole/tigera-operator                                                         4d19h

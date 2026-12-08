@@ -1,0 +1,25 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: database
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: database
+      role: server
+  template:
+    metadata:
+      labels:
+        app: database
+        role: server
+    spec:
+      containers:
+      - name: database
+        image: hashicorp/http-echo:1.0.0
+        args:
+        - "-listen=:27017"
+        - "-text=Fleetrify Database Placeholder"
+        ports:
+        - containerPort: 27017
+          name: database

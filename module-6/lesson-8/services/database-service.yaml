@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: database-service
+spec:
+  type: ClusterIP
+  selector:
+    app: database
+    role: server
+  ports:
+  - name: database
+    port: 27017
+    targetPort: 27017
+    protocol: TCP

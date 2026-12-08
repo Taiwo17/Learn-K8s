@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: fleetrify-api
+  namespace: blue-green-lab
+spec:
+  type: ClusterIP
+  selector:
+    app: fleetrify-api
+    version: blue
+  ports:
+  - port: 80
+    targetPort: 80
+    protocol: TCP

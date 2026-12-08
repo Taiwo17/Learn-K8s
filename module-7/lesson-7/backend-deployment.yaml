@@ -1,0 +1,30 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: backend
+  namespace: config-versioning-lab
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: backend
+  template:
+    metadata:
+      labels:
+        app: backend
+    spec:
+      containers:
+      - name: backend
+        image: busybox:1.36
+        command:
+        - sh
+        - -c
+        - |
+          echo "Starting application"
+          echo "APP_MODE=$APP_MODE"
+          echo "LOG_LEVEL=$LOG_LEVEL"
+          echo "CONFIG_VERSION=$CONFIG_VERSION"
+          sleep 36000
+        envFrom:
+        - configMapRef:
+            name: backend-config-v1

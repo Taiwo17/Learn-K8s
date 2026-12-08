@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata: 
+  name: {{ .Release.Name }}-example
+  namespace: {{ .Release.Namespace }}
+data:
+  chart-name: {{ .Chart.Name | quote }}
+  replica-count: {{ .Values.replicaCount | quote }}

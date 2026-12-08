@@ -1,0 +1,25 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: quota-exceed
+  namespace: quota-demo
+spec:
+  replicas: 4
+  selector:
+    matchLabels:
+      app: quota-exceed
+  template:
+    metadata:
+      labels:
+        app: quota-exceed
+    spec:
+      containers:
+      - name: nginx
+        image: nginx:1.27-alpine
+        resources:
+          requests:
+            cpu: 200m
+            memory: 64Mi
+          limits:
+            cpu: 300m
+            memory: 128Mi

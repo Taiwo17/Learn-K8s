@@ -1,0 +1,42 @@
+apiVersion: apps/v1
+kind: StatefulSet
+metadata:
+  name: storage-demo
+  namespace: stateful-lab
+spec:
+  serviceName: stateful-headless
+  replicas: 2
+  selector:
+    matchLabels:
+      app: storage-demo
+  template:
+    metadata:
+      labels:
+        app: storage-demo
+    spec:
+      terminationGracePeriodSeconds: 10
+      containers:
+      - name: writer
+        image: busybox:1.36
+        command:
+        - sh
+        - -c
+        - |
+          echo "Pod identity: $(hostname)" >> /data/identity.log
+          while true; do
+            echo "$(date -Iseconds) $(hostname)" >> /data/identity.log
+            sleep 30
+          done
+        volumeMounts:
+        - name: data
+          mountPath: /data
+  volumeClaimTemplates:
+  - metadata:
+      name: data
+    spec:
+      accessModes:
+      - ReadWriteOnce
+      storageClassName: local-path
+      resources:
+        requests:
+          storage: 1Gi

@@ -1,0 +1,43 @@
+apiVersion: apps/v1
+kind: Deployment
+
+metadata:
+  name: blog-api
+  namespace: workloads-lab
+  labels:
+    app: blog-api
+
+spec:
+  replicas: 3
+
+  strategy:
+    type: RollingUpdate
+
+    rollingUpdate:
+      maxSurge: 1
+      maxUnavailable: 1
+
+  selector:
+    matchLabels:
+      app: blog-api
+
+  template:
+    metadata:
+      labels:
+        app: blog-api
+
+    spec:
+      containers:
+      - name: blog-api
+        image: nginx:1.28
+        ports:
+        - containerPort: 80
+
+        resources:
+          requests:
+            memory: "64Mi"
+            cpu: "100m"
+
+          limits:
+            memory: "128Mi"
+            cpu: "250m"

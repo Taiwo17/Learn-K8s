@@ -1,0 +1,53 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: volume-lab
+  namespace: volume-lab
+spec:
+  containers:
+  - name: writer
+    image: busybox:1.36
+    command: [ "/bin/sh", "-c" ]
+    args:
+    - |
+      while true; do
+        date > /shared/current-time.txt
+        sleep 10
+      done
+    volumeMounts:
+    - name: shared-data
+      mountPath: /shared
+    - name: application-config
+      mountPath: /etc/app-config
+      readOnly: true
+    - name: application-credentials
+      mountPath: /var/run/app-credentials
+      readOnly: true
+
+  - name: reader
+    image: busybox:1.36
+    command: [ "/bin/sh", "-c" ]
+    args:
+    - |
+      while true; do 
+        echo "Shared file:"
+        cat /shared/current-time.txt 2>/dev/null || true
+        sleep 10
+      done
+    volumeMounts:
+    - name: shared-data
+      mountPath: /shared
+      readOnly: true
+
+  volumes:
+  - name: shared-data
+    emptyDir: {}
+
+  - name: application-config
+    configMap:
+      name: app-settings
+
+  - name: application-credentials
+    secret:
+      secretName: app-credentials
+      defaultMode: 400

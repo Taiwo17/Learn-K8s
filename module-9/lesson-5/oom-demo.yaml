@@ -1,0 +1,25 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: oom-demo
+  namespace: node-pressure-lab
+spec:
+  restartPolicy: Always
+  containers:
+  - name: memory-eater
+    image: python:3.12-alpine
+    command:
+    - python
+    - -c
+    - |
+      import time
+      blocks = []
+      while True:
+        blocks.append(bytearray(10 * 1024 * 1024))
+        print(f"Allocated approximately {len(blocks) * 10} MiB", flush=True)
+        time.sleep(0.2)
+    resources:
+      requests:
+        memory: "32Mi"
+      limits:
+        memory: "64Mi"

@@ -1,0 +1,123 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: metrics-demo-code
+  namespace: observability-lab
+data:
+  server.py: |
+
+    from http.server import BaseHTTPRequestHandler, HTTPServer
+
+    requests_total = 0
+
+    class Handler(BaseHTTPRequestHandler):
+        def do_GET(self):
+            global requests_total
+
+            if self.path == "/metrics":
+                body = (
+                    "# HELP demo_http_requests_total Total demo HTTP requests\n"
+                    "# TYPE demo_http_requests_total counter\n"
+                    f"demo_http_requests_total {requests_total}\n"
+                ).encode()
+
+                self.send_response(200)
+                self.send_header("Content-Type", "text/plain; version=0.0.4")
+                self.send_header("Content-Length", str(len(body)))
+                self.end_headers()
+                self.wfile.write(body)
+                return
+
+            if self.path == "/":
+                requests_total += 1
+                body = b"Hello from the Kubernetes metrics demo\n"
+                self.send_response(200)
+                self.send_header("Content-Type", "text/plain")
+                self.send_header("Content-Length", str(len(body)))
+                self.end_headers()
+                self.wfile.write(body)
+                return
+
+            self.send_response(404)
+            self.end_headers()
+
+        def log_message(self, format, *args):
+            print(format % args)
+
+    HTTPServer(("0.0.0.0", 8000), Handler).serve_forever()
+
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: metrics-demo
+  namespace: observability-lab
+  labels:
+    app: metrics-demo
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: metrics-demo
+  template:
+    metadata:
+      labels:
+        app: metrics-demo
+      annotations:
+        prometheus.io/scrape: "true"
+        prometheus.io/path: "/metrics"
+        prometheus.io/port: "8000"
+    spec:
+      containers:
+        - name: metrics-demo
+          image: python:3.12-alpine
+          command:
+            - python
+            - -u
+            - /app/server.py
+          ports:
+            - name: metrics
+              containerPort: 8000
+          resources:
+            requests:
+              cpu: 25m
+              memory: 32Mi
+            limits:
+              cpu: 100m
+              memory: 96Mi
+          readinessProbe:
+            httpGet:
+              path: /
+              port: metrics
+            initialDelaySeconds: 2
+            periodSeconds: 5
+          livenessProbe:
+            httpGet:
+              path: /
+              port: metrics
+            initialDelaySeconds: 5
+            periodSeconds: 10
+          volumeMounts:
+            - name: app-code
+              mountPath: /app
+              readOnly: true
+      volumes:
+        - name: app-code
+          configMap:
+            name: metrics-demo-code
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: metrics-demo
+  namespace: observability-lab
+  labels:
+    app: metrics-demo
+spec:
+  selector:
+    app: metrics-demo
+  ports:
+    - name: http
+      port: 8000
+      targetPort: metrics
+  type: ClusterIP

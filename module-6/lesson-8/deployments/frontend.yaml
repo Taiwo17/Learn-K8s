@@ -1,0 +1,25 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: frontend
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: frontend
+      role: server
+  template:
+    metadata:
+      labels:
+        app: frontend
+        role: server
+    spec:
+      containers:
+      - name: frontend
+        image: hashicorp/http-echo:1.0.0
+        args:
+        - "-listen=:5678"
+        - "-text=Fleetrify Frontend"
+        ports:
+        - containerPort: 5678
+          name: http

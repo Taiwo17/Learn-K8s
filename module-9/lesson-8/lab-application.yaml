@@ -1,0 +1,43 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: cpu-demo
+  namespace: resource-management-lab
+  labels:
+    app: cpu-demo
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: cpu-demo
+  template:
+    metadata:
+      labels:
+        app: cpu-demo
+    spec:
+      containers:
+      - name: cpu-demo
+        image: registry.k8s.io/hpa-example
+        ports:
+        - name: http
+          containerPort: 80
+        resources:
+          requests:
+            cpu: 100m
+            memory: 64Mi
+          limits:
+            cpu: 500m
+            memory: 256Mi
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: cpu-demo
+  namespace: resource-management-lab
+spec:
+  selector:
+    app: cpu-demo
+  ports:
+  - name: http
+    port: 80
+    targetPort: http

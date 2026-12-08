@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: configmap-envfrom-demo
+  namespace: config-lab
+spec:
+  containers:
+  - name: app
+    image: busybox:1.36
+    command:
+    - sh
+    - -c
+    - "env | sort && sleep 3600"
+    envFrom:
+    - configMapRef:
+        name: fleetrify-config-yaml

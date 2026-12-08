@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: fleetrify-config-yaml
+  namespace: config-lab
+data:
+  PORT: "5000"
+  NODE_ENV: "production"
+  LOG_LEVEL: "info"
+  CACHE_ENABLED: "true"
+  APP_NAME: "Fleetrify API"
+  API_VERSION: "v1"

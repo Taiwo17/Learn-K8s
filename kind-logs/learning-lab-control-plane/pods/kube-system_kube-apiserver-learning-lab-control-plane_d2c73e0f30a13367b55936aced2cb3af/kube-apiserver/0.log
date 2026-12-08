@@ -1,0 +1,155 @@
+2026-11-18T11:27:44.846616574Z stderr F I1118 11:27:44.845915       1 options.go:261] external host was not specified, using 172.18.0.2
+2026-11-18T11:27:44.867875676Z stderr F I1118 11:27:44.867344       1 server.go:151] Version: v1.37.0
+2026-11-18T11:27:44.867921376Z stderr F I1118 11:27:44.867716       1 server.go:153] "Golang settings" GOGC="" GOMAXPROCS="" GOTRACEBACK=""
+2026-11-18T11:27:45.283769618Z stderr F I1118 11:27:45.283373       1 shared_informer.go:503] "Waiting for caches to sync" controller="node_authorizer"
+2026-11-18T11:27:45.283950118Z stderr F E1118 11:27:45.283832       1 options.go:205] The manifest file is empty, ignoring.
+2026-11-18T11:27:46.164163105Z stderr F I1118 11:27:46.163862       1 shared_informer.go:524] "Waiting for caches to sync"
+2026-11-18T11:27:46.170541705Z stderr F I1118 11:27:46.170341       1 shared_informer.go:524] "Waiting for caches to sync"
+2026-11-18T11:27:46.176392006Z stderr F I1118 11:27:46.176144       1 plugins.go:157] Loaded 15 mutating admission controller(s) successfully in the following order: NamespaceLifecycle,LimitRanger,ServiceAccount,NodeRestriction,TaintNodesByCondition,Priority,DefaultTolerationSeconds,DefaultStorageClass,StorageObjectInUseProtection,PodGroupProtection,RuntimeClass,DefaultIngressClass,PodTopologyLabels,MutatingAdmissionPolicy,MutatingAdmissionWebhook.
+2026-11-18T11:27:46.176424106Z stderr F I1118 11:27:46.176207       1 plugins.go:160] Loaded 15 validating admission controller(s) successfully in the following order: LimitRanger,ServiceAccount,PodSecurity,Priority,PersistentVolumeClaimResize,RuntimeClass,CertificateApproval,CertificateSigning,ClusterTrustBundleAttest,CertificateSubjectRestriction,NodeDeclaredFeatureValidator,PodResizeValidator,ValidatingAdmissionPolicy,ValidatingAdmissionWebhook,ResourceQuota.
+2026-11-18T11:27:46.176915406Z stderr F I1118 11:27:46.176629       1 instance.go:244] Using reconciler: lease
+2026-11-18T11:27:46.209027409Z stderr F I1118 11:27:46.208651       1 handler.go:309] Adding GroupVersion apiextensions.k8s.io v1 to ResourceManager
+2026-11-18T11:27:46.209095709Z stderr F W1118 11:27:46.208732       1 genericapiserver.go:798] Skipping API apiextensions.k8s.io/v1beta1 because it has no resources.
+2026-11-18T11:27:46.21517031Z stderr F I1118 11:27:46.214931       1 cidrallocator.go:198] starting ServiceCIDR Allocator Controller
+2026-11-18T11:27:46.448646833Z stderr F I1118 11:27:46.448354       1 handler.go:309] Adding GroupVersion  v1 to ResourceManager
+2026-11-18T11:27:46.449065533Z stderr F I1118 11:27:46.448821       1 apis.go:112] API group "internal.apiserver.k8s.io" is not enabled, skipping.
+2026-11-18T11:27:46.539569342Z stderr F I1118 11:27:46.538546       1 apis.go:112] API group "lifecycle.k8s.io" is not enabled, skipping.
+2026-11-18T11:27:47.052636193Z stderr F I1118 11:27:47.052334       1 handler.go:309] Adding GroupVersion authentication.k8s.io v1 to ResourceManager
+2026-11-18T11:27:47.052665793Z stderr F W1118 11:27:47.052407       1 genericapiserver.go:798] Skipping API authentication.k8s.io/v1beta1 because it has no resources.
+2026-11-18T11:27:47.052669993Z stderr F W1118 11:27:47.052416       1 genericapiserver.go:798] Skipping API authentication.k8s.io/v1alpha1 because it has no resources.
+2026-11-18T11:27:47.053384593Z stderr F I1118 11:27:47.053125       1 handler.go:309] Adding GroupVersion authorization.k8s.io v1 to ResourceManager
+2026-11-18T11:27:47.053398893Z stderr F W1118 11:27:47.053188       1 genericapiserver.go:798] Skipping API authorization.k8s.io/v1beta1 because it has no resources.
+2026-11-18T11:27:47.054479293Z stderr F I1118 11:27:47.054208       1 handler.go:309] Adding GroupVersion autoscaling v2 to ResourceManager
+2026-11-18T11:27:47.055379393Z stderr F I1118 11:27:47.055155       1 handler.go:309] Adding GroupVersion autoscaling v1 to ResourceManager
+2026-11-18T11:27:47.056777293Z stderr F I1118 11:27:47.056546       1 handler.go:309] Adding GroupVersion batch v1 to ResourceManager
+2026-11-18T11:27:47.056788093Z stderr F W1118 11:27:47.056616       1 genericapiserver.go:798] Skipping API batch/v1beta1 because it has no resources.
+2026-11-18T11:27:47.058994993Z stderr F I1118 11:27:47.058719       1 handler.go:309] Adding GroupVersion certificates.k8s.io v1 to ResourceManager
+2026-11-18T11:27:47.059016993Z stderr F W1118 11:27:47.058787       1 genericapiserver.go:798] Skipping API certificates.k8s.io/v1beta1 because it has no resources.
+2026-11-18T11:27:47.059019993Z stderr F W1118 11:27:47.058797       1 genericapiserver.go:798] Skipping API certificates.k8s.io/v1alpha1 because it has no resources.
+2026-11-18T11:27:47.059985993Z stderr F I1118 11:27:47.059678       1 handler.go:309] Adding GroupVersion coordination.k8s.io v1 to ResourceManager
+2026-11-18T11:27:47.059999793Z stderr F W1118 11:27:47.059745       1 genericapiserver.go:798] Skipping API coordination.k8s.io/v1beta1 because it has no resources.
+2026-11-18T11:27:47.060004693Z stderr F W1118 11:27:47.059757       1 genericapiserver.go:798] Skipping API coordination.k8s.io/v1alpha2 because it has no resources.
+2026-11-18T11:27:47.061120993Z stderr F I1118 11:27:47.060893       1 handler.go:309] Adding GroupVersion discovery.k8s.io v1 to ResourceManager
+2026-11-18T11:27:47.061135693Z stderr F W1118 11:27:47.060998       1 genericapiserver.go:798] Skipping API discovery.k8s.io/v1beta1 because it has no resources.
+2026-11-18T11:27:47.065932094Z stderr F I1118 11:27:47.065611       1 handler.go:309] Adding GroupVersion networking.k8s.io v1 to ResourceManager
+2026-11-18T11:27:47.065961694Z stderr F W1118 11:27:47.065666       1 genericapiserver.go:798] Skipping API networking.k8s.io/v1beta1 because it has no resources.
+2026-11-18T11:27:47.067016394Z stderr F I1118 11:27:47.066709       1 handler.go:309] Adding GroupVersion node.k8s.io v1 to ResourceManager
+2026-11-18T11:27:47.067039494Z stderr F W1118 11:27:47.066772       1 genericapiserver.go:798] Skipping API node.k8s.io/v1beta1 because it has no resources.
+2026-11-18T11:27:47.067044694Z stderr F W1118 11:27:47.066781       1 genericapiserver.go:798] Skipping API node.k8s.io/v1alpha1 because it has no resources.
+2026-11-18T11:27:47.068642694Z stderr F I1118 11:27:47.068347       1 handler.go:309] Adding GroupVersion policy v1 to ResourceManager
+2026-11-18T11:27:47.068659894Z stderr F W1118 11:27:47.068402       1 genericapiserver.go:798] Skipping API policy/v1beta1 because it has no resources.
+2026-11-18T11:27:47.071775594Z stderr F I1118 11:27:47.071521       1 handler.go:309] Adding GroupVersion rbac.authorization.k8s.io v1 to ResourceManager
+2026-11-18T11:27:47.071802694Z stderr F W1118 11:27:47.071580       1 genericapiserver.go:798] Skipping API rbac.authorization.k8s.io/v1beta1 because it has no resources.
+2026-11-18T11:27:47.071808094Z stderr F W1118 11:27:47.071590       1 genericapiserver.go:798] Skipping API rbac.authorization.k8s.io/v1alpha1 because it has no resources.
+2026-11-18T11:27:47.072751794Z stderr F I1118 11:27:47.072505       1 handler.go:309] Adding GroupVersion scheduling.k8s.io v1 to ResourceManager
+2026-11-18T11:27:47.072767094Z stderr F W1118 11:27:47.072529       1 genericapiserver.go:798] Skipping API scheduling.k8s.io/v1beta1 because it has no resources.
+2026-11-18T11:27:47.072771694Z stderr F W1118 11:27:47.072536       1 genericapiserver.go:798] Skipping API scheduling.k8s.io/v1alpha3 because it has no resources.
+2026-11-18T11:27:47.077950795Z stderr F I1118 11:27:47.077645       1 handler.go:309] Adding GroupVersion storage.k8s.io v1 to ResourceManager
+2026-11-18T11:27:47.077980795Z stderr F W1118 11:27:47.077711       1 genericapiserver.go:798] Skipping API storage.k8s.io/v1beta1 because it has no resources.
+2026-11-18T11:27:47.077989595Z stderr F W1118 11:27:47.077735       1 genericapiserver.go:798] Skipping API storage.k8s.io/v1alpha1 because it has no resources.
+2026-11-18T11:27:47.079255795Z stderr F I1118 11:27:47.078995       1 handler.go:309] Adding GroupVersion storagemigration.k8s.io v1 to ResourceManager
+2026-11-18T11:27:47.079281395Z stderr F W1118 11:27:47.079043       1 genericapiserver.go:798] Skipping API storagemigration.k8s.io/v1beta1 because it has no resources.
+2026-11-18T11:27:47.081237995Z stderr F I1118 11:27:47.080956       1 handler.go:309] Adding GroupVersion flowcontrol.apiserver.k8s.io v1 to ResourceManager
+2026-11-18T11:27:47.081254095Z stderr F W1118 11:27:47.081008       1 genericapiserver.go:798] Skipping API flowcontrol.apiserver.k8s.io/v1beta3 because it has no resources.
+2026-11-18T11:27:47.081258695Z stderr F W1118 11:27:47.081032       1 genericapiserver.go:798] Skipping API flowcontrol.apiserver.k8s.io/v1beta2 because it has no resources.
+2026-11-18T11:27:47.081262995Z stderr F W1118 11:27:47.081036       1 genericapiserver.go:798] Skipping API flowcontrol.apiserver.k8s.io/v1beta1 because it has no resources.
+2026-11-18T11:27:47.088051896Z stderr F I1118 11:27:47.087738       1 handler.go:309] Adding GroupVersion apps v1 to ResourceManager
+2026-11-18T11:27:47.088078396Z stderr F W1118 11:27:47.087810       1 genericapiserver.go:798] Skipping API apps/v1beta2 because it has no resources.
+2026-11-18T11:27:47.088088396Z stderr F W1118 11:27:47.087820       1 genericapiserver.go:798] Skipping API apps/v1beta1 because it has no resources.
+2026-11-18T11:27:47.092926796Z stderr F I1118 11:27:47.092636       1 handler.go:309] Adding GroupVersion admissionregistration.k8s.io v1 to ResourceManager
+2026-11-18T11:27:47.092953396Z stderr F W1118 11:27:47.092691       1 genericapiserver.go:798] Skipping API admissionregistration.k8s.io/v1beta1 because it has no resources.
+2026-11-18T11:27:47.092958396Z stderr F W1118 11:27:47.092701       1 genericapiserver.go:798] Skipping API admissionregistration.k8s.io/v1alpha1 because it has no resources.
+2026-11-18T11:27:47.094272197Z stderr F I1118 11:27:47.094008       1 handler.go:309] Adding GroupVersion events.k8s.io v1 to ResourceManager
+2026-11-18T11:27:47.094286997Z stderr F W1118 11:27:47.094060       1 genericapiserver.go:798] Skipping API events.k8s.io/v1beta1 because it has no resources.
+2026-11-18T11:27:47.098507097Z stderr F I1118 11:27:47.098194       1 handler.go:309] Adding GroupVersion resource.k8s.io v1 to ResourceManager
+2026-11-18T11:27:47.098535397Z stderr F W1118 11:27:47.098251       1 genericapiserver.go:798] Skipping API resource.k8s.io/v1beta2 because it has no resources.
+2026-11-18T11:27:47.098540197Z stderr F W1118 11:27:47.098281       1 genericapiserver.go:798] Skipping API resource.k8s.io/v1beta1 because it has no resources.
+2026-11-18T11:27:47.098543997Z stderr F W1118 11:27:47.098285       1 genericapiserver.go:798] Skipping API resource.k8s.io/v1alpha3 because it has no resources.
+2026-11-18T11:27:47.112980498Z stderr F I1118 11:27:47.112772       1 handler.go:309] Adding GroupVersion apiregistration.k8s.io v1 to ResourceManager
+2026-11-18T11:27:47.113182898Z stderr F W1118 11:27:47.113055       1 genericapiserver.go:798] Skipping API apiregistration.k8s.io/v1beta1 because it has no resources.
+2026-11-18T11:27:47.83677947Z stderr F I1118 11:27:47.836449       1 secure_serving.go:214] Serving securely on [::]:6443
+2026-11-18T11:27:47.83681367Z stderr F I1118 11:27:47.836627       1 dynamic_cafile_content.go:161] "Starting controller" name="request-header::/etc/kubernetes/pki/front-proxy-ca.crt"
+2026-11-18T11:27:47.83683267Z stderr F I1118 11:27:47.836736       1 dynamic_serving_content.go:135] "Starting controller" name="serving-cert::/etc/kubernetes/pki/apiserver.crt::/etc/kubernetes/pki/apiserver.key"
+2026-11-18T11:27:47.83698017Z stderr F I1118 11:27:47.836844       1 tlsconfig.go:243] "Starting DynamicServingCertificateController"
+2026-11-18T11:27:47.83765777Z stderr F I1118 11:27:47.837086       1 apiservice_controller.go:100] Starting APIServiceRegistrationController
+2026-11-18T11:27:47.83767917Z stderr F I1118 11:27:47.837119       1 cache.go:32] Waiting for caches to sync for APIServiceRegistrationController controller
+2026-11-18T11:27:47.83768617Z stderr F I1118 11:27:47.837155       1 aggregator.go:185] waiting for initial CRD sync...
+2026-11-18T11:27:47.83769307Z stderr F I1118 11:27:47.837144       1 controller.go:116] "Deleting old lease on startup" lease="kube-system/apiserver-qk3htjmgspmy7xpjgjxrln4bxi"
+2026-11-18T11:27:47.83771547Z stderr F I1118 11:27:47.837478       1 apf_controller.go:377] Starting API Priority and Fairness config controller
+2026-11-18T11:27:47.83773177Z stderr F I1118 11:27:47.837639       1 gc_controller.go:85] "Starting apiserver lease garbage collector"
+2026-11-18T11:27:47.83773697Z stderr F I1118 11:27:47.837675       1 shared_informer.go:524] "Waiting for caches to sync"
+2026-11-18T11:27:47.83809257Z stderr F I1118 11:27:47.837865       1 storage_readiness_hook.go:70] Storage is ready for all registered resources
+2026-11-18T11:27:47.83810677Z stderr F I1118 11:27:47.837945       1 controller.go:127] "Starting legacy_token_tracking_controller"
+2026-11-18T11:27:47.83811117Z stderr F I1118 11:27:47.837963       1 shared_informer.go:524] "Waiting for caches to sync"
+2026-11-18T11:27:47.83825777Z stderr F I1118 11:27:47.838028       1 customresource_discovery_controller.go:294] Starting DiscoveryController
+2026-11-18T11:27:47.83826717Z stderr F I1118 11:27:47.838083       1 system_namespaces_controller.go:66] Starting system namespaces controller
+2026-11-18T11:27:47.83828047Z stderr F I1118 11:27:47.838107       1 controller.go:89] "Starting OpenAPI V3 AggregationController"
+2026-11-18T11:27:47.83839977Z stderr F I1118 11:27:47.838283       1 remote_available_controller.go:434] Starting RemoteAvailability controller
+2026-11-18T11:27:47.83841437Z stderr F I1118 11:27:47.838305       1 cache.go:32] Waiting for caches to sync for RemoteAvailability controller
+2026-11-18T11:27:47.83921957Z stderr F I1118 11:27:47.838993       1 cluster_authentication_trust_controller.go:459] Starting cluster_authentication_trust_controller controller
+2026-11-18T11:27:47.83923567Z stderr F I1118 11:27:47.839032       1 shared_informer.go:524] "Waiting for caches to sync"
+2026-11-18T11:27:47.83924027Z stderr F I1118 11:27:47.839068       1 crdregistration_controller.go:114] Starting crd-autoregister controller
+2026-11-18T11:27:47.83924397Z stderr F I1118 11:27:47.839077       1 shared_informer.go:503] "Waiting for caches to sync" controller="crd-autoregister"
+2026-11-18T11:27:47.83931527Z stderr F I1118 11:27:47.839089       1 local_available_controller.go:156] Starting LocalAvailability controller
+2026-11-18T11:27:47.83932797Z stderr F I1118 11:27:47.839100       1 cache.go:32] Waiting for caches to sync for LocalAvailability controller
+2026-11-18T11:27:47.83936007Z stderr F I1118 11:27:47.839130       1 dynamic_cafile_content.go:161] "Starting controller" name="client-ca-bundle::/etc/kubernetes/pki/ca.crt"
+2026-11-18T11:27:47.842611971Z stderr F I1118 11:27:47.842417       1 dynamic_serving_content.go:135] "Starting controller" name="aggregator-proxy-cert::/etc/kubernetes/pki/front-proxy-client.crt::/etc/kubernetes/pki/front-proxy-client.key"
+2026-11-18T11:27:47.843376071Z stderr F I1118 11:27:47.843181       1 controller.go:87] "Starting OpenAPI AggregationController"
+2026-11-18T11:27:47.844083171Z stderr F I1118 11:27:47.843937       1 controller.go:142] Starting OpenAPI controller
+2026-11-18T11:27:47.844096871Z stderr F I1118 11:27:47.844002       1 controller.go:90] Starting OpenAPI V3 controller
+2026-11-18T11:27:47.844101971Z stderr F I1118 11:27:47.844024       1 naming_controller.go:305] Starting NamingConditionController
+2026-11-18T11:27:47.844116671Z stderr F I1118 11:27:47.844065       1 nonstructuralschema_controller.go:202] Starting NonStructuralSchemaConditionController
+2026-11-18T11:27:47.844121471Z stderr F I1118 11:27:47.844098       1 apiapproval_controller.go:196] Starting KubernetesAPIApprovalPolicyConformantConditionController
+2026-11-18T11:27:47.844276171Z stderr F I1118 11:27:47.844122       1 crd_finalizer.go:276] "Starting CRDFinalizer"
+2026-11-18T11:27:47.844284471Z stderr F I1118 11:27:47.844205       1 default_servicecidr_controller.go:110] "Starting" controller="kubernetes-service-cidr-controller"
+2026-11-18T11:27:47.844288271Z stderr F I1118 11:27:47.844234       1 shared_informer.go:524] "Waiting for caches to sync"
+2026-11-18T11:27:47.844460971Z stderr F I1118 11:27:47.844284       1 repairip.go:210] Starting ipallocator-repair-controller
+2026-11-18T11:27:47.844482871Z stderr F I1118 11:27:47.844309       1 shared_informer.go:503] "Waiting for caches to sync" controller="ipallocator-repair-controller"
+2026-11-18T11:27:47.869594873Z stderr F I1118 11:27:47.867740       1 dynamic_cafile_content.go:161] "Starting controller" name="client-ca-bundle::/etc/kubernetes/pki/ca.crt"
+2026-11-18T11:27:47.869620073Z stderr F I1118 11:27:47.868071       1 dynamic_cafile_content.go:161] "Starting controller" name="request-header::/etc/kubernetes/pki/front-proxy-ca.crt"
+2026-11-18T11:27:47.93997278Z stderr F I1118 11:27:47.939440       1 cache.go:39] Caches are synced for LocalAvailability controller
+2026-11-18T11:27:47.964569783Z stderr F I1118 11:27:47.964361       1 shared_informer.go:531] "Caches are synced"
+2026-11-18T11:27:47.964597883Z stderr F I1118 11:27:47.964401       1 policy_source.go:253] refreshing policies
+2026-11-18T11:27:47.971477183Z stderr F I1118 11:27:47.971279       1 shared_informer.go:531] "Caches are synced"
+2026-11-18T11:27:47.971503383Z stderr F I1118 11:27:47.971337       1 policy_source.go:253] refreshing policies
+2026-11-18T11:27:47.986230285Z stderr F I1118 11:27:47.983992       1 shared_informer.go:510] "Caches are synced" controller="node_authorizer"
+2026-11-18T11:27:48.027669689Z stderr F E1118 11:27:48.026714       1 controller.go:208] "Failed to ensure lease exists, will retry" err="namespaces \"kube-system\" not found" interval="200ms"
+2026-11-18T11:27:48.04248099Z stderr F I1118 11:27:48.037952       1 shared_informer.go:531] "Caches are synced"
+2026-11-18T11:27:48.04257979Z stderr F I1118 11:27:48.037989       1 apf_controller.go:382] Running API Priority and Fairness config worker
+2026-11-18T11:27:48.04258699Z stderr F I1118 11:27:48.038009       1 apf_controller.go:385] Running API Priority and Fairness periodic rebalancing process
+2026-11-18T11:27:48.04259189Z stderr F I1118 11:27:48.038406       1 cache.go:39] Caches are synced for RemoteAvailability controller
+2026-11-18T11:27:48.04259619Z stderr F I1118 11:27:48.038482       1 cache.go:39] Caches are synced for APIServiceRegistrationController controller
+2026-11-18T11:27:48.04260069Z stderr F I1118 11:27:48.038521       1 shared_informer.go:531] "Caches are synced"
+2026-11-18T11:27:48.04260519Z stderr F I1118 11:27:48.038847       1 handler_discovery.go:450] Starting ResourceDiscoveryManager
+2026-11-18T11:27:48.04260919Z stderr F I1118 11:27:48.039794       1 shared_informer.go:510] "Caches are synced" controller="crd-autoregister"
+2026-11-18T11:27:48.04261299Z stderr F I1118 11:27:48.039844       1 shared_informer.go:531] "Caches are synced"
+2026-11-18T11:27:48.04261709Z stderr F I1118 11:27:48.039866       1 aggregator.go:187] initial CRD sync complete...
+2026-11-18T11:27:48.04262089Z stderr F I1118 11:27:48.039875       1 autoregister_controller.go:144] Starting autoregister controller
+2026-11-18T11:27:48.04265419Z stderr F I1118 11:27:48.039882       1 cache.go:32] Waiting for caches to sync for autoregister controller
+2026-11-18T11:27:48.04265839Z stderr F I1118 11:27:48.039888       1 cache.go:39] Caches are synced for autoregister controller
+2026-11-18T11:27:48.045189191Z stderr F I1118 11:27:48.044970       1 shared_informer.go:510] "Caches are synced" controller="ipallocator-repair-controller"
+2026-11-18T11:27:48.045207691Z stderr F I1118 11:27:48.045070       1 shared_informer.go:531] "Caches are synced"
+2026-11-18T11:27:48.045225391Z stderr F I1118 11:27:48.045102       1 default_servicecidr_controller.go:170] "Creating default ServiceCIDR" CIDRs=["10.96.0.0/16"]
+2026-11-18T11:27:48.062781492Z stderr F I1118 11:27:48.062441       1 cidrallocator.go:302] created ClusterIP allocator for Service CIDR 10.96.0.0/16
+2026-11-18T11:27:48.062927092Z stderr F I1118 11:27:48.062714       1 default_servicecidr_controller.go:234] "Setting default ServiceCIDR condition Ready to True"
+2026-11-18T11:27:48.077804594Z stderr F I1118 11:27:48.076537       1 cidrallocator.go:278] updated ClusterIP allocator for Service CIDR 10.96.0.0/16
+2026-11-18T11:27:48.234548509Z stderr F I1118 11:27:48.234249       1 controller.go:667] quota admission added evaluator for: leases.coordination.k8s.io
+2026-11-18T11:27:48.864165272Z stderr F I1118 11:27:48.863492       1 storage_scheduling.go:189] created PriorityClass system-node-critical with value 2000001000
+2026-11-18T11:27:48.875775273Z stderr F I1118 11:27:48.875366       1 storage_scheduling.go:189] created PriorityClass system-cluster-critical with value 2000000000
+2026-11-18T11:27:48.875829873Z stderr F I1118 11:27:48.875426       1 storage_scheduling.go:205] all system priority classes are created successfully or already exist.
+2026-11-18T11:27:50.298295514Z stderr F I1118 11:27:50.298040       1 controller.go:667] quota admission added evaluator for: roles.rbac.authorization.k8s.io
+2026-11-18T11:27:50.382854622Z stderr F I1118 11:27:50.382512       1 controller.go:667] quota admission added evaluator for: rolebindings.rbac.authorization.k8s.io
+2026-11-18T11:27:50.575394641Z stderr F I1118 11:27:50.574559       1 alloc.go:329] "allocated clusterIPs" service="default/kubernetes" clusterIPs={"IPv4":"10.96.0.1"}
+2026-11-18T11:27:50.599496043Z stderr F W1118 11:27:50.599258       1 lease.go:270] Resetting endpoints for master service "kubernetes" to [172.18.0.2]
+2026-11-18T11:27:50.602035644Z stderr F I1118 11:27:50.601738       1 controller.go:667] quota admission added evaluator for: endpoints
+2026-11-18T11:27:50.612694745Z stderr F I1118 11:27:50.612467       1 controller.go:667] quota admission added evaluator for: endpointslices.discovery.k8s.io
+2026-11-18T11:27:51.06789619Z stderr F I1118 11:27:51.067082       1 controller.go:667] quota admission added evaluator for: serviceaccounts
+2026-11-18T11:27:51.635798246Z stderr F I1118 11:27:51.633836       1 controller.go:667] quota admission added evaluator for: deployments.apps
+2026-11-18T11:27:51.671367049Z stderr F I1118 11:27:51.669032       1 alloc.go:329] "allocated clusterIPs" service="kube-system/kube-dns" clusterIPs={"IPv4":"10.96.0.10"}
+2026-11-18T11:27:51.726460155Z stderr F I1118 11:27:51.722165       1 controller.go:667] quota admission added evaluator for: daemonsets.apps
+2026-11-18T11:27:57.417038154Z stderr F I1118 11:27:57.415315       1 cidrallocator.go:278] updated ClusterIP allocator for Service CIDR 10.96.0.0/16
+2026-11-18T11:27:57.430254355Z stderr F I1118 11:27:57.429912       1 cidrallocator.go:278] updated ClusterIP allocator for Service CIDR 10.96.0.0/16
+2026-11-18T11:27:57.456623657Z stderr F I1118 11:27:57.456403       1 controller.go:667] quota admission added evaluator for: replicasets.apps
+2026-11-18T11:27:57.855195492Z stderr F I1118 11:27:57.854929       1 controller.go:667] quota admission added evaluator for: controllerrevisions.apps
+2026-11-18T11:37:47.961256488Z stderr F I1118 11:37:47.959775       1 cidrallocator.go:278] updated ClusterIP allocator for Service CIDR 10.96.0.0/16
+2026-11-18T11:47:47.960713854Z stderr F I1118 11:47:47.960523       1 cidrallocator.go:278] updated ClusterIP allocator for Service CIDR 10.96.0.0/16

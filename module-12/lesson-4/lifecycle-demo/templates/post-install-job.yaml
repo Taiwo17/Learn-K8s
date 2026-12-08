@@ -1,0 +1,22 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: {{ include "lifecycle-demo.fullname" . }}-post-install
+  annotations: 
+    "helm.sh/hook": post-install 
+    "helm.sh/hook-weight": "5"
+    "helm.sh/hook-delete-policy": before-hook-creation,hook-succeeded
+spec: 
+  backoffLimit: 1
+  template: 
+    spec: 
+      restartPolicy: Never
+      containers:
+        - name: post-install-check 
+          image: busybox:1.36
+          command:
+            - sh
+            - -c 
+            - "Post-install hook executed"
+     
+

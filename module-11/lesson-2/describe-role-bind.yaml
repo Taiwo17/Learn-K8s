@@ -1,0 +1,10 @@
+Name:         config-reader-binding
+Labels:       <none>
+Annotations:  <none>
+Role:
+  Kind:  Role
+  Name:  config-reader
+Subjects:
+  Kind            Name           Namespace
+  ----            ----           ---------
+  ServiceAccount  config-reader  rbac-lab

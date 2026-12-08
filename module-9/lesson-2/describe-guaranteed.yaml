@@ -1,0 +1,60 @@
+Name:             qos-guaranteed
+Namespace:        qos-lab
+Priority:         0
+Service Account:  default
+Node:             network-policy-lab-control-plane/172.18.0.4
+Start Time:       Fri, 27 Nov 2026 22:03:40 +0100
+Labels:           app=qos-demo
+                  qos=guaranteed
+Annotations:      cni.projectcalico.org/containerID: c7aa599776488d2c60af19ada766eb813e902cc5873f3bbc54d29ea1306f8bbb
+                  cni.projectcalico.org/podIP: 192.168.116.137/32
+                  cni.projectcalico.org/podIPs: 192.168.116.137/32
+Status:           Running
+IP:               192.168.116.137
+IPs:
+  IP:  192.168.116.137
+Containers:
+  nginx:
+    Container ID:   containerd://bdd0bd0096230e9d2f802e41ec88857d7b56c088e24c257512288f2b4768a836
+    Image:          nginx:1.27-alpine
+    Image ID:       docker.io/library/nginx@sha256:65645c7bb6a0661892a8b03b89d0743208a18dd2f3f17a54ef4b76fb8e2f2a10
+    Port:           <none>
+    Host Port:      <none>
+    State:          Running
+      Started:      Fri, 27 Nov 2026 22:03:48 +0100
+    Ready:          True
+    Restart Count:  0
+    Limits:
+      cpu:     100m
+      memory:  64Mi
+    Requests:
+      cpu:        100m
+      memory:     64Mi
+    Environment:  <none>
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-vtmb4 (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       True 
+  ContainersReady             True 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-vtmb4:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Guaranteed
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type    Reason     Age    From               Message
+  ----    ------     ----   ----               -------
+  Normal  Scheduled  4m1s   default-scheduler  Successfully assigned qos-lab/qos-guaranteed to network-policy-lab-control-plane
+  Normal  Pulled     3m54s  kubelet            spec.containers{nginx}: Container image "nginx:1.27-alpine" already present on machine and can be accessed by the pod
+  Normal  Created    3m54s  kubelet            spec.containers{nginx}: Container created
+  Normal  Started    3m53s  kubelet            spec.containers{nginx}: Container started

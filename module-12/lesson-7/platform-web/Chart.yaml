@@ -1,0 +1,17 @@
+apiVersion: v2
+name: platform-web
+description: A production-oriented chart for a stateless web application
+
+type: application
+
+version: 1.0.0
+
+appVersion: "2.4.1"
+
+keywords:
+  - web
+  - application
+
+home: https://example.com/platform-web
+maintainers:
+  - name: Platform Team

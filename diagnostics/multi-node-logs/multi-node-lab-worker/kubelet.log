@@ -1,0 +1,226 @@
+Nov 18 14:21:42 multi-node-lab-worker systemd[1]: kubelet.service - kubelet: The Kubernetes Node Agent skipped, unmet condition check ConditionPathExists=/var/lib/kubelet/config.yaml
+Nov 18 14:22:24 multi-node-lab-worker systemd[1]: Starting kubelet.service - kubelet: The Kubernetes Node Agent...
+Nov 18 14:22:25 multi-node-lab-worker systemd[1]: Started kubelet.service - kubelet: The Kubernetes Node Agent.
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]: I1118 14:22:25.615462     236 server.go:257] "Effective KubeletConfiguration" config=<
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         address: 0.0.0.0
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         apiVersion: kubelet.config.k8s.io/v1beta1
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         authentication:
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:           anonymous:
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:             enabled: false
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:           webhook:
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:             cacheTTL: 2m0s
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:             enabled: true
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:           x509:
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:             clientCAFile: /etc/kubernetes/pki/ca.crt
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         authorization:
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:           mode: Webhook
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:           webhook:
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:             cacheAuthorizedTTL: 5m0s
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:             cacheUnauthorizedTTL: 30s
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         cgroupDriver: systemd
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         cgroupRoot: /kubelet
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         cgroupsPerQOS: true
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         clusterDNS:
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         - 10.96.0.10
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         clusterDomain: cluster.local
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         configMapAndSecretChangeDetectionStrategy: Watch
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         containerLogMaxFiles: 5
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         containerLogMaxSize: 10Mi
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         containerLogMaxWorkers: 1
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         containerLogMonitorInterval: 10s
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         containerRuntimeEndpoint: unix:///run/containerd/containerd.sock
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         contentType: application/vnd.kubernetes.protobuf
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         cpuCFSQuota: true
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         cpuCFSQuotaPeriod: 100ms
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         cpuManagerPolicy: none
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         cpuManagerReconcilePeriod: 10s
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         crashLoopBackOff:
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:           maxContainerRestartPeriod: 5m0s
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         enableControllerAttachDetach: true
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         enableDebugFlagsHandler: true
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         enableDebuggingHandlers: true
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         enableProfilingHandler: true
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         enableServer: true
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         enableSystemLogHandler: true
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         enableSystemLogQuery: false
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         enforceNodeAllocatable:
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         - pods
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         eventBurst: 100
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         eventRecordQPS: 50
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         evictionHard:
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:           imagefs.available: 0%
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:           nodefs.available: 0%
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:           nodefs.inodesFree: 0%
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         evictionPressureTransitionPeriod: 5m0s
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         failCgroupV1: true
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         failSwapOn: false
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         fileCheckFrequency: 20s
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         hairpinMode: promiscuous-bridge
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         healthzBindAddress: 127.0.0.1
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         healthzPort: 10248
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         httpCheckFrequency: 20s
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         imageGCHighThresholdPercent: 100
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         imageGCLowThresholdPercent: 80
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         imageMaximumGCAge: 0s
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         imageMinimumGCAge: 2m0s
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         imagePullCredentialsVerificationPolicy: NeverVerifyPreloadedImages
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         iptablesDropBit: 15
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         iptablesMasqueradeBit: 14
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         kind: KubeletConfiguration
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         kubeAPIBurst: 100
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         kubeAPIQPS: 50
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         localStorageCapacityIsolation: true
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         logging:
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:           flushFrequency: 5s
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:           format: text
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:           options:
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:             json:
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:               infoBufferSize: "0"
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:             text:
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:               infoBufferSize: "0"
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:           verbosity: 0
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         makeIPTablesUtilChains: true
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         maxOpenFiles: 1000000
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         maxPods: 110
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         memoryManagerPolicy: None
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         memoryReservationPolicy: None
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         memorySwap: {}
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         mergeDefaultEvictionSettings: false
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         nodeLeaseDurationSeconds: 40
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         nodeStatusMaxImages: 50
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         nodeStatusReportFrequency: 5m0s
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         nodeStatusUpdateFrequency: 10s
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         oomScoreAdj: -999
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         podLogsDir: /var/log/pods
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         podPidsLimit: -1
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         port: 10250
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         providerID: kind://docker/multi-node-lab/multi-node-lab-worker
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         registerNode: true
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         registryBurst: 10
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         registryPullQPS: 5
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         resolvConf: /etc/resolv.conf
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         rotateCertificates: true
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         runtimeRequestTimeout: 2m0s
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         seccompDefault: false
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         serializeImagePulls: true
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         shutdownGracePeriod: 0s
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         shutdownGracePeriodCriticalPods: 0s
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         staticPodPath: /etc/kubernetes/manifests
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         streamingConnectionIdleTimeout: 4h0m0s
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         syncFrequency: 1m0s
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         topologyManagerPolicy: none
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         topologyManagerScope: container
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         volumePluginDir: /usr/libexec/kubernetes/kubelet-plugins/volume/exec/
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         volumeStatsAggPeriod: 1m0s
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:  >
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]: I1118 14:22:25.943442     236 server.go:545] "Kubelet version" kubeletVersion="v1.37.0"
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]: I1118 14:22:25.944026     236 server.go:547] "Golang settings" GOGC="" GOMAXPROCS="" GOTRACEBACK=""
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]: I1118 14:22:25.944151     236 watchdog_linux.go:94] "Systemd watchdog is not enabled"
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]: I1118 14:22:25.944179     236 watchdog_linux.go:137] "Systemd watchdog is not enabled or the interval is invalid, so health checking will not be started."
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]: I1118 14:22:25.947196     236 server.go:1036] "Client rotation is on, will bootstrap in background"
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]: I1118 14:22:25.969309     236 dynamic_cafile_content.go:161] "Starting controller" name="client-ca-bundle::/etc/kubernetes/pki/ca.crt"
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]: I1118 14:22:25.997408     236 server.go:1502] "Using cgroup driver setting received from the CRI runtime" cgroupDriver="systemd"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.042997     236 server.go:919] "NoSwap is set due to memorySwapBehavior not specified" memorySwapBehavior="" FailSwapOn=false
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.043239     236 swap_util.go:119] "Swap is on" /proc/swaps contents=<
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]:         Filename                                Type                Size                Used                Priority
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]:         /dev/sdc                                partition        2097152                1624                -2
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]:  >
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.043910     236 container_manager_linux.go:273] "Container manager verified user specified cgroup-root exists" cgroupRoot=["kubelet"]
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.043978     236 container_manager_linux.go:278] "Creating Container Manager object based on Node Config" nodeConfig={"NodeName":"multi-node-lab-worker","RuntimeCgroupsName":"/system.slice/containerd.service","SystemCgroupsName":"","KubeletCgroupsName":"","KubeletOOMScoreAdj":-999,"ContainerRuntime":"","CgroupsPerQOS":true,"CgroupRoot":"/kubelet","CgroupDriver":"systemd","KubeletRootDir":"/var/lib/kubelet","ProtectKernelDefaults":false,"KubeReservedCgroupName":"","SystemReservedCgroupName":"","ReservedSystemCPUs":{},"EnforceNodeAllocatable":{"pods":{}},"KubeReserved":null,"SystemReserved":null,"HardEvictionThresholds":[],"QOSReserved":{},"CPUManagerPolicy":"none","CPUManagerPolicyOptions":null,"TopologyManagerScope":"container","CPUManagerReconcilePeriod":10000000000,"MemoryManagerPolicy":"None","MemoryManagerReservedMemory":null,"MemoryReservationPolicy":"None","MemoryThrottlingFactor":null,"PodPidsLimit":-1,"EnforceCPULimits":true,"CPUCFSQuotaPeriod":100000000,"TopologyManagerPolicy":"none","TopologyManagerPolicyOptions":null,"CgroupVersion":2}
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.044592     236 topology_manager.go:183] "Creating topology manager with none policy"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.044614     236 container_manager_linux.go:310] "Creating device plugin manager"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.045698     236 container_manager_linux.go:319] "Creating Dynamic Resource Allocation (DRA) manager"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.082411     236 state_mem.go:45] "Initialized" logger="CPUManager state memory"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.083911     236 kubelet.go:512] "Attempting to sync node with API server"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.083965     236 kubelet.go:389] "Adding static pod path" path="/etc/kubernetes/manifests"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.084055     236 kubelet.go:400] "Adding apiserver pod source"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.084086     236 apiserver.go:41] "Waiting for node sync before watching apiserver pods"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.087448     236 kuberuntime_manager.go:315] "Container runtime initialized" containerRuntime="containerd" version="v2.3.4" apiVersion="v1"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.129880     236 kubelet.go:1011] "ClusterTrustBundle informer will be started eventually once a trust bundle is requested"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: W1118 14:22:26.130295     236 probe.go:275] Flexvolume plugin directory at /usr/libexec/kubernetes/kubelet-plugins/volume/exec/ does not exist. Recreating.
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.138523     236 podcertificatemanager.go:340] "podcertificate.IssuingManager starting up"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.189680     236 server.go:1336] "Started kubelet"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.199479     236 server.go:196] "Starting to listen" address="0.0.0.0" port=10250
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.206721     236 ratelimit.go:56] "Setting rate limiting for endpoint" service="podresources" qps=100 burstTokens=10
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.206835     236 server_v1.go:49] "podresources" method="list" useActivePods=true
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.209456     236 server.go:365] "Adding debug handlers to kubelet server"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.210687     236 server.go:267] "Starting to serve the podresources API" endpoint="unix:/var/lib/kubelet/pod-resources/kubelet.sock"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.224594     236 server.go:293] "Starting to serve the pods API" endpoint="unix:/var/lib/kubelet/pods-api/pods-api.sock"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.247517     236 fs_resource_analyzer.go:69] "Starting FS ResourceAnalyzer"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.247868     236 dynamic_serving_content.go:135] "Starting controller" name="kubelet-server-cert-files::/var/lib/kubelet/pki/kubelet.crt::/var/lib/kubelet/pki/kubelet.key"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.248144     236 tlsconfig.go:243] "Starting DynamicServingCertificateController"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.250583     236 volume_manager.go:331] "Starting Kubelet Volume Manager"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: E1118 14:22:26.251489     236 kubelet_node_status.go:396] "Error getting the current node from lister" err="node \"multi-node-lab-worker\" not found"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: E1118 14:22:26.252250     236 kubelet.go:3596] "Unable to register mirror pod because node is not registered yet" err="node \"multi-node-lab-worker\" not found" node="multi-node-lab-worker"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.252483     236 desired_state_of_world_populator.go:146] "Desired state populator starts to run"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.252668     236 reconciler.go:29] "Reconciler: start to sync state"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.263333     236 factory.go:222] Registration of the systemd container factory successfully
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.263520     236 factory.go:220] Registration of the crio container factory failed: Get "http://%2Fvar%2Frun%2Fcrio%2Fcrio.sock/info": dial unix /var/run/crio/crio.sock: connect: no such file or directory
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.268653     236 factory.go:222] Registration of the containerd container factory successfully
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.325149     236 cpu_manager.go:239] "Starting" policy="none"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.325189     236 cpu_manager.go:240] "Reconciling" reconcilePeriod="10s"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.325226     236 state_mem.go:45] "Initialized" logger="CPUManager state checkpoint.CPUManager state memory"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.325239     236 state_checkpoint.go:191] "trying to load v4 CPU manager checkpoint" logger="CPUManager state checkpoint"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.349478     236 policy_none.go:51] "Start"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.350050     236 memory_manager.go:209] "Starting memorymanager" policy="None"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.350612     236 state_mem.go:39] "Initializing new in-memory state store" logger="Memory Manager state checkpoint"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: E1118 14:22:26.353606     236 kubelet_node_status.go:396] "Error getting the current node from lister" err="node \"multi-node-lab-worker\" not found"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: E1118 14:22:26.353712     236 kubelet.go:3596] "Unable to register mirror pod because node is not registered yet" err="node \"multi-node-lab-worker\" not found" node="multi-node-lab-worker"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.364110     236 policy_none.go:47] "Start"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.402391     236 kubelet_network_linux.go:53] "Initialized iptables rules." protocol="IPv4"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.417286     236 kubelet_network_linux.go:53] "Initialized iptables rules." protocol="IPv6"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.419485     236 status_manager.go:283] "Starting to sync pod status with apiserver"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.419628     236 kubelet.go:2673] "Starting kubelet main sync loop"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: E1118 14:22:26.419711     236 kubelet.go:2697] "Skipping pod synchronization" err="[container runtime status check may not have completed yet, PLEG is not healthy: pleg has yet to be successful]"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: E1118 14:22:26.447131     236 nodelease.go:50] "Failed to get node when trying to set owner ref to the node lease" err="nodes \"multi-node-lab-worker\" not found" node="multi-node-lab-worker"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: E1118 14:22:26.452427     236 kubelet.go:3596] "Unable to register mirror pod because node is not registered yet" err="node \"multi-node-lab-worker\" not found" node="multi-node-lab-worker"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: E1118 14:22:26.456436     236 kubelet_node_status.go:396] "Error getting the current node from lister" err="node \"multi-node-lab-worker\" not found"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: E1118 14:22:26.523415     236 kubelet.go:2697] "Skipping pod synchronization" err="container runtime status check may not have completed yet"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: E1118 14:22:26.552682     236 kubelet.go:3596] "Unable to register mirror pod because node is not registered yet" err="node \"multi-node-lab-worker\" not found" node="multi-node-lab-worker"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: E1118 14:22:26.554170     236 manager.go:550] "Failed to read data from checkpoint" err="checkpoint is not found" checkpoint="kubelet_internal_checkpoint"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.556457     236 eviction_manager.go:193] "Eviction manager: starting control loop"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: E1118 14:22:26.556580     236 kubelet_node_status.go:396] "Error getting the current node from lister" err="node \"multi-node-lab-worker\" not found"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.556489     236 container_log_manager.go:146] "Initializing container log rotate workers" workers=1 monitorPeriod="10s"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.560481     236 plugin_manager.go:121] "Starting Kubelet Plugin Manager"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: E1118 14:22:26.563149     236 eviction_manager.go:280] "eviction manager: failed to check if we have separate container filesystem. Ignoring." err="no imagefs label for configured runtime"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: E1118 14:22:26.563237     236 eviction_manager.go:305] "Eviction manager: failed to get summary stats" err="failed to get node info: node \"multi-node-lab-worker\" not found"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: E1118 14:22:26.652951     236 kubelet.go:3596] "Unable to register mirror pod because node is not registered yet" err="node \"multi-node-lab-worker\" not found" node="multi-node-lab-worker"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.671184     236 kubelet_node_status.go:75] "Attempting to register node" node="multi-node-lab-worker"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.717657     236 kubelet_node_status.go:78] "Successfully registered node" node="multi-node-lab-worker"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.962762     236 kuberuntime_manager.go:2315] "Updating runtime config through cri with podcidr" CIDR="10.244.1.0/24"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.965025     236 kubelet_network.go:48] "Updating Pod CIDR" originalPodCIDR="" newPodCIDR="10.244.1.0/24"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.966525     236 transport.go:147] "Certificate rotation detected, shutting down client connections to start using new credentials"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.967298     236 reflector.go:664] "Warning: watch ended with error" reflector="k8s.io/client-go/informers/factory.go:178" type="*v1.Service" err="very short watch: k8s.io/client-go/informers/factory.go:178: Unexpected watch close - watch lasted less than a second and no items received"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.969550     236 reflector.go:664] "Warning: watch ended with error" reflector="k8s.io/client-go/informers/factory.go:178" type="*v1.PodCertificateRequest" err="very short watch: k8s.io/client-go/informers/factory.go:178: Unexpected watch close - watch lasted less than a second and no items received"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.969653     236 reflector.go:664] "Warning: watch ended with error" reflector="k8s.io/client-go/informers/factory.go:178" type="*v1.RuntimeClass" err="very short watch: k8s.io/client-go/informers/factory.go:178: Unexpected watch close - watch lasted less than a second and no items received"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.969715     236 reflector.go:664] "Warning: watch ended with error" reflector="k8s.io/client-go/informers/factory.go:178" type="*v1.CSIDriver" err="very short watch: k8s.io/client-go/informers/factory.go:178: Unexpected watch close - watch lasted less than a second and no items received"
+Nov 18 14:22:27 multi-node-lab-worker kubelet[236]: I1118 14:22:27.086846     236 apiserver.go:51] "Watching apiserver"
+Nov 18 14:22:27 multi-node-lab-worker kubelet[236]: I1118 14:22:27.156835     236 server.go:177] "Pod update broadcasted" podUID="ba31c2d9-900b-4931-b256-1fc040238159" type="ADDED"
+Nov 18 14:22:27 multi-node-lab-worker kubelet[236]: I1118 14:22:27.162864     236 reconciler_common.go:251] "operationExecutor.VerifyControllerAttachedVolume started for volume \"nri-plugin\" (UniqueName: \"kubernetes.io/host-path/ba31c2d9-900b-4931-b256-1fc040238159-nri-plugin\") pod \"kindnet-qlp6w\" (UID: \"ba31c2d9-900b-4931-b256-1fc040238159\") " pod="kube-system/kindnet-qlp6w"
+Nov 18 14:22:27 multi-node-lab-worker kubelet[236]: I1118 14:22:27.162953     236 reconciler_common.go:251] "operationExecutor.VerifyControllerAttachedVolume started for volume \"kube-api-access-5d4kd\" (UniqueName: \"kubernetes.io/projected/ba31c2d9-900b-4931-b256-1fc040238159-kube-api-access-5d4kd\") pod \"kindnet-qlp6w\" (UID: \"ba31c2d9-900b-4931-b256-1fc040238159\") " pod="kube-system/kindnet-qlp6w"
+Nov 18 14:22:27 multi-node-lab-worker kubelet[236]: I1118 14:22:27.162992     236 reconciler_common.go:251] "operationExecutor.VerifyControllerAttachedVolume started for volume \"cni-cfg\" (UniqueName: \"kubernetes.io/host-path/ba31c2d9-900b-4931-b256-1fc040238159-cni-cfg\") pod \"kindnet-qlp6w\" (UID: \"ba31c2d9-900b-4931-b256-1fc040238159\") " pod="kube-system/kindnet-qlp6w"
+Nov 18 14:22:27 multi-node-lab-worker kubelet[236]: I1118 14:22:27.163023     236 reconciler_common.go:251] "operationExecutor.VerifyControllerAttachedVolume started for volume \"xtables-lock\" (UniqueName: \"kubernetes.io/host-path/ba31c2d9-900b-4931-b256-1fc040238159-xtables-lock\") pod \"kindnet-qlp6w\" (UID: \"ba31c2d9-900b-4931-b256-1fc040238159\") " pod="kube-system/kindnet-qlp6w"
+Nov 18 14:22:27 multi-node-lab-worker kubelet[236]: I1118 14:22:27.163540     236 reconciler_common.go:251] "operationExecutor.VerifyControllerAttachedVolume started for volume \"lib-modules\" (UniqueName: \"kubernetes.io/host-path/ba31c2d9-900b-4931-b256-1fc040238159-lib-modules\") pod \"kindnet-qlp6w\" (UID: \"ba31c2d9-900b-4931-b256-1fc040238159\") " pod="kube-system/kindnet-qlp6w"
+Nov 18 14:22:27 multi-node-lab-worker kubelet[236]: I1118 14:22:27.181454     236 server.go:177] "Pod update broadcasted" podUID="bf89fb3d-a95e-485c-bad8-492fb2c7d9d3" type="ADDED"
+Nov 18 14:22:27 multi-node-lab-worker kubelet[236]: I1118 14:22:27.269654     236 desired_state_of_world_populator.go:154] "Finished populating initial desired state of world"
+Nov 18 14:22:27 multi-node-lab-worker kubelet[236]: I1118 14:22:27.365362     236 reconciler_common.go:251] "operationExecutor.VerifyControllerAttachedVolume started for volume \"kube-proxy\" (UniqueName: \"kubernetes.io/configmap/bf89fb3d-a95e-485c-bad8-492fb2c7d9d3-kube-proxy\") pod \"kube-proxy-qsmkp\" (UID: \"bf89fb3d-a95e-485c-bad8-492fb2c7d9d3\") " pod="kube-system/kube-proxy-qsmkp"
+Nov 18 14:22:27 multi-node-lab-worker kubelet[236]: I1118 14:22:27.365431     236 reconciler_common.go:251] "operationExecutor.VerifyControllerAttachedVolume started for volume \"xtables-lock\" (UniqueName: \"kubernetes.io/host-path/bf89fb3d-a95e-485c-bad8-492fb2c7d9d3-xtables-lock\") pod \"kube-proxy-qsmkp\" (UID: \"bf89fb3d-a95e-485c-bad8-492fb2c7d9d3\") " pod="kube-system/kube-proxy-qsmkp"
+Nov 18 14:22:27 multi-node-lab-worker kubelet[236]: I1118 14:22:27.365466     236 reconciler_common.go:251] "operationExecutor.VerifyControllerAttachedVolume started for volume \"lib-modules\" (UniqueName: \"kubernetes.io/host-path/bf89fb3d-a95e-485c-bad8-492fb2c7d9d3-lib-modules\") pod \"kube-proxy-qsmkp\" (UID: \"bf89fb3d-a95e-485c-bad8-492fb2c7d9d3\") " pod="kube-system/kube-proxy-qsmkp"
+Nov 18 14:22:27 multi-node-lab-worker kubelet[236]: I1118 14:22:27.365500     236 reconciler_common.go:251] "operationExecutor.VerifyControllerAttachedVolume started for volume \"kube-api-access-pgl85\" (UniqueName: \"kubernetes.io/projected/bf89fb3d-a95e-485c-bad8-492fb2c7d9d3-kube-api-access-pgl85\") pod \"kube-proxy-qsmkp\" (UID: \"bf89fb3d-a95e-485c-bad8-492fb2c7d9d3\") " pod="kube-system/kube-proxy-qsmkp"
+Nov 18 14:22:30 multi-node-lab-worker kubelet[236]: I1118 14:22:30.863486     236 server.go:177] "Pod update broadcasted" podUID="bf89fb3d-a95e-485c-bad8-492fb2c7d9d3" type="MODIFIED"
+Nov 18 14:22:30 multi-node-lab-worker kubelet[236]: I1118 14:22:30.895700     236 server.go:177] "Pod update broadcasted" podUID="ba31c2d9-900b-4931-b256-1fc040238159" type="MODIFIED"
+Nov 18 14:22:37 multi-node-lab-worker kubelet[236]: I1118 14:22:37.892310     236 server.go:177] "Pod update broadcasted" podUID="bf89fb3d-a95e-485c-bad8-492fb2c7d9d3" type="MODIFIED"
+Nov 18 14:22:42 multi-node-lab-worker kubelet[236]: I1118 14:22:42.446010     236 server.go:177] "Pod update broadcasted" podUID="ba31c2d9-900b-4931-b256-1fc040238159" type="MODIFIED"
+Nov 18 14:22:42 multi-node-lab-worker kubelet[236]: I1118 14:22:42.520770     236 pod_startup_latency_tracker.go:144] "Observed pod startup duration" pod="kube-system/kube-proxy-qsmkp" podStartSLOduration=16.520749695 podStartE2EDuration="16.520749695s" totalImagesPullingTime="0s" totalInitContainerRuntime="0s" isStatefulPod=true podCreationTimestamp="2026-11-18 14:22:26 +0000 UTC" imagePullSessionsCount=0 imagePullSessionsStartsCount=0 observedRunningTime="2026-11-18 14:22:38.0488578 +0000 UTC m=+12.719691301" watchObservedRunningTime="2026-11-18 14:22:42.520749695 +0000 UTC m=+17.191583196"
+Nov 18 14:22:52 multi-node-lab-worker kubelet[236]: I1118 14:22:52.613057     236 kubelet_node_status.go:431] "Fast updating node status as it just became ready"
+Nov 18 14:24:00 multi-node-lab-worker kubelet[236]: I1118 14:24:00.421607     236 server.go:177] "Pod update broadcasted" podUID="ba31c2d9-900b-4931-b256-1fc040238159" type="MODIFIED"
+Nov 18 14:24:00 multi-node-lab-worker kubelet[236]: I1118 14:24:00.446443     236 pod_startup_latency_tracker.go:144] "Observed pod startup duration" pod="kube-system/kindnet-qlp6w" podStartSLOduration=94.446258267 podStartE2EDuration="1m34.446258267s" totalImagesPullingTime="0s" totalInitContainerRuntime="0s" isStatefulPod=true podCreationTimestamp="2026-11-18 14:22:26 +0000 UTC" imagePullSessionsCount=0 imagePullSessionsStartsCount=0 observedRunningTime="2026-11-18 14:22:42.527172995 +0000 UTC m=+17.198006596" watchObservedRunningTime="2026-11-18 14:24:00.446258267 +0000 UTC m=+95.117091768"
+Nov 18 14:38:59 multi-node-lab-worker kubelet[236]: I1118 14:38:59.678133     236 server.go:177] "Pod update broadcasted" podUID="df600073-4761-4f55-a937-87be0daa5428" type="ADDED"
+Nov 18 14:38:59 multi-node-lab-worker kubelet[236]: I1118 14:38:59.684391     236 reconciler_common.go:251] "operationExecutor.VerifyControllerAttachedVolume started for volume \"kube-api-access-jcjt7\" (UniqueName: \"kubernetes.io/projected/df600073-4761-4f55-a937-87be0daa5428-kube-api-access-jcjt7\") pod \"nginx-demo-79984b5976-vq5v5\" (UID: \"df600073-4761-4f55-a937-87be0daa5428\") " pod="default/nginx-demo-79984b5976-vq5v5"
+Nov 18 14:39:00 multi-node-lab-worker kubelet[236]: I1118 14:39:00.342285     236 server.go:177] "Pod update broadcasted" podUID="df600073-4761-4f55-a937-87be0daa5428" type="MODIFIED"
+Nov 18 14:39:36 multi-node-lab-worker kubelet[236]: I1118 14:39:36.775124     236 server.go:177] "Pod update broadcasted" podUID="df600073-4761-4f55-a937-87be0daa5428" type="MODIFIED"
+Nov 18 14:39:36 multi-node-lab-worker kubelet[236]: I1118 14:39:36.816639     236 pod_startup_latency_tracker.go:144] "Observed pod startup duration" pod="default/nginx-demo-79984b5976-vq5v5" podStartSLOduration=1.768375421 podStartE2EDuration="37.816613492s" totalImagesPullingTime="36.048238071s" totalInitContainerRuntime="0s" isStatefulPod=false podCreationTimestamp="2026-11-18 14:38:59 +0000 UTC" imagePullSessionsCount=1 imagePullSessionsStartsCount=0 observedRunningTime="2026-11-18 14:39:36.816105592 +0000 UTC m=+1031.486939193" watchObservedRunningTime="2026-11-18 14:39:36.816613492 +0000 UTC m=+1031.487446993"
+Nov 18 14:40:38 multi-node-lab-worker kubelet[236]: I1118 14:40:38.274695     236 server.go:177] "Pod update broadcasted" podUID="2c49306b-9615-42d8-a118-174885dfb0f4" type="ADDED"
+Nov 18 14:40:38 multi-node-lab-worker kubelet[236]: I1118 14:40:38.373028     236 reconciler_common.go:251] "operationExecutor.VerifyControllerAttachedVolume started for volume \"kube-api-access-6wd5t\" (UniqueName: \"kubernetes.io/projected/2c49306b-9615-42d8-a118-174885dfb0f4-kube-api-access-6wd5t\") pod \"nginx-demo-79984b5976-c66hh\" (UID: \"2c49306b-9615-42d8-a118-174885dfb0f4\") " pod="default/nginx-demo-79984b5976-c66hh"
+Nov 18 14:40:39 multi-node-lab-worker kubelet[236]: I1118 14:40:39.105313     236 server.go:177] "Pod update broadcasted" podUID="2c49306b-9615-42d8-a118-174885dfb0f4" type="MODIFIED"
+Nov 18 14:40:39 multi-node-lab-worker kubelet[236]: I1118 14:40:39.358242     236 server.go:177] "Pod update broadcasted" podUID="2c49306b-9615-42d8-a118-174885dfb0f4" type="MODIFIED"

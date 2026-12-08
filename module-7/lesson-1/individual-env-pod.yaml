@@ -1,0 +1,29 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: fleetrify-env-pod
+  namespace: config-lab
+spec:
+  containers:
+  - name: fleetrify-api
+    image: busybox:1.36
+    command:
+    - sh
+    - -c
+    - "env | sort && sleep 3600"
+    env:
+    - name: PORT
+      valueFrom:
+        configMapKeyRef:
+          name: fleetrify-config
+          key: PORT
+    - name: NODE_ENV
+      valueFrom:
+        configMapKeyRef:
+          name: fleetrify-config
+          key: NODE_ENV
+    - name: LOG_LEVEL
+      valueFrom:
+        configMapKeyRef:
+          name: fleetrify-config
+          key: LOG_LEVEL

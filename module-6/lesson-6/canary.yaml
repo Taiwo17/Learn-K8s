@@ -1,0 +1,35 @@
+apiVersion: gateway.networking.k8s.io/v1
+kind: HTTPRoute
+metadata:
+  annotations:
+    kubectl.kubernetes.io/last-applied-configuration: |
+      {"apiVersion":"gateway.networking.k8s.io/v1","kind":"HTTPRoute","metadata":{"annotations":{},"name":"fleetrify-canary-route","namespace":"fleetrify"},"spec":{"hostnames":["www.example.com"],"parentRefs":[{"name":"eg"}],"rules":[{"backendRefs":[{"name":"backend-v1","port":80,"weight":90},{"name":"backend-v2","port":80,"weight":10}],"matches":[{"path":{"type":"PathPrefix","value":"/canary"}}]}]}}
+  creationTimestamp: "2026-11-24T14:18:39Z"
+  generation: 1
+  name: fleetrify-canary-route
+  namespace: fleetrify
+  resourceVersion: "290397"
+  uid: d8ee95e9-40db-497d-97bf-2fd57219000d
+spec:
+  hostnames:
+  - www.example.com
+  parentRefs:
+  - group: gateway.networking.k8s.io
+    kind: Gateway
+    name: eg
+  rules:
+  - backendRefs:
+    - group: ""
+      kind: Service
+      name: backend-v1
+      port: 80
+      weight: 90
+    - group: ""
+      kind: Service
+      name: backend-v2
+      port: 80
+      weight: 10
+    matches:
+    - path:
+        type: PathPrefix
+        value: /canary

@@ -1,0 +1,118 @@
+apiVersion: v1
+items:
+- apiVersion: v1
+  kind: Pod
+  metadata:
+    annotations:
+      cni.projectcalico.org/containerID: 50bd963d16d6e0e9712baf849f97481e5b4fdbe7c89033b3bca1498f999a34aa
+      cni.projectcalico.org/podIP: 192.168.116.132/32
+      cni.projectcalico.org/podIPs: 192.168.116.132/32
+    creationTimestamp: "2026-11-29T20:26:34Z"
+    generateName: frontend-cfb78b445-
+    generation: 1
+    labels:
+      app: frontend
+      pod-template-hash: cfb78b445
+    name: frontend-cfb78b445-f5lhv
+    namespace: no-api-access-lab
+    ownerReferences:
+    - apiVersion: apps/v1
+      blockOwnerDeletion: true
+      controller: true
+      kind: ReplicaSet
+      name: frontend-cfb78b445
+      uid: fe4f3ff6-815c-4f5c-bcd4-3e1e13fd757b
+    resourceVersion: "368393"
+    uid: 19f6ea9d-8f85-4e37-a81d-a3a6722ef77b
+  spec:
+    containers:
+    - image: nginx:1.27
+      imagePullPolicy: IfNotPresent
+      name: nginx
+      ports:
+      - containerPort: 80
+        name: http
+        protocol: TCP
+      resources: {}
+      terminationMessagePath: /dev/termination-log
+      terminationMessagePolicy: File
+    dnsPolicy: ClusterFirst
+    enableServiceLinks: true
+    nodeName: network-policy-lab-control-plane
+    preemptionPolicy: PreemptLowerPriority
+    priority: 0
+    restartPolicy: Always
+    schedulerName: default-scheduler
+    securityContext: {}
+    serviceAccount: frontend
+    serviceAccountName: frontend
+    terminationGracePeriodSeconds: 30
+    tolerations:
+    - effect: NoExecute
+      key: node.kubernetes.io/not-ready
+      operator: Exists
+      tolerationSeconds: 300
+    - effect: NoExecute
+      key: node.kubernetes.io/unreachable
+      operator: Exists
+      tolerationSeconds: 300
+  status:
+    conditions:
+    - lastProbeTime: null
+      lastTransitionTime: "2026-11-29T20:26:43Z"
+      observedGeneration: 1
+      status: "True"
+      type: PodReadyToStartContainers
+    - lastProbeTime: null
+      lastTransitionTime: "2026-11-29T20:26:34Z"
+      observedGeneration: 1
+      status: "True"
+      type: Initialized
+    - lastProbeTime: null
+      lastTransitionTime: "2026-11-29T20:26:43Z"
+      observedGeneration: 1
+      status: "True"
+      type: Ready
+    - lastProbeTime: null
+      lastTransitionTime: "2026-11-29T20:26:43Z"
+      observedGeneration: 1
+      status: "True"
+      type: ContainersReady
+    - lastProbeTime: null
+      lastTransitionTime: "2026-11-29T20:26:34Z"
+      observedGeneration: 1
+      status: "True"
+      type: PodScheduled
+    containerStatuses:
+    - containerID: containerd://44e7a18ffd9c5b60016aacd838e00cd63d9cb928f726b2144b24f128547cfa90
+      image: docker.io/library/nginx:1.27
+      imageID: docker.io/library/nginx@sha256:6784fb0834aa7dbbe12e3d7471e69c290df3e6ba810dc38b34ae33d3c1c05f7d
+      lastState: {}
+      name: nginx
+      ready: true
+      resources: {}
+      restartCount: 0
+      started: true
+      state:
+        running:
+          startedAt: "2026-11-29T20:26:43Z"
+      user:
+        linux:
+          gid: 0
+          supplementalGroups:
+          - 0
+          uid: 0
+    hostIP: 172.18.0.4
+    hostIPs:
+    - ip: 172.18.0.4
+    observedGeneration: 1
+    phase: Running
+    podIP: 192.168.116.132
+    podIPs:
+    - ip: 192.168.116.132
+    qosClass: BestEffort
+    resources: {}
+    startTime: "2026-11-29T20:26:34Z"
+kind: List
+metadata:
+  resourceVersion: ""

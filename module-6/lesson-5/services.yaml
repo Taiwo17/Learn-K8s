@@ -1,0 +1,35 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: frontend-service
+  namespace: ingress-lab
+spec:
+  selector:
+    app: frontend
+  ports:
+  - port: 80
+    targetPort: 5678
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: backend-service
+  namespace: ingress-lab
+spec:
+  selector:
+    app: backend
+  ports:
+  - port: 80
+    targetPort: 5678
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: admin-service
+  namespace: ingress-lab
+spec:
+  selector:
+    app: admin
+  ports:
+  - port: 80
+    targetPort: 5678

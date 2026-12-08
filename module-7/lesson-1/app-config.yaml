@@ -1,0 +1,17 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: fleetrify-file-config
+  namespace: config-lab
+data:
+  app.properties: |
+    app.name=Fleetrify API
+    app.environment=production
+    app.port=5000
+    app.log_level=info 
+  feature-flags.json: |
+    {
+      "enableCaching": true
+      "enableNotifications": false
+      "enableAnalytics": true
+    }

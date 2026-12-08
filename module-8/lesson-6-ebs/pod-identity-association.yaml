@@ -1,0 +1,14 @@
+apiVersion: eksctl.io/v1alpha5
+kind: ClusterConfig
+
+metadata:
+  name: ebs-storage-lab
+  region: eu-north-1
+
+iam:
+  podIdentityAssociations:
+  - namespace: kube-system
+    serviceAccountName: ebs-csi-controller-sa
+    roleName: AmazonEKS_EBS_CSI_DriverRole
+    permissionPolicyARNs:
+    - arn:aws:iam::aws:policy/service-role/AmazonEBSCSIDriverPolicy

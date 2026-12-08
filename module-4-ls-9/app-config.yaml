@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+  namespace: configmap-lab
+data:
+  APP_NAME: "kubernetes-demo"
+  ENVIRONMENT: "development"
+  APP_PORT: "8080"
+  LOG_LEVEL: "debug"

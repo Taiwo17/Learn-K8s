@@ -1,0 +1,29 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: fleetrify-api
+  namespace: rollout-lab
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: fleetrify-api
+  strategy:
+    type: RollingUpdate
+  template:
+    metadata:
+      labels:
+        app: fleetrify-api
+    spec:
+      containers:
+      - name: api
+        image: nginx:1.27
+        ports:
+        - containerPort: 80
+        resources:
+          requests:
+            cpu: 100m
+            memory: 128Mi
+          limits:
+            cpu: 500m
+            memory: 256Mi

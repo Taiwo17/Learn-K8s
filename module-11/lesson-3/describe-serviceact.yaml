@@ -1,0 +1,6 @@
+Name:                payments-api
+Namespace:           payments
+Labels:              <none>
+Annotations:         <none>
+Image pull secrets:  <none>
+Events:              <none>

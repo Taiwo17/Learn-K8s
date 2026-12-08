@@ -1,0 +1,26 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application 
+metadata:
+  name: web-demo-helm-dev
+  namespace: argocd
+spec: 
+  project: default
+
+  source:
+    repoURL:  https://github.com/Taiwo17/Kubernetes-Gitops-Lab.git
+    targetRevision: main 
+    path: apps/web-demo/chart
+
+    helm:
+      releaseName: web-demo-dev 
+      valueFiles:
+        - values.yaml
+        - values-development.yaml
+    
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: web-demo-helm-dev
+    
+  syncPolicy:
+    syncOptions:
+      - CreateNamespace=true

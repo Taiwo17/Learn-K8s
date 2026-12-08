@@ -1,0 +1,40 @@
+{
+    "Role": {
+        "Path": "/",
+        "RoleName": "learning-eks-node-role",
+        "RoleId": "AROA4AD3TGMQGJMSZRKIS",
+        "Arn": "arn:aws:iam::824892928800:role/learning-eks-node-role",
+        "CreateDate": "2026-12-05T17:21:31+00:00",
+        "AssumeRolePolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+                {
+                    "Effect": "Allow",
+                    "Principal": {
+                        "Service": "ec2.amazonaws.com"
+                    },
+                    "Action": "sts:AssumeRole"
+                }
+            ]
+        },
+        "MaxSessionDuration": 3600,
+        "Tags": [
+            {
+                "Key": "ManagedBy",
+                "Value": "Terraform"
+            },
+            {
+                "Key": "Project",
+                "Value": "kubernetes-learning"
+            },
+            {
+                "Key": "Environment",
+                "Value": "learning"
+            }
+        ],
+        "RoleLastUsed": {
+            "LastUsedDate": "2026-12-06T09:24:25+00:00",
+            "Region": "eu-north-1"
+        }
+    }
+}

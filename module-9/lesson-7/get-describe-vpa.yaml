@@ -1,0 +1,52 @@
+apiVersion: autoscaling.k8s.io/v1
+kind: VerticalPodAutoscaler
+metadata:
+  annotations:
+    kubectl.kubernetes.io/last-applied-configuration: |
+      {"apiVersion":"autoscaling.k8s.io/v1","kind":"VerticalPodAutoscaler","metadata":{"annotations":{},"name":"api-vpa","namespace":"autoscaling-lab"},"spec":{"resourcePolicy":{"containerPolicies":[{"containerName":"*","controlledResources":["cpu","memory"],"maxAllowed":{"cpu":"500m","memory":"512Mi"},"minAllowed":{"cpu":"50m","memory":"64Mi"}}]},"targetRef":{"apiVersion":"apps/v1","kind":"Deployment","name":"api"},"updatePolicy":{"updateMode":"Off"}}}
+  creationTimestamp: "2026-11-28T11:15:16Z"
+  generation: 1
+  name: api-vpa
+  namespace: autoscaling-lab
+  resourceVersion: "291951"
+  uid: 536d4298-ee21-43c5-9597-5c9e5bbbbd72
+spec:
+  resourcePolicy:
+    containerPolicies:
+    - containerName: '*'
+      controlledResources:
+      - cpu
+      - memory
+      maxAllowed:
+        cpu: 500m
+        memory: 512Mi
+      minAllowed:
+        cpu: 50m
+        memory: 64Mi
+  targetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: api
+  updatePolicy:
+    updateMode: "Off"
+status:
+  conditions:
+  - lastTransitionTime: "2026-11-28T11:16:04Z"
+    status: "True"
+    type: RecommendationProvided
+  observedGeneration: 1
+  recommendation:
+    containerRecommendations:
+    - containerName: api
+      lowerBound:
+        cpu: 50m
+        memory: 250Mi
+      target:
+        cpu: 50m
+        memory: 250Mi
+      uncappedTarget:
+        cpu: 25m
+        memory: 250Mi
+      upperBound:
+        cpu: 500m
+        memory: 512Mi

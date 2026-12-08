@@ -1,0 +1,12 @@
+Name:         default-deny-all
+Namespace:    fleetrify
+Created on:   2026-11-24 17:22:55 +0100 WAT
+Labels:       <none>
+Annotations:  <none>
+Spec:
+  PodSelector:     <none> (Allowing the specific traffic to all pods in this namespace)
+  Allowing ingress traffic:
+    <none> (Selected pods are isolated for ingress connectivity)
+  Allowing egress traffic:
+    <none> (Selected pods are isolated for egress connectivity)
+  Policy Types: Ingress, Egress

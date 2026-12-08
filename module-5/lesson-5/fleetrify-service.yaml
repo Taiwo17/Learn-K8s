@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: fleefrify-api
+  namespace: autoscaling-lab
+spec:
+  selector:
+    app: fleefrify-api
+  ports:
+  - port: 80
+    targetPort: 80

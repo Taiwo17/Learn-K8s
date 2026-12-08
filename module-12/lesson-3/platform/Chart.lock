@@ -1,0 +1,6 @@
+dependencies:
+- name: local-message
+  repository: file://charts/local-message
+  version: 0.1.0
+digest: sha256:9e5ff71d893fbe44539914a868b46134efd8189cb626016f5aa7a6911da80354
+generated: "2026-12-01T10:03:03.160356832+01:00"

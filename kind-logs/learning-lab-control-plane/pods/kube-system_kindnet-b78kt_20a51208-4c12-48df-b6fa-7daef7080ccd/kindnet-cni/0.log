@@ -1,0 +1,314 @@
+2026-11-18T11:28:01.636794452Z stderr F I1118 11:28:01.636446       1 main.go:413] probe TCP address learning-lab-control-plane:6443
+2026-11-18T11:28:01.645238653Z stderr F I1118 11:28:01.644670       1 main.go:114] connected to apiserver: https://learning-lab-control-plane:6443
+2026-11-18T11:28:01.645273853Z stderr F I1118 11:28:01.645114       1 main.go:144] hostIP = 172.18.0.2
+2026-11-18T11:28:01.645279153Z stderr F podIP = 172.18.0.2
+2026-11-18T11:28:01.645449253Z stderr F I1118 11:28:01.645300       1 main.go:153] setting mtu 1500 for CNI 
+2026-11-18T11:28:01.646058053Z stderr F I1118 11:28:01.645531       1 main.go:183] kindnetd IP family: "ipv4"
+2026-11-18T11:28:01.646070253Z stderr F I1118 11:28:01.645575       1 main.go:187] noMask IPv4 subnets: [10.244.0.0/16]
+2026-11-18T11:28:01.723611156Z stderr F I1118 11:28:01.723369       1 controller.go:173] "Starting controller" name="kube-network-policies"
+2026-11-18T11:28:01.723638856Z stderr F I1118 11:28:01.723437       1 controller.go:178] "Waiting for the policy engine to become ready..."
+2026-11-18T11:28:02.224819775Z stderr F I1118 11:28:02.224539       1 controller.go:185] "Policy engine is ready."
+2026-11-18T11:28:02.224850975Z stderr F I1118 11:28:02.224599       1 metrics.go:72] Registering metrics
+2026-11-18T11:28:02.224885575Z stderr F I1118 11:28:02.224745       1 controller.go:462] "Syncing nftables rules" logger="nftables-sync"
+2026-11-18T11:28:02.225588275Z stderr F E1118 11:28:02.225117       1 controller.go:194] "reading nfqueue stats" err="open /proc/net/netfilter/nfnetlink_queue: no such file or directory" logger="metrics-collector"
+2026-11-18T11:28:02.347306179Z stderr F I1118 11:28:02.346924       1 controller.go:465] "Syncing nftables rules" logger="nftables-sync" elapsed="121.675804ms"
+2026-11-18T11:28:11.720185341Z stderr F I1118 11:28:11.719855       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:28:11.720450641Z stderr F I1118 11:28:11.720154       1 main.go:324] handling current node
+2026-11-18T11:28:21.723880832Z stderr F I1118 11:28:21.722884       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:28:21.724003932Z stderr F I1118 11:28:21.723220       1 main.go:324] handling current node
+2026-11-18T11:28:31.72784745Z stderr F I1118 11:28:31.727349       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:28:31.72791565Z stderr F I1118 11:28:31.727430       1 main.go:324] handling current node
+2026-11-18T11:28:41.728040913Z stderr F I1118 11:28:41.727583       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:28:41.728125513Z stderr F I1118 11:28:41.727675       1 main.go:324] handling current node
+2026-11-18T11:28:51.719766587Z stderr F I1118 11:28:51.719446       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:28:51.719825087Z stderr F I1118 11:28:51.719500       1 main.go:324] handling current node
+2026-11-18T11:29:01.728629263Z stderr F I1118 11:29:01.727729       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:29:01.728713663Z stderr F I1118 11:29:01.727870       1 main.go:324] handling current node
+2026-11-18T11:29:11.722968365Z stderr F I1118 11:29:11.722547       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:29:11.723014965Z stderr F I1118 11:29:11.722617       1 main.go:324] handling current node
+2026-11-18T11:29:21.729371584Z stderr F I1118 11:29:21.728140       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:29:21.729468384Z stderr F I1118 11:29:21.728474       1 main.go:324] handling current node
+2026-11-18T11:29:31.720223416Z stderr F I1118 11:29:31.719634       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:29:31.720324916Z stderr F I1118 11:29:31.719765       1 main.go:324] handling current node
+2026-11-18T11:29:41.720476594Z stderr F I1118 11:29:41.720166       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:29:41.720515694Z stderr F I1118 11:29:41.720234       1 main.go:324] handling current node
+2026-11-18T11:29:51.729823322Z stderr F I1118 11:29:51.727228       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:29:51.729927722Z stderr F I1118 11:29:51.727449       1 main.go:324] handling current node
+2026-11-18T11:30:01.718884392Z stderr F I1118 11:30:01.718547       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:30:01.718924592Z stderr F I1118 11:30:01.718605       1 main.go:324] handling current node
+2026-11-18T11:30:11.723403117Z stderr F I1118 11:30:11.723115       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:30:11.723438817Z stderr F I1118 11:30:11.723157       1 main.go:324] handling current node
+2026-11-18T11:30:21.719991021Z stderr F I1118 11:30:21.719261       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:30:21.720253421Z stderr F I1118 11:30:21.719676       1 main.go:324] handling current node
+2026-11-18T11:30:31.718565424Z stderr F I1118 11:30:31.718241       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:30:31.718605724Z stderr F I1118 11:30:31.718380       1 main.go:324] handling current node
+2026-11-18T11:30:41.727012501Z stderr F I1118 11:30:41.726692       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:30:41.727050201Z stderr F I1118 11:30:41.726759       1 main.go:324] handling current node
+2026-11-18T11:30:51.728306727Z stderr F I1118 11:30:51.727030       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:30:51.728400727Z stderr F I1118 11:30:51.727310       1 main.go:324] handling current node
+2026-11-18T11:31:01.72845796Z stderr F I1118 11:31:01.727594       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:31:01.72858976Z stderr F I1118 11:31:01.727857       1 main.go:324] handling current node
+2026-11-18T11:31:11.72847913Z stderr F I1118 11:31:11.727367       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:31:11.72859053Z stderr F I1118 11:31:11.727576       1 main.go:324] handling current node
+2026-11-18T11:31:21.72018951Z stderr F I1118 11:31:21.719206       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:31:21.72028901Z stderr F I1118 11:31:21.719437       1 main.go:324] handling current node
+2026-11-18T11:31:31.727169159Z stderr F I1118 11:31:31.726675       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:31:31.727302359Z stderr F I1118 11:31:31.726746       1 main.go:324] handling current node
+2026-11-18T11:31:41.726813444Z stderr F I1118 11:31:41.726512       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:31:41.726846244Z stderr F I1118 11:31:41.726565       1 main.go:324] handling current node
+2026-11-18T11:31:51.719643336Z stderr F I1118 11:31:51.718792       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:31:51.719719636Z stderr F I1118 11:31:51.718987       1 main.go:324] handling current node
+2026-11-18T11:32:01.719433942Z stderr F I1118 11:32:01.718550       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:32:01.719638142Z stderr F I1118 11:32:01.718769       1 main.go:324] handling current node
+2026-11-18T11:32:11.721391862Z stderr F I1118 11:32:11.720428       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:32:11.721482662Z stderr F I1118 11:32:11.720657       1 main.go:324] handling current node
+2026-11-18T11:32:21.725790873Z stderr F I1118 11:32:21.724578       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:32:21.725915473Z stderr F I1118 11:32:21.724833       1 main.go:324] handling current node
+2026-11-18T11:32:31.720332018Z stderr F I1118 11:32:31.719037       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:32:31.720523818Z stderr F I1118 11:32:31.719274       1 main.go:324] handling current node
+2026-11-18T11:32:41.724157669Z stderr F I1118 11:32:41.722934       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:32:41.72427207Z stderr F I1118 11:32:41.723192       1 main.go:324] handling current node
+2026-11-18T11:32:51.727619558Z stderr F I1118 11:32:51.727302       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:32:51.727658358Z stderr F I1118 11:32:51.727365       1 main.go:324] handling current node
+2026-11-18T11:33:01.720951349Z stderr F I1118 11:33:01.720040       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:33:01.721051349Z stderr F I1118 11:33:01.720330       1 main.go:324] handling current node
+2026-11-18T11:33:11.722932487Z stderr F I1118 11:33:11.722589       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:33:11.722970687Z stderr F I1118 11:33:11.722656       1 main.go:324] handling current node
+2026-11-18T11:33:21.719736203Z stderr F I1118 11:33:21.718953       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:33:21.719799402Z stderr F I1118 11:33:21.719090       1 main.go:324] handling current node
+2026-11-18T11:33:31.720290083Z stderr F I1118 11:33:31.719770       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:33:31.720344183Z stderr F I1118 11:33:31.719825       1 main.go:324] handling current node
+2026-11-18T11:33:41.727121575Z stderr F I1118 11:33:41.726766       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:33:41.727192775Z stderr F I1118 11:33:41.726827       1 main.go:324] handling current node
+2026-11-18T11:33:51.724867693Z stderr F I1118 11:33:51.724545       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:33:51.724906293Z stderr F I1118 11:33:51.724626       1 main.go:324] handling current node
+2026-11-18T11:34:01.727103593Z stderr F I1118 11:34:01.726824       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:34:01.727139493Z stderr F I1118 11:34:01.726894       1 main.go:324] handling current node
+2026-11-18T11:34:11.727160062Z stderr F I1118 11:34:11.726593       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:34:11.727231762Z stderr F I1118 11:34:11.726713       1 main.go:324] handling current node
+2026-11-18T11:34:21.719916746Z stderr F I1118 11:34:21.719395       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:34:21.720001045Z stderr F I1118 11:34:21.719619       1 main.go:324] handling current node
+2026-11-18T11:34:31.719266113Z stderr F I1118 11:34:31.718887       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:34:31.719303613Z stderr F I1118 11:34:31.718963       1 main.go:324] handling current node
+2026-11-18T11:34:41.72699937Z stderr F I1118 11:34:41.726489       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:34:41.727044771Z stderr F I1118 11:34:41.726644       1 main.go:324] handling current node
+2026-11-18T11:34:51.719166654Z stderr F I1118 11:34:51.718685       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:34:51.719208354Z stderr F I1118 11:34:51.718737       1 main.go:324] handling current node
+2026-11-18T11:35:01.728302662Z stderr F I1118 11:35:01.727930       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:35:01.728344162Z stderr F I1118 11:35:01.728021       1 main.go:324] handling current node
+2026-11-18T11:35:11.724457861Z stderr F I1118 11:35:11.723401       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:35:11.724568961Z stderr F I1118 11:35:11.723656       1 main.go:324] handling current node
+2026-11-18T11:35:21.720463394Z stderr F I1118 11:35:21.720162       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:35:21.720497594Z stderr F I1118 11:35:21.720228       1 main.go:324] handling current node
+2026-11-18T11:35:31.727681243Z stderr F I1118 11:35:31.726902       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:35:31.728073243Z stderr F I1118 11:35:31.727069       1 main.go:324] handling current node
+2026-11-18T11:35:41.727329417Z stderr F I1118 11:35:41.726753       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:35:41.727531717Z stderr F I1118 11:35:41.726823       1 main.go:324] handling current node
+2026-11-18T11:35:51.723920322Z stderr F I1118 11:35:51.722833       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:35:51.724019222Z stderr F I1118 11:35:51.722976       1 main.go:324] handling current node
+2026-11-18T11:36:01.720088976Z stderr F I1118 11:36:01.719437       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:36:01.720154276Z stderr F I1118 11:36:01.719517       1 main.go:324] handling current node
+2026-11-18T11:36:11.723409845Z stderr F I1118 11:36:11.722983       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:36:11.723454645Z stderr F I1118 11:36:11.723078       1 main.go:324] handling current node
+2026-11-18T11:36:21.724157121Z stderr F I1118 11:36:21.722942       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:36:21.72425472Z stderr F I1118 11:36:21.723143       1 main.go:324] handling current node
+2026-11-18T11:36:31.72347267Z stderr F I1118 11:36:31.722740       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:36:31.72362467Z stderr F I1118 11:36:31.722895       1 main.go:324] handling current node
+2026-11-18T11:36:41.724594293Z stderr F I1118 11:36:41.723743       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:36:41.724748993Z stderr F I1118 11:36:41.723905       1 main.go:324] handling current node
+2026-11-18T11:36:51.723680061Z stderr F I1118 11:36:51.722785       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:36:51.723774161Z stderr F I1118 11:36:51.722885       1 main.go:324] handling current node
+2026-11-18T11:37:01.728640909Z stderr F I1118 11:37:01.727709       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:37:01.728734509Z stderr F I1118 11:37:01.727818       1 main.go:324] handling current node
+2026-11-18T11:37:11.724886124Z stderr F I1118 11:37:11.724178       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:37:11.724947224Z stderr F I1118 11:37:11.724399       1 main.go:324] handling current node
+2026-11-18T11:37:21.722827662Z stderr F I1118 11:37:21.722506       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:37:21.722870262Z stderr F I1118 11:37:21.722583       1 main.go:324] handling current node
+2026-11-18T11:37:31.72046042Z stderr F I1118 11:37:31.720138       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:37:31.72050012Z stderr F I1118 11:37:31.720213       1 main.go:324] handling current node
+2026-11-18T11:37:41.727546856Z stderr F I1118 11:37:41.726650       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:37:41.727615656Z stderr F I1118 11:37:41.726791       1 main.go:324] handling current node
+2026-11-18T11:37:51.723576148Z stderr F I1118 11:37:51.722648       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:37:51.723640948Z stderr F I1118 11:37:51.722831       1 main.go:324] handling current node
+2026-11-18T11:38:01.726820649Z stderr F I1118 11:38:01.726050       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:38:01.726876949Z stderr F I1118 11:38:01.726139       1 main.go:324] handling current node
+2026-11-18T11:38:11.723212173Z stderr F I1118 11:38:11.722735       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:38:11.723252873Z stderr F I1118 11:38:11.722911       1 main.go:324] handling current node
+2026-11-18T11:38:21.72471123Z stderr F I1118 11:38:21.724373       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:38:21.72476673Z stderr F I1118 11:38:21.724439       1 main.go:324] handling current node
+2026-11-18T11:38:31.725399934Z stderr F I1118 11:38:31.725096       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:38:31.725443934Z stderr F I1118 11:38:31.725164       1 main.go:324] handling current node
+2026-11-18T11:38:41.718880556Z stderr F I1118 11:38:41.718523       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:38:41.718945056Z stderr F I1118 11:38:41.718570       1 main.go:324] handling current node
+2026-11-18T11:38:51.720573393Z stderr F I1118 11:38:51.720242       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:38:51.720611393Z stderr F I1118 11:38:51.720358       1 main.go:324] handling current node
+2026-11-18T11:39:01.724140755Z stderr F I1118 11:39:01.723849       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:39:01.724177255Z stderr F I1118 11:39:01.723903       1 main.go:324] handling current node
+2026-11-18T11:39:11.725539221Z stderr F I1118 11:39:11.725217       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:39:11.725578121Z stderr F I1118 11:39:11.725275       1 main.go:324] handling current node
+2026-11-18T11:39:21.725228682Z stderr F I1118 11:39:21.724316       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:39:21.725321482Z stderr F I1118 11:39:21.724527       1 main.go:324] handling current node
+2026-11-18T11:39:31.718850899Z stderr F I1118 11:39:31.718523       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:39:31.718895099Z stderr F I1118 11:39:31.718581       1 main.go:324] handling current node
+2026-11-18T11:39:41.723018372Z stderr F I1118 11:39:41.722538       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:39:41.723064672Z stderr F I1118 11:39:41.722724       1 main.go:324] handling current node
+2026-11-18T11:39:51.720083085Z stderr F I1118 11:39:51.719633       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:39:51.720150785Z stderr F I1118 11:39:51.719702       1 main.go:324] handling current node
+2026-11-18T11:40:01.725840484Z stderr F I1118 11:40:01.725480       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:40:01.725979584Z stderr F I1118 11:40:01.725781       1 main.go:324] handling current node
+2026-11-18T11:40:11.7259894Z stderr F I1118 11:40:11.724939       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:40:11.7262865Z stderr F I1118 11:40:11.725243       1 main.go:324] handling current node
+2026-11-18T11:40:21.720028418Z stderr F I1118 11:40:21.719683       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:40:21.720090218Z stderr F I1118 11:40:21.719744       1 main.go:324] handling current node
+2026-11-18T11:40:31.723119029Z stderr F I1118 11:40:31.722550       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:40:31.723181429Z stderr F I1118 11:40:31.722763       1 main.go:324] handling current node
+2026-11-18T11:40:41.721837817Z stderr F I1118 11:40:41.720524       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:40:41.721965317Z stderr F I1118 11:40:41.721059       1 main.go:324] handling current node
+2026-11-18T11:40:51.720745283Z stderr F I1118 11:40:51.720233       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:40:51.720848083Z stderr F I1118 11:40:51.720610       1 main.go:324] handling current node
+2026-11-18T11:41:01.724574157Z stderr F I1118 11:41:01.724299       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:41:01.724613557Z stderr F I1118 11:41:01.724368       1 main.go:324] handling current node
+2026-11-18T11:41:11.723966277Z stderr F I1118 11:41:11.723613       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:41:11.724033677Z stderr F I1118 11:41:11.723673       1 main.go:324] handling current node
+2026-11-18T11:41:21.718962028Z stderr F I1118 11:41:21.718574       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:41:21.718997328Z stderr F I1118 11:41:21.718651       1 main.go:324] handling current node
+2026-11-18T11:41:31.719704994Z stderr F I1118 11:41:31.719312       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:41:31.719764494Z stderr F I1118 11:41:31.719456       1 main.go:324] handling current node
+2026-11-18T11:41:41.721668774Z stderr F I1118 11:41:41.721049       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:41:41.721749974Z stderr F I1118 11:41:41.721201       1 main.go:324] handling current node
+2026-11-18T11:41:51.719820093Z stderr F I1118 11:41:51.719333       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:41:51.719896793Z stderr F I1118 11:41:51.719482       1 main.go:324] handling current node
+2026-11-18T11:42:01.72057368Z stderr F I1118 11:42:01.720240       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:42:01.72061068Z stderr F I1118 11:42:01.720355       1 main.go:324] handling current node
+2026-11-18T11:42:11.725348405Z stderr F I1118 11:42:11.724975       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:42:11.725389605Z stderr F I1118 11:42:11.725053       1 main.go:324] handling current node
+2026-11-18T11:42:21.719520964Z stderr F I1118 11:42:21.719205       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:42:21.719590464Z stderr F I1118 11:42:21.719283       1 main.go:324] handling current node
+2026-11-18T11:42:31.719855486Z stderr F I1118 11:42:31.719451       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:42:31.719893086Z stderr F I1118 11:42:31.719523       1 main.go:324] handling current node
+2026-11-18T11:42:41.72281968Z stderr F I1118 11:42:41.722478       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:42:41.72285888Z stderr F I1118 11:42:41.722577       1 main.go:324] handling current node
+2026-11-18T11:42:51.719664634Z stderr F I1118 11:42:51.718786       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:42:51.719748834Z stderr F I1118 11:42:51.718907       1 main.go:324] handling current node
+2026-11-18T11:43:01.727023101Z stderr F I1118 11:43:01.726488       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:43:01.727068401Z stderr F I1118 11:43:01.726555       1 main.go:324] handling current node
+2026-11-18T11:43:11.740211725Z stderr F I1118 11:43:11.739910       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:43:11.740251025Z stderr F I1118 11:43:11.739996       1 main.go:324] handling current node
+2026-11-18T11:43:21.71982199Z stderr F I1118 11:43:21.718891       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:43:21.71992269Z stderr F I1118 11:43:21.719067       1 main.go:324] handling current node
+2026-11-18T11:43:31.728370654Z stderr F I1118 11:43:31.727989       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:43:31.728408854Z stderr F I1118 11:43:31.728066       1 main.go:324] handling current node
+2026-11-18T11:43:41.722792559Z stderr F I1118 11:43:41.722494       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:43:41.722848659Z stderr F I1118 11:43:41.722571       1 main.go:324] handling current node
+2026-11-18T11:43:51.719675244Z stderr F I1118 11:43:51.719349       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:43:51.719705744Z stderr F I1118 11:43:51.719455       1 main.go:324] handling current node
+2026-11-18T11:44:01.720375984Z stderr F I1118 11:44:01.719957       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:44:01.720616584Z stderr F I1118 11:44:01.720142       1 main.go:324] handling current node
+2026-11-18T11:44:11.723403624Z stderr F I1118 11:44:11.723101       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:44:11.723445924Z stderr F I1118 11:44:11.723181       1 main.go:324] handling current node
+2026-11-18T11:44:21.723379664Z stderr F I1118 11:44:21.723057       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:44:21.723415264Z stderr F I1118 11:44:21.723122       1 main.go:324] handling current node
+2026-11-18T11:44:31.71879421Z stderr F I1118 11:44:31.718475       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:44:31.71885811Z stderr F I1118 11:44:31.718541       1 main.go:324] handling current node
+2026-11-18T11:44:41.725162212Z stderr F I1118 11:44:41.723763       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:44:41.725274412Z stderr F I1118 11:44:41.724059       1 main.go:324] handling current node
+2026-11-18T11:44:51.719535322Z stderr F I1118 11:44:51.719079       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:44:51.719685522Z stderr F I1118 11:44:51.719206       1 main.go:324] handling current node
+2026-11-18T11:45:01.719210059Z stderr F I1118 11:45:01.718625       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:45:01.719260859Z stderr F I1118 11:45:01.718771       1 main.go:324] handling current node
+2026-11-18T11:45:11.723336878Z stderr F I1118 11:45:11.722623       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:45:11.723429978Z stderr F I1118 11:45:11.722725       1 main.go:324] handling current node
+2026-11-18T11:45:21.720425902Z stderr F I1118 11:45:21.720096       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:45:21.720491302Z stderr F I1118 11:45:21.720166       1 main.go:324] handling current node
+2026-11-18T11:45:31.719637236Z stderr F I1118 11:45:31.719183       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:45:31.719679336Z stderr F I1118 11:45:31.719271       1 main.go:324] handling current node
+2026-11-18T11:45:41.727331918Z stderr F I1118 11:45:41.726600       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:45:41.727401618Z stderr F I1118 11:45:41.726773       1 main.go:324] handling current node
+2026-11-18T11:45:51.718917867Z stderr F I1118 11:45:51.718497       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:45:51.718979967Z stderr F I1118 11:45:51.718577       1 main.go:324] handling current node
+2026-11-18T11:46:01.720125595Z stderr F I1118 11:46:01.719662       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:46:01.720176395Z stderr F I1118 11:46:01.719727       1 main.go:324] handling current node
+2026-11-18T11:46:11.720555149Z stderr F I1118 11:46:11.719682       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:46:11.720681449Z stderr F I1118 11:46:11.719859       1 main.go:324] handling current node
+2026-11-18T11:46:21.726567667Z stderr F I1118 11:46:21.723400       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:46:21.726803667Z stderr F I1118 11:46:21.723569       1 main.go:324] handling current node
+2026-11-18T11:46:31.72275792Z stderr F I1118 11:46:31.721780       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:46:31.72283882Z stderr F I1118 11:46:31.721932       1 main.go:324] handling current node
+2026-11-18T11:46:41.720106779Z stderr F I1118 11:46:41.719525       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:46:41.720210879Z stderr F I1118 11:46:41.719591       1 main.go:324] handling current node
+2026-11-18T11:46:51.71926893Z stderr F I1118 11:46:51.718664       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:46:51.71932473Z stderr F I1118 11:46:51.718836       1 main.go:324] handling current node
+2026-11-18T11:47:01.719474025Z stderr F I1118 11:47:01.718727       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:47:01.719546425Z stderr F I1118 11:47:01.718876       1 main.go:324] handling current node
+2026-11-18T11:47:11.727002994Z stderr F I1118 11:47:11.726616       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:47:11.727044394Z stderr F I1118 11:47:11.726691       1 main.go:324] handling current node
+2026-11-18T11:47:21.718864137Z stderr F I1118 11:47:21.718419       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:47:21.718908637Z stderr F I1118 11:47:21.718554       1 main.go:324] handling current node
+2026-11-18T11:47:31.728391033Z stderr F I1118 11:47:31.727390       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:47:31.728484733Z stderr F I1118 11:47:31.727691       1 main.go:324] handling current node
+2026-11-18T11:47:41.727468214Z stderr F I1118 11:47:41.726763       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:47:41.727573414Z stderr F I1118 11:47:41.726903       1 main.go:324] handling current node
+2026-11-18T11:47:51.72035508Z stderr F I1118 11:47:51.719272       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:47:51.72048398Z stderr F I1118 11:47:51.719480       1 main.go:324] handling current node
+2026-11-18T11:48:01.722901834Z stderr F I1118 11:48:01.721622       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:48:01.723014434Z stderr F I1118 11:48:01.722032       1 main.go:324] handling current node
+2026-11-18T11:48:11.718744039Z stderr F I1118 11:48:11.718459       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:48:11.718779039Z stderr F I1118 11:48:11.718522       1 main.go:324] handling current node
+2026-11-18T11:48:21.72438756Z stderr F I1118 11:48:21.723368       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:48:21.72450486Z stderr F I1118 11:48:21.723549       1 main.go:324] handling current node
+2026-11-18T11:48:31.719783322Z stderr F I1118 11:48:31.719140       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:48:31.719835322Z stderr F I1118 11:48:31.719263       1 main.go:324] handling current node
+2026-11-18T11:48:41.721042352Z stderr F I1118 11:48:41.719513       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:48:41.721130452Z stderr F I1118 11:48:41.719687       1 main.go:324] handling current node
+2026-11-18T11:48:51.727973452Z stderr F I1118 11:48:51.727705       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:48:51.728011752Z stderr F I1118 11:48:51.727769       1 main.go:324] handling current node
+2026-11-18T11:49:01.719162746Z stderr F I1118 11:49:01.718806       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:49:01.719201346Z stderr F I1118 11:49:01.718871       1 main.go:324] handling current node
+2026-11-18T11:49:11.719520405Z stderr F I1118 11:49:11.718736       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:49:11.719605205Z stderr F I1118 11:49:11.718923       1 main.go:324] handling current node
+2026-11-18T11:49:21.719486986Z stderr F I1118 11:49:21.719001       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:49:21.719551686Z stderr F I1118 11:49:21.719115       1 main.go:324] handling current node
+2026-11-18T11:49:31.719088094Z stderr F I1118 11:49:31.718563       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:49:31.719189494Z stderr F I1118 11:49:31.718667       1 main.go:324] handling current node
+2026-11-18T11:49:41.720421409Z stderr F I1118 11:49:41.720031       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:49:41.720499809Z stderr F I1118 11:49:41.720093       1 main.go:324] handling current node
+2026-11-18T11:49:51.718879266Z stderr F I1118 11:49:51.718410       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:49:51.718918166Z stderr F I1118 11:49:51.718528       1 main.go:324] handling current node
+2026-11-18T11:50:01.719134455Z stderr F I1118 11:50:01.718493       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:50:01.719186255Z stderr F I1118 11:50:01.718676       1 main.go:324] handling current node
+2026-11-18T11:50:11.71897366Z stderr F I1118 11:50:11.718527       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:50:11.71902466Z stderr F I1118 11:50:11.718610       1 main.go:324] handling current node
+2026-11-18T11:50:21.72291896Z stderr F I1118 11:50:21.722578       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:50:21.72298056Z stderr F I1118 11:50:21.722653       1 main.go:324] handling current node
+2026-11-18T11:50:31.719464238Z stderr F I1118 11:50:31.718969       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:50:31.719553038Z stderr F I1118 11:50:31.719203       1 main.go:324] handling current node
+2026-11-18T11:50:41.719146517Z stderr F I1118 11:50:41.718612       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:50:41.719186017Z stderr F I1118 11:50:41.718718       1 main.go:324] handling current node
+2026-11-18T11:50:51.720654716Z stderr F I1118 11:50:51.719960       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:50:51.720708916Z stderr F I1118 11:50:51.720089       1 main.go:324] handling current node
+2026-11-18T11:51:01.719369836Z stderr F I1118 11:51:01.718639       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:51:01.719439236Z stderr F I1118 11:51:01.718823       1 main.go:324] handling current node
+2026-11-18T11:51:11.719436234Z stderr F I1118 11:51:11.718275       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:51:11.719535134Z stderr F I1118 11:51:11.718606       1 main.go:324] handling current node
+2026-11-18T11:51:21.719497627Z stderr F I1118 11:51:21.718898       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:51:21.719632527Z stderr F I1118 11:51:21.719001       1 main.go:324] handling current node
+2026-11-18T11:51:31.720522853Z stderr F I1118 11:51:31.719962       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:51:31.720594453Z stderr F I1118 11:51:31.720105       1 main.go:324] handling current node
+2026-11-18T11:51:41.718857607Z stderr F I1118 11:51:41.718478       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:51:41.718901807Z stderr F I1118 11:51:41.718539       1 main.go:324] handling current node
+2026-11-18T11:51:51.719347662Z stderr F I1118 11:51:51.718728       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:51:51.719420762Z stderr F I1118 11:51:51.718879       1 main.go:324] handling current node
+2026-11-18T11:52:01.719033177Z stderr F I1118 11:52:01.718732       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:52:01.719244377Z stderr F I1118 11:52:01.718893       1 main.go:324] handling current node
+2026-11-18T11:52:11.719479619Z stderr F I1118 11:52:11.719166       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:52:11.719530819Z stderr F I1118 11:52:11.719215       1 main.go:324] handling current node
+2026-11-18T11:52:21.720385741Z stderr F I1118 11:52:21.719021       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:52:21.720499341Z stderr F I1118 11:52:21.719203       1 main.go:324] handling current node
+2026-11-18T11:52:31.719769102Z stderr F I1118 11:52:31.719344       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:52:31.719814402Z stderr F I1118 11:52:31.719444       1 main.go:324] handling current node
+2026-11-18T11:52:41.727557018Z stderr F I1118 11:52:41.726175       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:52:41.727662818Z stderr F I1118 11:52:41.726719       1 main.go:324] handling current node
+2026-11-18T11:52:51.720086693Z stderr F I1118 11:52:51.719196       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:52:51.720179293Z stderr F I1118 11:52:51.719323       1 main.go:324] handling current node
+2026-11-18T11:53:01.719240289Z stderr F I1118 11:53:01.718609       1 main.go:320] Handling node with IPs: map[172.18.0.2:{}]
+2026-11-18T11:53:01.719303189Z stderr F I1118 11:53:01.718722       1 main.go:324] handling current node

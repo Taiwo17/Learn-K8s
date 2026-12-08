@@ -1,0 +1,59 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: database-placeholder
+  namespace: security-capstone
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: database
+  template:
+    metadata:
+      labels:
+        app: database
+    spec:
+      automountServiceAccountToken: false
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        runAsGroup: 10001
+        seccompProfile:
+          type: RuntimeDefault
+      containers:
+      - name: database-placeholder
+        image: busybox:1.36
+        imagePullPolicy: IfNotPresent
+        command: [ '/bin/sh', '-c' ]
+        args:
+        - |
+          mkdir -p /tmp/www 
+          echo "Database placeholder is reachable" > /tmp/www/index.html
+          httpd -f -p 8080 -h /tmp/www
+        ports:
+        - name: http
+          containerPort: 8080
+        securityContext:
+          allowPrivilegeEscalation: false
+          readOnlyRootFilesystem: true
+          capabilities:
+            drop: [ "ALL" ]
+        volumeMounts:
+        - name: tmp
+          mountPath: /tmp
+      volumes:
+      - name: tmp
+        emptyDir: {}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: database-placeholder
+  namespace: security-capstone
+spec:
+  selector:
+    app: database
+  ports:
+  - name: http
+    port: 8080
+    targetPort: 8080

@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: qos-besteffort
+  namespace: qos-lab
+  labels:
+    app: qos-demo
+    qos: besteffort
+spec:
+  containers:
+  - name: nginx
+    image: nginx:1.27-alpine

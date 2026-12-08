@@ -1,0 +1,20 @@
+Thank you for installing {{ .Chart.Name }}.
+
+Release: {{ .Release.Name }}
+Namespace: {{ .Release.Namespace }}
+
+Check the deployed resources:
+
+  kubectl get deployment,service,pods -n {{ .Release.Namespace }}
+
+{{- if .Values.ingress.enabled }}
+
+Ingress has been enabled. Check the configured host and ingress implementation:
+
+  kubectl get ingress -n {{ .Release.Namespace }}
+
+{{- else }}
+
+Ingress is disabled. The application is exposed through a ClusterIP Service.
+
+{{- end }}

@@ -1,0 +1,47 @@
+apiVersion: v1
+kind: PersistentVolume
+metadata:
+  annotations:
+    pv.kubernetes.io/provisioned-by: ebs.csi.aws.com
+    volume.kubernetes.io/provisioner-deletion-secret-name: ""
+    volume.kubernetes.io/provisioner-deletion-secret-namespace: ""
+  creationTimestamp: "2026-11-27T12:39:31Z"
+  finalizers:
+  - external-provisioner.volume.kubernetes.io/finalizer
+  - kubernetes.io/pv-protection
+  - external-attacher/ebs-csi-aws-com
+  name: pvc-14fc7327-b425-4ec8-bb3b-70243211d35a
+  resourceVersion: "37800"
+  uid: 27724b87-7fea-4a10-8cf5-2bf2d6123509
+spec:
+  accessModes:
+  - ReadWriteOnce
+  capacity:
+    storage: 5Gi
+  claimRef:
+    apiVersion: v1
+    kind: PersistentVolumeClaim
+    name: app-data
+    namespace: storage-aws-lab
+    resourceVersion: "37775"
+    uid: 14fc7327-b425-4ec8-bb3b-70243211d35a
+  csi:
+    driver: ebs.csi.aws.com
+    fsType: ext4
+    volumeAttributes:
+      storage.kubernetes.io/csiProvisionerIdentity: 1795778837913-7485-ebs.csi.aws.com
+    volumeHandle: vol-04ff2a361a9e6e132
+  nodeAffinity:
+    required:
+      nodeSelectorTerms:
+      - matchExpressions:
+        - key: topology.kubernetes.io/zone
+          operator: In
+          values:
+          - eu-north-1c
+  persistentVolumeReclaimPolicy: Delete
+  storageClassName: ebs-gp3
+  volumeMode: Filesystem
+status:
+  lastPhaseTransitionTime: "2026-11-27T12:39:31Z"
+  phase: Bound

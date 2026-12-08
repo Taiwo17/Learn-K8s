@@ -1,0 +1,19 @@
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  annotations:
+    kubectl.kubernetes.io/last-applied-configuration: |
+      {"apiVersion":"rbac.authorization.k8s.io/v1","kind":"RoleBinding","metadata":{"annotations":{},"name":"config-reader-binding","namespace":"rbac-lab"},"roleRef":{"apiGroup":"rbac.authorization.k8s.io","kind":"Role","name":"config-reader"},"subjects":[{"kind":"ServiceAccount","name":"config-reader","namespace":"rbac-lab"}]}
+  creationTimestamp: "2026-11-29T11:29:10Z"
+  name: config-reader-binding
+  namespace: rbac-lab
+  resourceVersion: "361106"
+  uid: 69159f75-396b-4e19-87cc-eb27ccf64367
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: Role
+  name: config-reader
+subjects:
+- kind: ServiceAccount
+  name: config-reader
+  namespace: rbac-lab

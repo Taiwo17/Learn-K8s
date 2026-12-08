@@ -1,0 +1,481 @@
+Nov 18 14:21:41 multi-node-lab-worker systemd-journald[89]: Journal started
+Nov 18 14:21:41 multi-node-lab-worker systemd-journald[89]: Runtime Journal (/run/log/journal/534ffc166f3348de8de54e9220c8f05b) is 8M, max 394.4M, 386.4M free.
+Nov 18 14:21:41 multi-node-lab-worker systemd[1]: Finished systemd-sysctl.service - Apply Kernel Variables.
+Nov 18 14:21:41 multi-node-lab-worker systemd[1]: Starting systemd-journal-flush.service - Flush Journal to Persistent Storage...
+Nov 18 14:21:41 multi-node-lab-worker systemd[1]: Starting systemd-sysusers.service - Create System Users...
+Nov 18 14:21:41 multi-node-lab-worker systemd-journald[89]: Runtime Journal (/run/log/journal/534ffc166f3348de8de54e9220c8f05b) is 8M, max 394.4M, 386.4M free.
+Nov 18 14:21:41 multi-node-lab-worker systemd[1]: Finished systemd-journal-flush.service - Flush Journal to Persistent Storage.
+Nov 18 14:21:41 multi-node-lab-worker systemd[1]: Finished systemd-sysusers.service - Create System Users.
+Nov 18 14:21:41 multi-node-lab-worker systemd[1]: systemd-firstboot.service - First Boot Wizard skipped, unmet condition check ConditionFirstBoot=yes
+Nov 18 14:21:41 multi-node-lab-worker systemd[1]: first-boot-complete.target - First Boot Complete skipped, unmet condition check ConditionFirstBoot=yes
+Nov 18 14:21:41 multi-node-lab-worker systemd[1]: Starting systemd-tmpfiles-setup-dev.service - Create Static Device Nodes in /dev...
+Nov 18 14:21:41 multi-node-lab-worker systemd[1]: Finished systemd-tmpfiles-setup-dev.service - Create Static Device Nodes in /dev.
+Nov 18 14:21:41 multi-node-lab-worker systemd[1]: Reached target local-fs-pre.target - Preparation for Local File Systems.
+Nov 18 14:21:41 multi-node-lab-worker systemd[1]: Reached target local-fs.target - Local File Systems.
+Nov 18 14:21:41 multi-node-lab-worker systemd[1]: Listening on systemd-sysext.socket - System Extension Image Management.
+Nov 18 14:21:41 multi-node-lab-worker systemd[1]: Starting ldconfig.service - Rebuild Dynamic Linker Cache...
+Nov 18 14:21:41 multi-node-lab-worker systemd[1]: Starting systemd-journal-catalog-update.service - Rebuild Journal Catalog...
+Nov 18 14:21:41 multi-node-lab-worker systemd[1]: systemd-machine-id-commit.service - Save Transient machine-id to Disk skipped, unmet condition check ConditionPathIsMountPoint=/etc/machine-id
+Nov 18 14:21:41 multi-node-lab-worker systemd[1]: systemd-udevd.service - Rule-based Manager for Device Events and Files skipped, unmet condition check ConditionPathIsReadWrite=/sys
+Nov 18 14:21:41 multi-node-lab-worker systemd[1]: Finished systemd-journal-catalog-update.service - Rebuild Journal Catalog.
+Nov 18 14:21:42 multi-node-lab-worker systemd[1]: Finished ldconfig.service - Rebuild Dynamic Linker Cache.
+Nov 18 14:21:42 multi-node-lab-worker systemd[1]: Starting systemd-update-done.service - Update is Completed...
+Nov 18 14:21:42 multi-node-lab-worker systemd[1]: Finished systemd-update-done.service - Update is Completed.
+Nov 18 14:21:42 multi-node-lab-worker systemd[1]: Reached target sysinit.target - System Initialization.
+Nov 18 14:21:42 multi-node-lab-worker systemd[1]: Started systemd-tmpfiles-clean.timer - Daily Cleanup of Temporary Directories.
+Nov 18 14:21:42 multi-node-lab-worker systemd[1]: Reached target timers.target - Timer Units.
+Nov 18 14:21:42 multi-node-lab-worker systemd[1]: Listening on systemd-hostnamed.socket - Hostname Service Socket.
+Nov 18 14:21:42 multi-node-lab-worker systemd[1]: Reached target sockets.target - Socket Units.
+Nov 18 14:21:42 multi-node-lab-worker systemd[1]: systemd-pcrphase-sysinit.service - TPM PCR Barrier (Initialization) skipped, unmet condition check ConditionSecurity=measured-uki
+Nov 18 14:21:42 multi-node-lab-worker systemd[1]: Reached target basic.target - Basic System.
+Nov 18 14:21:42 multi-node-lab-worker systemd[1]: System is tainted: unmerged-bin
+Nov 18 14:21:42 multi-node-lab-worker systemd[1]: systemd-pcrphase.service - TPM PCR Barrier (User) skipped, unmet condition check ConditionSecurity=measured-uki
+Nov 18 14:21:42 multi-node-lab-worker systemd[1]: Starting undo-mount-hacks.service - Undo KIND mount hacks...
+Nov 18 14:21:42 multi-node-lab-worker systemd[1]: undo-mount-hacks.service: Deactivated successfully.
+Nov 18 14:21:42 multi-node-lab-worker systemd[1]: Finished undo-mount-hacks.service - Undo KIND mount hacks.
+Nov 18 14:21:42 multi-node-lab-worker systemd[1]: Starting containerd.service - containerd container runtime...
+Nov 18 14:21:42 multi-node-lab-worker systemd[1]: kubelet.service - kubelet: The Kubernetes Node Agent skipped, unmet condition check ConditionPathExists=/var/lib/kubelet/config.yaml
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42Z" level=warning msg="Configuration migrated from version 2, use `containerd config migrate` to avoid migration" t="19.2µs"
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.720095111Z" level=info msg="starting containerd" revision=db8809540e1a7a9da5d518876894933ff55692ab version=v2.3.4
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.723659511Z" level=info msg="loading plugin" id=io.containerd.content.v1.content type=io.containerd.content.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.725470911Z" level=warning msg="failed check for fsverity support" error="enable fsverity failed: operation not supported" path=/var/lib/containerd/io.containerd.content.v1.content
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.725764611Z" level=info msg="loading plugin" id=io.containerd.image-verifier.v1.bindir type=io.containerd.image-verifier.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.725942811Z" level=info msg="loading plugin" id=io.containerd.internal.v1.opt type=io.containerd.internal.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.726247211Z" level=info msg="loading plugin" id=io.containerd.warning.v1.deprecations type=io.containerd.warning.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.726426911Z" level=info msg="loading plugin" id=io.containerd.event.v1.exchange type=io.containerd.event.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.727007511Z" level=info msg="loading plugin" id=io.containerd.mount-handler.v1.erofs type=io.containerd.mount-handler.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.728166811Z" level=info msg="loading plugin" id=io.containerd.snapshotter.v1.blockfile type=io.containerd.snapshotter.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.728665611Z" level=info msg="skip loading plugin" error="no scratch file generator: skip plugin" id=io.containerd.snapshotter.v1.blockfile type=io.containerd.snapshotter.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.729049711Z" level=info msg="loading plugin" id=io.containerd.snapshotter.v1.erofs type=io.containerd.snapshotter.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.730442611Z" level=info msg="skip loading plugin" error="EROFS unsupported, please `modprobe erofs`: skip plugin" id=io.containerd.snapshotter.v1.erofs type=io.containerd.snapshotter.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.730634211Z" level=info msg="loading plugin" id=io.containerd.snapshotter.v1.native type=io.containerd.snapshotter.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.731477511Z" level=info msg="loading plugin" id=io.containerd.snapshotter.v1.overlayfs type=io.containerd.snapshotter.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.732179711Z" level=info msg="loading plugin" id=io.containerd.monitor.task.v1.cgroups type=io.containerd.monitor.task.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.736525611Z" level=info msg="loading plugin" id=io.containerd.snapshotter.v1.fuse-overlayfs type=io.containerd.snapshotter.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.742732411Z" level=info msg="loading plugin" id=io.containerd.metadata.v1.bolt type=io.containerd.metadata.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.742812011Z" level=info msg="metadata content store policy set" policy=shared
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.749318911Z" level=info msg="loading plugin" id=io.containerd.gc.v1.scheduler type=io.containerd.gc.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.750108911Z" level=info msg="loading plugin" id=io.containerd.server.v1.metrics type=io.containerd.server.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.751470411Z" level=info msg="skip loading plugin" error="skip plugin" id=io.containerd.server.v1.metrics type=io.containerd.server.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.751738211Z" level=info msg="loading plugin" id=io.containerd.tracing.processor.v1.otlp type=io.containerd.tracing.processor.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.751918811Z" level=info msg="skip loading plugin" error="skip plugin: tracing endpoint not configured" id=io.containerd.tracing.processor.v1.otlp type=io.containerd.tracing.processor.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.752005611Z" level=info msg="loading plugin" id=io.containerd.internal.v1.tracing type=io.containerd.internal.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.752137711Z" level=info msg="skip loading plugin" error="skip plugin: tracing endpoint not configured" id=io.containerd.internal.v1.tracing type=io.containerd.internal.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.752159211Z" level=info msg="loading plugin" id=io.containerd.nri.v1.nri type=io.containerd.nri.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.753864111Z" level=info msg="built-in NRI default validator is disabled"
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.754079311Z" level=info msg="runtime interface created"
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.754190611Z" level=info msg="created NRI interface"
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.754465211Z" level=info msg="loading plugin" id=io.containerd.ttrpc.v1.otelttrpc type=io.containerd.ttrpc.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.754721711Z" level=info msg="loading plugin" id=io.containerd.service.v1.containers-service type=io.containerd.service.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.755078611Z" level=info msg="loading plugin" id=io.containerd.service.v1.content-service type=io.containerd.service.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.755279611Z" level=info msg="loading plugin" id=io.containerd.differ.v1.erofs type=io.containerd.differ.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.756471811Z" level=info msg="skip loading plugin" error="failed to check mkfs.erofs availability: failed to run mkfs.erofs --help: exec: \"mkfs.erofs\": executable file not found in $PATH: skip plugin" id=io.containerd.differ.v1.erofs type=io.containerd.differ.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.756659411Z" level=info msg="loading plugin" id=io.containerd.mount-manager.v1.bolt type=io.containerd.mount-manager.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.758386611Z" level=info msg="loading plugin" id=io.containerd.differ.v1.walking type=io.containerd.differ.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.758558811Z" level=info msg="loading plugin" id=io.containerd.service.v1.diff-service type=io.containerd.service.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.758645111Z" level=info msg="loading plugin" id=io.containerd.service.v1.images-service type=io.containerd.service.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.758724511Z" level=info msg="loading plugin" id=io.containerd.service.v1.introspection-service type=io.containerd.service.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.759309211Z" level=info msg="loading plugin" id=io.containerd.service.v1.namespaces-service type=io.containerd.service.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.759427711Z" level=info msg="loading plugin" id=io.containerd.service.v1.snapshots-service type=io.containerd.service.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.759502511Z" level=info msg="loading plugin" id=io.containerd.shim.v1.manager type=io.containerd.shim.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.759646711Z" level=info msg="loading plugin" id=io.containerd.runtime.v2.task type=io.containerd.runtime.v2
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.760446411Z" level=info msg="loading plugin" id=io.containerd.service.v1.tasks-service type=io.containerd.service.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.761071911Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.containers type=io.containerd.grpc.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.761253211Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.content type=io.containerd.grpc.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.761391411Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.diff type=io.containerd.grpc.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.761424511Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.events type=io.containerd.grpc.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.761446411Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.images type=io.containerd.grpc.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.761465811Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.introspection type=io.containerd.grpc.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.761481811Z" level=info msg="loading plugin" id=io.containerd.lease.v1.manager type=io.containerd.lease.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.761501411Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.leases type=io.containerd.grpc.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.761520511Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.mounts type=io.containerd.grpc.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.761546011Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.namespaces type=io.containerd.grpc.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.761568711Z" level=info msg="loading plugin" id=io.containerd.sandbox.store.v1.local type=io.containerd.sandbox.store.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.761700611Z" level=info msg="loading plugin" id=io.containerd.transfer.v1.local type=io.containerd.transfer.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.762110511Z" level=info msg="loading plugin" id=io.containerd.cri.v1.images type=io.containerd.cri.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.764358011Z" level=warning msg="Found 'DiscardUnpackedLayers' in CRI config which is incompatible with transfer service (not supported with transfer service). Falling back to local image pull mode."
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.765428711Z" level=info msg="Get image filesystem path \"/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs\" for snapshotter \"overlayfs\""
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.765600611Z" level=info msg="Start snapshots syncer"
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.766859111Z" level=info msg="loading plugin" id=io.containerd.cri.v1.runtime type=io.containerd.cri.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.771468711Z" level=warning msg="Ignoring unknown key in TOML for plugin" error="strict mode: fields in the document are missing in the target struct" key=tolerate_missing_hugepages_controller plugin=io.containerd.cri.v1.runtime
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.773248811Z" level=info msg="starting cri plugin" config="{\"containerd\":{\"defaultRuntimeName\":\"runc\",\"runtimes\":{\"runc\":{\"runtimeType\":\"io.containerd.runc.v2\",\"runtimePath\":\"\",\"PodAnnotations\":null,\"ContainerAnnotations\":null,\"options\":{\"BinaryName\":\"\",\"CriuImagePath\":\"\",\"CriuWorkPath\":\"\",\"IoGid\":0,\"IoUid\":0,\"NoNewKeyring\":false,\"Root\":\"\",\"ShimCgroup\":\"\",\"SystemdCgroup\":true},\"privileged_without_host_devices\":false,\"privileged_without_host_devices_all_devices_allowed\":false,\"cgroupWritable\":false,\"baseRuntimeSpec\":\"/etc/containerd/cri-base.json\",\"cniConfDir\":\"\",\"cniMaxConfNum\":0,\"snapshotter\":\"\",\"sandboxer\":\"podsandbox\",\"io_type\":\"\"},\"test-handler\":{\"runtimeType\":\"io.containerd.runc.v2\",\"runtimePath\":\"\",\"PodAnnotations\":null,\"ContainerAnnotations\":null,\"options\":{\"SystemdCgroup\":true},\"privileged_without_host_devices\":false,\"privileged_without_host_devices_all_devices_allowed\":false,\"cgroupWritable\":false,\"baseRuntimeSpec\":\"/etc/containerd/cri-base.json\",\"cniConfDir\":\"\",\"cniMaxConfNum\":0,\"snapshotter\":\"\",\"sandboxer\":\"podsandbox\",\"io_type\":\"\"}},\"ignoreBlockIONotEnabledErrors\":false,\"ignoreRdtNotEnabledErrors\":false},\"cni\":{\"binDir\":\"\",\"binDirs\":[\"/opt/cni/bin\"],\"confDir\":\"/etc/cni/net.d\",\"maxConfNum\":1,\"setupSerially\":false,\"confTemplate\":\"\",\"ipPref\":\"\",\"useInternalLoopback\":false},\"enableSelinux\":false,\"selinuxCategoryRange\":1024,\"maxContainerLogLineSize\":16384,\"disableApparmor\":false,\"restrictOOMScoreAdj\":false,\"disableProcMount\":false,\"unsetSeccompProfile\":\"\",\"tolerateMissingHugetlbController\":true,\"disableHugetlbController\":true,\"device_ownership_from_security_context\":false,\"ignoreImageDefinedVolumes\":false,\"netnsMountsUnderStateDir\":false,\"enableUnprivilegedPorts\":true,\"enableUnprivilegedICMP\":true,\"enableCDI\":true,\"cdiSpecDirs\":[\"/etc/cdi\",\"/var/run/cdi\"],\"drainExecSyncIOTimeout\":\"0s\",\"ignoreDeprecationWarnings\":null,\"statsCollectPeriod\":\"\",\"statsRetentionPeriod\":\"\",\"enableCRIU\":true,\"enableExperimentalRestoreViaCreate\":false,\"containerdRootDir\":\"/var/lib/containerd\",\"containerdEndpoint\":\"/run/containerd/containerd.sock\",\"rootDir\":\"/var/lib/containerd/io.containerd.grpc.v1.cri\",\"stateDir\":\"/run/containerd/io.containerd.grpc.v1.cri\"}"
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.794675811Z" level=info msg="loading plugin" id=io.containerd.podsandbox.controller.v1.podsandbox type=io.containerd.podsandbox.controller.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.794887111Z" level=info msg="loading plugin" id=io.containerd.sandbox.controller.v1.shim type=io.containerd.sandbox.controller.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.795774411Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.sandbox-controllers type=io.containerd.grpc.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.796083611Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.sandboxes type=io.containerd.grpc.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.796296211Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.snapshots type=io.containerd.grpc.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.796581311Z" level=info msg="loading plugin" id=io.containerd.streaming.v1.manager type=io.containerd.streaming.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.796827311Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.streaming type=io.containerd.grpc.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.797067411Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.tasks type=io.containerd.grpc.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.797256111Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.transfer type=io.containerd.grpc.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.797482211Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.version type=io.containerd.grpc.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.797659311Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.healthcheck type=io.containerd.grpc.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.797784011Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.cri type=io.containerd.grpc.v1
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.797913611Z" level=info msg="Connect containerd service"
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.798036611Z" level=info msg="using experimental NRI integration - disable nri plugin to prevent this"
+Nov 18 14:21:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:42.805271311Z" level=warning msg="failed to load cni during init, please check CRI plugin status before setting up network for pods" error="cni config load failed: no network config found in /etc/cni/net.d: cni plugin not initialized: failed to load cni config"
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.136757710Z" level=info msg="Start subscribing containerd event"
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.137003610Z" level=info msg="Start stats collector"
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.137103210Z" level=info msg="Start recovering state"
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.138442210Z" level=info msg="loading plugin" id=io.containerd.server.v1.ttrpc type=io.containerd.server.v1
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.138627610Z" level=info msg="loading plugin" id=io.containerd.monitor.container.v1.restart type=io.containerd.monitor.container.v1
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.138715710Z" level=info msg="loading plugin" id=io.containerd.metrics.v1.grpc-prometheus type=io.containerd.metrics.v1
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.138791010Z" level=info msg="loading plugin" id=io.containerd.metrics.v1.grpc-otel type=io.containerd.metrics.v1
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.139382910Z" level=info msg="loading plugin" id=io.containerd.server.v1.grpc type=io.containerd.server.v1
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.153300310Z" level=warning msg="The image docker.io/kindest/local-path-helper:v20260131-7181c60a is not unpacked."
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.161065210Z" level=warning msg="The image docker.io/kindest/kindnetd:v20260820-69b56db7 is not unpacked."
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.165734010Z" level=warning msg="The image sha256:d6a28daf3e6b0ac88d2c74d715a4a156a33c1acef57fe89bcd334c47532949e7 is not unpacked."
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.166114910Z" level=warning msg="The image registry.k8s.io/kube-proxy:v1.37.0 is not unpacked."
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.172850010Z" level=warning msg="The image sha256:270fbeb69717150d82de2f31e6d6a93a6a60f8843d63df68cebe33c4b59c5f78 is not unpacked."
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.175964810Z" level=warning msg="The image sha256:4626fe10df5b930638e6e1662143ee1c7a698de6174fdb61a8ce658e688be2cd is not unpacked."
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.177296410Z" level=warning msg="The image registry.k8s.io/kube-scheduler-amd64:v1.37.0 is not unpacked."
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.179451510Z" level=warning msg="The image registry.k8s.io/kube-scheduler:v1.37.0 is not unpacked."
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.211130110Z" level=warning msg="The image registry.k8s.io/pause:3.10 is not unpacked."
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.171015710Z" level=warning msg="The image docker.io/kindest/local-path-provisioner:v20260820-69b56db7 is not unpacked."
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.202365310Z" level=warning msg="The image import-2026-08-26@sha256:213e68034d4be2f89076d1d446501434d1bfdff862916392708f095f5fecb6e1 is not unpacked."
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.204497210Z" level=warning msg="The image import-2026-08-26@sha256:eff360f86083f21c9ceaa64cbaa2e4d439d9e7e1d6834c21d25daac35e58015b is not unpacked."
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.211670510Z" level=warning msg="The image sha256:364b3c3d9ec198179631af61ca9ff18efa5316ba19ce79f301fbeaee7b060989 is not unpacked."
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.212775110Z" level=warning msg="The image registry.k8s.io/coredns/coredns:v1.14.6 is not unpacked."
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.169018210Z" level=warning msg="The image import-2026-08-26@sha256:1aa5cce2a7d436c309f705cf2a32a50f8378a2b6f2e5dd4bb26f81c714dd0b86 is not unpacked."
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.221255310Z" level=warning msg="The image sha256:c82008e2cd0186ef96bfd05d6b49d3286768fae5bd7a961f70bd485a3785c006 is not unpacked."
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.228677210Z" level=warning msg="The image sha256:520212b8b0fcd9309d7362d592f513b72880fa5a4e9e8b91442e7ee3b622c6a9 is not unpacked."
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.228706910Z" level=warning msg="The image registry.k8s.io/kube-controller-manager-amd64:v1.37.0 is not unpacked."
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.230830310Z" level=warning msg="The image registry.k8s.io/kube-apiserver:v1.37.0 is not unpacked."
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.232399310Z" level=warning msg="The image registry.k8s.io/kube-controller-manager:v1.37.0 is not unpacked."
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.233865210Z" level=warning msg="The image registry.k8s.io/kube-apiserver-amd64:v1.37.0 is not unpacked."
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.236460210Z" level=info msg="loading plugin" id=io.containerd.server.v1.grpc-tcp type=io.containerd.server.v1
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.236526510Z" level=info msg="skip loading plugin" error="skip plugin" id=io.containerd.server.v1.grpc-tcp type=io.containerd.server.v1
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.236548510Z" level=info msg="loading plugin" id=io.containerd.http.v1.pprof type=io.containerd.http.v1
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.236679810Z" level=info msg="loading plugin" id=io.containerd.server.v1.debug type=io.containerd.server.v1
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.236714310Z" level=info msg="skip loading plugin" error="skip plugin" id=io.containerd.server.v1.debug type=io.containerd.server.v1
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.237827510Z" level=info msg=serving... address=/run/containerd/containerd.sock.ttrpc
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.238058410Z" level=warning msg="The image import-2026-08-26@sha256:79bd77de40aa3294690796f94cdc8a08c4cf6a51a6a3500425c56c9e13622cc7 is not unpacked."
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.239340810Z" level=info msg="starting GRPC server" address=/run/containerd/containerd.sock gid=0 uid=0
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.239737510Z" level=info msg=serving... address=/run/containerd/containerd.sock
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.243449810Z" level=warning msg="The image sha256:873ed75102791e5b0b8a7fcd41606c92fcec98d56d05ead4ac5131650004c136 is not unpacked."
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.243936210Z" level=warning msg="The image registry.k8s.io/kube-proxy-amd64:v1.37.0 is not unpacked."
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.244299710Z" level=warning msg="The image registry.k8s.io/etcd:3.7.0-0 is not unpacked."
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.244372010Z" level=warning msg="The image sha256:1fabf80a1273af13d05ef7528d2e48302da8b2c82c6e40eee9133debd484c428 is not unpacked."
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.243609810Z" level=warning msg="The image sha256:19aa6a21b42cb57f6f76e0f3584d7dfec241a3f3568cd6590a2967c28d9cdce3 is not unpacked."
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.247594410Z" level=warning msg="The image sha256:bec5f0e1e2eeb613b139d1f11f4d3d651ace46da25fd6c578e415fb9e911b9cf is not unpacked."
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.306585210Z" level=info msg="Start event monitor"
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.306919810Z" level=info msg="Start cni network conf syncer for default"
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.307173810Z" level=info msg="Start streaming server"
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.307438510Z" level=info msg="Registered namespace \"k8s.io\" with NRI"
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.308211810Z" level=info msg="runtime interface starting up..."
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.308448510Z" level=info msg="starting plugins..."
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.308645510Z" level=info msg="Synchronizing NRI (plugin) with current runtime state"
+Nov 18 14:21:43 multi-node-lab-worker containerd[133]: time="2026-11-18T14:21:43.309382410Z" level=info msg="containerd successfully booted in 0.596804s"
+Nov 18 14:21:43 multi-node-lab-worker systemd[1]: Started containerd.service - containerd container runtime.
+Nov 18 14:21:43 multi-node-lab-worker systemd[1]: Reached target multi-user.target - Multi-User System.
+Nov 18 14:21:43 multi-node-lab-worker systemd[1]: Reached target graphical.target - Graphical Interface.
+Nov 18 14:21:43 multi-node-lab-worker systemd[1]: Startup finished in 2.654s.
+Nov 18 14:22:23 multi-node-lab-worker systemd[1]: Reload requested from client PID 209 ('systemctl') (unit init.scope)...
+Nov 18 14:22:23 multi-node-lab-worker systemd[1]: Reloading...
+Nov 18 14:22:24 multi-node-lab-worker systemd[1]: Reloading finished in 994 ms.
+Nov 18 14:22:24 multi-node-lab-worker systemd[1]: Starting kubelet.service - kubelet: The Kubernetes Node Agent...
+Nov 18 14:22:25 multi-node-lab-worker systemd[1]: Started kubelet.service - kubelet: The Kubernetes Node Agent.
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]: I1118 14:22:25.615462     236 server.go:257] "Effective KubeletConfiguration" config=<
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         address: 0.0.0.0
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         apiVersion: kubelet.config.k8s.io/v1beta1
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         authentication:
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:           anonymous:
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:             enabled: false
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:           webhook:
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:             cacheTTL: 2m0s
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:             enabled: true
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:           x509:
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:             clientCAFile: /etc/kubernetes/pki/ca.crt
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         authorization:
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:           mode: Webhook
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:           webhook:
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:             cacheAuthorizedTTL: 5m0s
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:             cacheUnauthorizedTTL: 30s
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         cgroupDriver: systemd
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         cgroupRoot: /kubelet
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         cgroupsPerQOS: true
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         clusterDNS:
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         - 10.96.0.10
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         clusterDomain: cluster.local
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         configMapAndSecretChangeDetectionStrategy: Watch
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         containerLogMaxFiles: 5
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         containerLogMaxSize: 10Mi
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         containerLogMaxWorkers: 1
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         containerLogMonitorInterval: 10s
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         containerRuntimeEndpoint: unix:///run/containerd/containerd.sock
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         contentType: application/vnd.kubernetes.protobuf
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         cpuCFSQuota: true
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         cpuCFSQuotaPeriod: 100ms
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         cpuManagerPolicy: none
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         cpuManagerReconcilePeriod: 10s
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         crashLoopBackOff:
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:           maxContainerRestartPeriod: 5m0s
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         enableControllerAttachDetach: true
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         enableDebugFlagsHandler: true
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         enableDebuggingHandlers: true
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         enableProfilingHandler: true
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         enableServer: true
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         enableSystemLogHandler: true
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         enableSystemLogQuery: false
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         enforceNodeAllocatable:
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         - pods
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         eventBurst: 100
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         eventRecordQPS: 50
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         evictionHard:
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:           imagefs.available: 0%
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:           nodefs.available: 0%
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:           nodefs.inodesFree: 0%
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         evictionPressureTransitionPeriod: 5m0s
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         failCgroupV1: true
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         failSwapOn: false
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         fileCheckFrequency: 20s
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         hairpinMode: promiscuous-bridge
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         healthzBindAddress: 127.0.0.1
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         healthzPort: 10248
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         httpCheckFrequency: 20s
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         imageGCHighThresholdPercent: 100
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         imageGCLowThresholdPercent: 80
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         imageMaximumGCAge: 0s
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         imageMinimumGCAge: 2m0s
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         imagePullCredentialsVerificationPolicy: NeverVerifyPreloadedImages
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         iptablesDropBit: 15
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         iptablesMasqueradeBit: 14
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         kind: KubeletConfiguration
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         kubeAPIBurst: 100
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         kubeAPIQPS: 50
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         localStorageCapacityIsolation: true
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         logging:
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:           flushFrequency: 5s
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:           format: text
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:           options:
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:             json:
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:               infoBufferSize: "0"
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:             text:
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:               infoBufferSize: "0"
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:           verbosity: 0
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         makeIPTablesUtilChains: true
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         maxOpenFiles: 1000000
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         maxPods: 110
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         memoryManagerPolicy: None
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         memoryReservationPolicy: None
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         memorySwap: {}
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         mergeDefaultEvictionSettings: false
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         nodeLeaseDurationSeconds: 40
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         nodeStatusMaxImages: 50
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         nodeStatusReportFrequency: 5m0s
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         nodeStatusUpdateFrequency: 10s
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         oomScoreAdj: -999
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         podLogsDir: /var/log/pods
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         podPidsLimit: -1
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         port: 10250
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         providerID: kind://docker/multi-node-lab/multi-node-lab-worker
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         registerNode: true
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         registryBurst: 10
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         registryPullQPS: 5
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         resolvConf: /etc/resolv.conf
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         rotateCertificates: true
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         runtimeRequestTimeout: 2m0s
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         seccompDefault: false
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         serializeImagePulls: true
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         shutdownGracePeriod: 0s
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         shutdownGracePeriodCriticalPods: 0s
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         staticPodPath: /etc/kubernetes/manifests
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         streamingConnectionIdleTimeout: 4h0m0s
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         syncFrequency: 1m0s
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         topologyManagerPolicy: none
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         topologyManagerScope: container
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         volumePluginDir: /usr/libexec/kubernetes/kubelet-plugins/volume/exec/
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:         volumeStatsAggPeriod: 1m0s
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]:  >
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]: I1118 14:22:25.943442     236 server.go:545] "Kubelet version" kubeletVersion="v1.37.0"
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]: I1118 14:22:25.944026     236 server.go:547] "Golang settings" GOGC="" GOMAXPROCS="" GOTRACEBACK=""
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]: I1118 14:22:25.944151     236 watchdog_linux.go:94] "Systemd watchdog is not enabled"
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]: I1118 14:22:25.944179     236 watchdog_linux.go:137] "Systemd watchdog is not enabled or the interval is invalid, so health checking will not be started."
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]: I1118 14:22:25.947196     236 server.go:1036] "Client rotation is on, will bootstrap in background"
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]: I1118 14:22:25.969309     236 dynamic_cafile_content.go:161] "Starting controller" name="client-ca-bundle::/etc/kubernetes/pki/ca.crt"
+Nov 18 14:22:25 multi-node-lab-worker kubelet[236]: I1118 14:22:25.997408     236 server.go:1502] "Using cgroup driver setting received from the CRI runtime" cgroupDriver="systemd"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.042997     236 server.go:919] "NoSwap is set due to memorySwapBehavior not specified" memorySwapBehavior="" FailSwapOn=false
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.043239     236 swap_util.go:119] "Swap is on" /proc/swaps contents=<
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]:         Filename                                Type                Size                Used                Priority
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]:         /dev/sdc                                partition        2097152                1624                -2
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]:  >
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.043910     236 container_manager_linux.go:273] "Container manager verified user specified cgroup-root exists" cgroupRoot=["kubelet"]
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.043978     236 container_manager_linux.go:278] "Creating Container Manager object based on Node Config" nodeConfig={"NodeName":"multi-node-lab-worker","RuntimeCgroupsName":"/system.slice/containerd.service","SystemCgroupsName":"","KubeletCgroupsName":"","KubeletOOMScoreAdj":-999,"ContainerRuntime":"","CgroupsPerQOS":true,"CgroupRoot":"/kubelet","CgroupDriver":"systemd","KubeletRootDir":"/var/lib/kubelet","ProtectKernelDefaults":false,"KubeReservedCgroupName":"","SystemReservedCgroupName":"","ReservedSystemCPUs":{},"EnforceNodeAllocatable":{"pods":{}},"KubeReserved":null,"SystemReserved":null,"HardEvictionThresholds":[],"QOSReserved":{},"CPUManagerPolicy":"none","CPUManagerPolicyOptions":null,"TopologyManagerScope":"container","CPUManagerReconcilePeriod":10000000000,"MemoryManagerPolicy":"None","MemoryManagerReservedMemory":null,"MemoryReservationPolicy":"None","MemoryThrottlingFactor":null,"PodPidsLimit":-1,"EnforceCPULimits":true,"CPUCFSQuotaPeriod":100000000,"TopologyManagerPolicy":"none","TopologyManagerPolicyOptions":null,"CgroupVersion":2}
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.044592     236 topology_manager.go:183] "Creating topology manager with none policy"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.044614     236 container_manager_linux.go:310] "Creating device plugin manager"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.045698     236 container_manager_linux.go:319] "Creating Dynamic Resource Allocation (DRA) manager"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.082411     236 state_mem.go:45] "Initialized" logger="CPUManager state memory"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.083911     236 kubelet.go:512] "Attempting to sync node with API server"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.083965     236 kubelet.go:389] "Adding static pod path" path="/etc/kubernetes/manifests"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.084055     236 kubelet.go:400] "Adding apiserver pod source"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.084086     236 apiserver.go:41] "Waiting for node sync before watching apiserver pods"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.087448     236 kuberuntime_manager.go:315] "Container runtime initialized" containerRuntime="containerd" version="v2.3.4" apiVersion="v1"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.129880     236 kubelet.go:1011] "ClusterTrustBundle informer will be started eventually once a trust bundle is requested"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: W1118 14:22:26.130295     236 probe.go:275] Flexvolume plugin directory at /usr/libexec/kubernetes/kubelet-plugins/volume/exec/ does not exist. Recreating.
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.138523     236 podcertificatemanager.go:340] "podcertificate.IssuingManager starting up"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.189680     236 server.go:1336] "Started kubelet"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.199479     236 server.go:196] "Starting to listen" address="0.0.0.0" port=10250
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.206721     236 ratelimit.go:56] "Setting rate limiting for endpoint" service="podresources" qps=100 burstTokens=10
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.206835     236 server_v1.go:49] "podresources" method="list" useActivePods=true
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.209456     236 server.go:365] "Adding debug handlers to kubelet server"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.210687     236 server.go:267] "Starting to serve the podresources API" endpoint="unix:/var/lib/kubelet/pod-resources/kubelet.sock"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.224594     236 server.go:293] "Starting to serve the pods API" endpoint="unix:/var/lib/kubelet/pods-api/pods-api.sock"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.247517     236 fs_resource_analyzer.go:69] "Starting FS ResourceAnalyzer"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.247868     236 dynamic_serving_content.go:135] "Starting controller" name="kubelet-server-cert-files::/var/lib/kubelet/pki/kubelet.crt::/var/lib/kubelet/pki/kubelet.key"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.248144     236 tlsconfig.go:243] "Starting DynamicServingCertificateController"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.250583     236 volume_manager.go:331] "Starting Kubelet Volume Manager"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: E1118 14:22:26.251489     236 kubelet_node_status.go:396] "Error getting the current node from lister" err="node \"multi-node-lab-worker\" not found"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: E1118 14:22:26.252250     236 kubelet.go:3596] "Unable to register mirror pod because node is not registered yet" err="node \"multi-node-lab-worker\" not found" node="multi-node-lab-worker"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.252483     236 desired_state_of_world_populator.go:146] "Desired state populator starts to run"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.252668     236 reconciler.go:29] "Reconciler: start to sync state"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.263333     236 factory.go:222] Registration of the systemd container factory successfully
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.263520     236 factory.go:220] Registration of the crio container factory failed: Get "http://%2Fvar%2Frun%2Fcrio%2Fcrio.sock/info": dial unix /var/run/crio/crio.sock: connect: no such file or directory
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.268653     236 factory.go:222] Registration of the containerd container factory successfully
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.325149     236 cpu_manager.go:239] "Starting" policy="none"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.325189     236 cpu_manager.go:240] "Reconciling" reconcilePeriod="10s"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.325226     236 state_mem.go:45] "Initialized" logger="CPUManager state checkpoint.CPUManager state memory"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.325239     236 state_checkpoint.go:191] "trying to load v4 CPU manager checkpoint" logger="CPUManager state checkpoint"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.349478     236 policy_none.go:51] "Start"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.350050     236 memory_manager.go:209] "Starting memorymanager" policy="None"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.350612     236 state_mem.go:39] "Initializing new in-memory state store" logger="Memory Manager state checkpoint"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: E1118 14:22:26.353606     236 kubelet_node_status.go:396] "Error getting the current node from lister" err="node \"multi-node-lab-worker\" not found"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: E1118 14:22:26.353712     236 kubelet.go:3596] "Unable to register mirror pod because node is not registered yet" err="node \"multi-node-lab-worker\" not found" node="multi-node-lab-worker"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.364110     236 policy_none.go:47] "Start"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.402391     236 kubelet_network_linux.go:53] "Initialized iptables rules." protocol="IPv4"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.417286     236 kubelet_network_linux.go:53] "Initialized iptables rules." protocol="IPv6"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.419485     236 status_manager.go:283] "Starting to sync pod status with apiserver"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.419628     236 kubelet.go:2673] "Starting kubelet main sync loop"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: E1118 14:22:26.419711     236 kubelet.go:2697] "Skipping pod synchronization" err="[container runtime status check may not have completed yet, PLEG is not healthy: pleg has yet to be successful]"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: E1118 14:22:26.447131     236 nodelease.go:50] "Failed to get node when trying to set owner ref to the node lease" err="nodes \"multi-node-lab-worker\" not found" node="multi-node-lab-worker"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: E1118 14:22:26.452427     236 kubelet.go:3596] "Unable to register mirror pod because node is not registered yet" err="node \"multi-node-lab-worker\" not found" node="multi-node-lab-worker"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: E1118 14:22:26.456436     236 kubelet_node_status.go:396] "Error getting the current node from lister" err="node \"multi-node-lab-worker\" not found"
+Nov 18 14:22:26 multi-node-lab-worker systemd[1]: Created slice kubelet-kubepods.slice - libcontainer container kubelet-kubepods.slice.
+Nov 18 14:22:26 multi-node-lab-worker systemd[1]: Created slice kubelet-kubepods-burstable.slice - libcontainer container kubelet-kubepods-burstable.slice.
+Nov 18 14:22:26 multi-node-lab-worker systemd[1]: Created slice kubelet-kubepods-besteffort.slice - libcontainer container kubelet-kubepods-besteffort.slice.
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: E1118 14:22:26.523415     236 kubelet.go:2697] "Skipping pod synchronization" err="container runtime status check may not have completed yet"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: E1118 14:22:26.552682     236 kubelet.go:3596] "Unable to register mirror pod because node is not registered yet" err="node \"multi-node-lab-worker\" not found" node="multi-node-lab-worker"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: E1118 14:22:26.554170     236 manager.go:550] "Failed to read data from checkpoint" err="checkpoint is not found" checkpoint="kubelet_internal_checkpoint"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.556457     236 eviction_manager.go:193] "Eviction manager: starting control loop"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: E1118 14:22:26.556580     236 kubelet_node_status.go:396] "Error getting the current node from lister" err="node \"multi-node-lab-worker\" not found"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.556489     236 container_log_manager.go:146] "Initializing container log rotate workers" workers=1 monitorPeriod="10s"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.560481     236 plugin_manager.go:121] "Starting Kubelet Plugin Manager"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: E1118 14:22:26.563149     236 eviction_manager.go:280] "eviction manager: failed to check if we have separate container filesystem. Ignoring." err="no imagefs label for configured runtime"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: E1118 14:22:26.563237     236 eviction_manager.go:305] "Eviction manager: failed to get summary stats" err="failed to get node info: node \"multi-node-lab-worker\" not found"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: E1118 14:22:26.652951     236 kubelet.go:3596] "Unable to register mirror pod because node is not registered yet" err="node \"multi-node-lab-worker\" not found" node="multi-node-lab-worker"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.671184     236 kubelet_node_status.go:75] "Attempting to register node" node="multi-node-lab-worker"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.717657     236 kubelet_node_status.go:78] "Successfully registered node" node="multi-node-lab-worker"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.962762     236 kuberuntime_manager.go:2315] "Updating runtime config through cri with podcidr" CIDR="10.244.1.0/24"
+Nov 18 14:22:26 multi-node-lab-worker containerd[133]: time="2026-11-18T14:22:26.963760681Z" level=info msg="No cni config template is specified, wait for other system components to drop the config."
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.965025     236 kubelet_network.go:48] "Updating Pod CIDR" originalPodCIDR="" newPodCIDR="10.244.1.0/24"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.966525     236 transport.go:147] "Certificate rotation detected, shutting down client connections to start using new credentials"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.967298     236 reflector.go:664] "Warning: watch ended with error" reflector="k8s.io/client-go/informers/factory.go:178" type="*v1.Service" err="very short watch: k8s.io/client-go/informers/factory.go:178: Unexpected watch close - watch lasted less than a second and no items received"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.969550     236 reflector.go:664] "Warning: watch ended with error" reflector="k8s.io/client-go/informers/factory.go:178" type="*v1.PodCertificateRequest" err="very short watch: k8s.io/client-go/informers/factory.go:178: Unexpected watch close - watch lasted less than a second and no items received"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.969653     236 reflector.go:664] "Warning: watch ended with error" reflector="k8s.io/client-go/informers/factory.go:178" type="*v1.RuntimeClass" err="very short watch: k8s.io/client-go/informers/factory.go:178: Unexpected watch close - watch lasted less than a second and no items received"
+Nov 18 14:22:26 multi-node-lab-worker kubelet[236]: I1118 14:22:26.969715     236 reflector.go:664] "Warning: watch ended with error" reflector="k8s.io/client-go/informers/factory.go:178" type="*v1.CSIDriver" err="very short watch: k8s.io/client-go/informers/factory.go:178: Unexpected watch close - watch lasted less than a second and no items received"
+Nov 18 14:22:27 multi-node-lab-worker kubelet[236]: I1118 14:22:27.086846     236 apiserver.go:51] "Watching apiserver"
+Nov 18 14:22:27 multi-node-lab-worker kubelet[236]: I1118 14:22:27.156835     236 server.go:177] "Pod update broadcasted" podUID="ba31c2d9-900b-4931-b256-1fc040238159" type="ADDED"
+Nov 18 14:22:27 multi-node-lab-worker kubelet[236]: I1118 14:22:27.162864     236 reconciler_common.go:251] "operationExecutor.VerifyControllerAttachedVolume started for volume \"nri-plugin\" (UniqueName: \"kubernetes.io/host-path/ba31c2d9-900b-4931-b256-1fc040238159-nri-plugin\") pod \"kindnet-qlp6w\" (UID: \"ba31c2d9-900b-4931-b256-1fc040238159\") " pod="kube-system/kindnet-qlp6w"
+Nov 18 14:22:27 multi-node-lab-worker kubelet[236]: I1118 14:22:27.162953     236 reconciler_common.go:251] "operationExecutor.VerifyControllerAttachedVolume started for volume \"kube-api-access-5d4kd\" (UniqueName: \"kubernetes.io/projected/ba31c2d9-900b-4931-b256-1fc040238159-kube-api-access-5d4kd\") pod \"kindnet-qlp6w\" (UID: \"ba31c2d9-900b-4931-b256-1fc040238159\") " pod="kube-system/kindnet-qlp6w"
+Nov 18 14:22:27 multi-node-lab-worker kubelet[236]: I1118 14:22:27.162992     236 reconciler_common.go:251] "operationExecutor.VerifyControllerAttachedVolume started for volume \"cni-cfg\" (UniqueName: \"kubernetes.io/host-path/ba31c2d9-900b-4931-b256-1fc040238159-cni-cfg\") pod \"kindnet-qlp6w\" (UID: \"ba31c2d9-900b-4931-b256-1fc040238159\") " pod="kube-system/kindnet-qlp6w"
+Nov 18 14:22:27 multi-node-lab-worker kubelet[236]: I1118 14:22:27.163023     236 reconciler_common.go:251] "operationExecutor.VerifyControllerAttachedVolume started for volume \"xtables-lock\" (UniqueName: \"kubernetes.io/host-path/ba31c2d9-900b-4931-b256-1fc040238159-xtables-lock\") pod \"kindnet-qlp6w\" (UID: \"ba31c2d9-900b-4931-b256-1fc040238159\") " pod="kube-system/kindnet-qlp6w"
+Nov 18 14:22:27 multi-node-lab-worker kubelet[236]: I1118 14:22:27.163540     236 reconciler_common.go:251] "operationExecutor.VerifyControllerAttachedVolume started for volume \"lib-modules\" (UniqueName: \"kubernetes.io/host-path/ba31c2d9-900b-4931-b256-1fc040238159-lib-modules\") pod \"kindnet-qlp6w\" (UID: \"ba31c2d9-900b-4931-b256-1fc040238159\") " pod="kube-system/kindnet-qlp6w"
+Nov 18 14:22:27 multi-node-lab-worker kubelet[236]: I1118 14:22:27.181454     236 server.go:177] "Pod update broadcasted" podUID="bf89fb3d-a95e-485c-bad8-492fb2c7d9d3" type="ADDED"
+Nov 18 14:22:27 multi-node-lab-worker systemd[1]: Created slice kubelet-kubepods-burstable-podba31c2d9_900b_4931_b256_1fc040238159.slice - libcontainer container kubelet-kubepods-burstable-podba31c2d9_900b_4931_b256_1fc040238159.slice.
+Nov 18 14:22:27 multi-node-lab-worker kubelet[236]: I1118 14:22:27.269654     236 desired_state_of_world_populator.go:154] "Finished populating initial desired state of world"
+Nov 18 14:22:27 multi-node-lab-worker systemd[1]: Created slice kubelet-kubepods-besteffort-podbf89fb3d_a95e_485c_bad8_492fb2c7d9d3.slice - libcontainer container kubelet-kubepods-besteffort-podbf89fb3d_a95e_485c_bad8_492fb2c7d9d3.slice.
+Nov 18 14:22:27 multi-node-lab-worker kubelet[236]: I1118 14:22:27.365362     236 reconciler_common.go:251] "operationExecutor.VerifyControllerAttachedVolume started for volume \"kube-proxy\" (UniqueName: \"kubernetes.io/configmap/bf89fb3d-a95e-485c-bad8-492fb2c7d9d3-kube-proxy\") pod \"kube-proxy-qsmkp\" (UID: \"bf89fb3d-a95e-485c-bad8-492fb2c7d9d3\") " pod="kube-system/kube-proxy-qsmkp"
+Nov 18 14:22:27 multi-node-lab-worker kubelet[236]: I1118 14:22:27.365431     236 reconciler_common.go:251] "operationExecutor.VerifyControllerAttachedVolume started for volume \"xtables-lock\" (UniqueName: \"kubernetes.io/host-path/bf89fb3d-a95e-485c-bad8-492fb2c7d9d3-xtables-lock\") pod \"kube-proxy-qsmkp\" (UID: \"bf89fb3d-a95e-485c-bad8-492fb2c7d9d3\") " pod="kube-system/kube-proxy-qsmkp"
+Nov 18 14:22:27 multi-node-lab-worker kubelet[236]: I1118 14:22:27.365466     236 reconciler_common.go:251] "operationExecutor.VerifyControllerAttachedVolume started for volume \"lib-modules\" (UniqueName: \"kubernetes.io/host-path/bf89fb3d-a95e-485c-bad8-492fb2c7d9d3-lib-modules\") pod \"kube-proxy-qsmkp\" (UID: \"bf89fb3d-a95e-485c-bad8-492fb2c7d9d3\") " pod="kube-system/kube-proxy-qsmkp"
+Nov 18 14:22:27 multi-node-lab-worker kubelet[236]: I1118 14:22:27.365500     236 reconciler_common.go:251] "operationExecutor.VerifyControllerAttachedVolume started for volume \"kube-api-access-pgl85\" (UniqueName: \"kubernetes.io/projected/bf89fb3d-a95e-485c-bad8-492fb2c7d9d3-kube-api-access-pgl85\") pod \"kube-proxy-qsmkp\" (UID: \"bf89fb3d-a95e-485c-bad8-492fb2c7d9d3\") " pod="kube-system/kube-proxy-qsmkp"
+Nov 18 14:22:27 multi-node-lab-worker containerd[133]: time="2026-11-18T14:22:27.664382358Z" level=info msg="RunPodSandbox for name:\"kindnet-qlp6w\"  uid:\"ba31c2d9-900b-4931-b256-1fc040238159\"  namespace:\"kube-system\""
+Nov 18 14:22:28 multi-node-lab-worker containerd[133]: time="2026-11-18T14:22:28.764800779Z" level=info msg="RunPodSandbox for name:\"kube-proxy-qsmkp\"  uid:\"bf89fb3d-a95e-485c-bad8-492fb2c7d9d3\"  namespace:\"kube-system\""
+Nov 18 14:22:29 multi-node-lab-worker systemd[1]: var-lib-containerd-tmpmounts-containerd\x2dmount2849783181.mount: Deactivated successfully.
+Nov 18 14:22:30 multi-node-lab-worker systemd[1]: var-lib-containerd-tmpmounts-containerd\x2dmount906366103.mount: Deactivated successfully.
+Nov 18 14:22:30 multi-node-lab-worker containerd[133]: time="2026-11-18T14:22:30.249378639Z" level=info msg="connecting to shim 2b1f8811819c7d727b1b4f63425561bb8faa3a9f31f4e32b431b12fe4e14ffee" address="unix:///run/containerd/s/95d7e60c021958118f771933cee2e725f7253b325548bb9f446476bac83d71e1" namespace=k8s.io protocol=ttrpc version=3
+Nov 18 14:22:30 multi-node-lab-worker containerd[133]: time="2026-11-18T14:22:30.249429139Z" level=info msg="connecting to shim a8ef94a941e59d9ecbd594570dc7e223bdf9412c58f89fba26fe30a2e8b7e55d" address="unix:///run/containerd/s/ab55821f9d066923c30806db3e5d5d017fc2f86e32f5f72b7b47246c5a303bbf" namespace=k8s.io protocol=ttrpc version=3
+Nov 18 14:22:30 multi-node-lab-worker systemd[1]: Started cri-containerd-2b1f8811819c7d727b1b4f63425561bb8faa3a9f31f4e32b431b12fe4e14ffee.scope - libcontainer container 2b1f8811819c7d727b1b4f63425561bb8faa3a9f31f4e32b431b12fe4e14ffee.
+Nov 18 14:22:30 multi-node-lab-worker systemd[1]: Started cri-containerd-a8ef94a941e59d9ecbd594570dc7e223bdf9412c58f89fba26fe30a2e8b7e55d.scope - libcontainer container a8ef94a941e59d9ecbd594570dc7e223bdf9412c58f89fba26fe30a2e8b7e55d.
+Nov 18 14:22:30 multi-node-lab-worker containerd[133]: time="2026-11-18T14:22:30.859265583Z" level=info msg="RunPodSandbox for name:\"kube-proxy-qsmkp\"  uid:\"bf89fb3d-a95e-485c-bad8-492fb2c7d9d3\"  namespace:\"kube-system\" returns sandbox id \"2b1f8811819c7d727b1b4f63425561bb8faa3a9f31f4e32b431b12fe4e14ffee\""
+Nov 18 14:22:30 multi-node-lab-worker kubelet[236]: I1118 14:22:30.863486     236 server.go:177] "Pod update broadcasted" podUID="bf89fb3d-a95e-485c-bad8-492fb2c7d9d3" type="MODIFIED"
+Nov 18 14:22:30 multi-node-lab-worker containerd[133]: time="2026-11-18T14:22:30.878451384Z" level=info msg="RunPodSandbox for name:\"kindnet-qlp6w\"  uid:\"ba31c2d9-900b-4931-b256-1fc040238159\"  namespace:\"kube-system\" returns sandbox id \"a8ef94a941e59d9ecbd594570dc7e223bdf9412c58f89fba26fe30a2e8b7e55d\""
+Nov 18 14:22:30 multi-node-lab-worker kubelet[236]: I1118 14:22:30.895700     236 server.go:177] "Pod update broadcasted" podUID="ba31c2d9-900b-4931-b256-1fc040238159" type="MODIFIED"
+Nov 18 14:22:30 multi-node-lab-worker containerd[133]: time="2026-11-18T14:22:30.904370986Z" level=info msg="CreateContainer within sandbox \"2b1f8811819c7d727b1b4f63425561bb8faa3a9f31f4e32b431b12fe4e14ffee\" for container name:\"kube-proxy\""
+Nov 18 14:22:30 multi-node-lab-worker containerd[133]: time="2026-11-18T14:22:30.947779089Z" level=info msg="CreateContainer within sandbox \"a8ef94a941e59d9ecbd594570dc7e223bdf9412c58f89fba26fe30a2e8b7e55d\" for container name:\"kindnet-cni\""
+Nov 18 14:22:35 multi-node-lab-worker systemd[1]: var-lib-containerd-tmpmounts-containerd\x2dmount578629802.mount: Deactivated successfully.
+Nov 18 14:22:36 multi-node-lab-worker containerd[133]: time="2026-11-18T14:22:36.540493191Z" level=info msg="CreateContainer within sandbox \"2b1f8811819c7d727b1b4f63425561bb8faa3a9f31f4e32b431b12fe4e14ffee\" for name:\"kube-proxy\" returns container id \"cef56c093d2209e05b2a5a7a2a614ab07f405c7f6c65b081e9170a2110c2924b\""
+Nov 18 14:22:36 multi-node-lab-worker containerd[133]: time="2026-11-18T14:22:36.548763792Z" level=info msg="StartContainer for \"cef56c093d2209e05b2a5a7a2a614ab07f405c7f6c65b081e9170a2110c2924b\""
+Nov 18 14:22:36 multi-node-lab-worker containerd[133]: time="2026-11-18T14:22:36.604737996Z" level=info msg="connecting to shim cef56c093d2209e05b2a5a7a2a614ab07f405c7f6c65b081e9170a2110c2924b" address="unix:///run/containerd/s/95d7e60c021958118f771933cee2e725f7253b325548bb9f446476bac83d71e1" protocol=ttrpc version=3
+Nov 18 14:22:36 multi-node-lab-worker systemd[1]: Started cri-containerd-cef56c093d2209e05b2a5a7a2a614ab07f405c7f6c65b081e9170a2110c2924b.scope - libcontainer container cef56c093d2209e05b2a5a7a2a614ab07f405c7f6c65b081e9170a2110c2924b.
+Nov 18 14:22:37 multi-node-lab-worker containerd[133]: time="2026-11-18T14:22:37.834843684Z" level=info msg="StartContainer for \"cef56c093d2209e05b2a5a7a2a614ab07f405c7f6c65b081e9170a2110c2924b\" returns successfully"
+Nov 18 14:22:37 multi-node-lab-worker kubelet[236]: I1118 14:22:37.892310     236 server.go:177] "Pod update broadcasted" podUID="bf89fb3d-a95e-485c-bad8-492fb2c7d9d3" type="MODIFIED"
+Nov 18 14:22:40 multi-node-lab-worker systemd[1]: var-lib-containerd-tmpmounts-containerd\x2dmount3004773963.mount: Deactivated successfully.
+Nov 18 14:22:41 multi-node-lab-worker containerd[133]: time="2026-11-18T14:22:41.922762713Z" level=info msg="CreateContainer within sandbox \"a8ef94a941e59d9ecbd594570dc7e223bdf9412c58f89fba26fe30a2e8b7e55d\" for name:\"kindnet-cni\" returns container id \"7da978a8160342fb12d41f584999332c42c8def6fb40327a0041836ca10ea594\""
+Nov 18 14:22:41 multi-node-lab-worker containerd[133]: time="2026-11-18T14:22:41.925983313Z" level=info msg="StartContainer for \"7da978a8160342fb12d41f584999332c42c8def6fb40327a0041836ca10ea594\""
+Nov 18 14:22:41 multi-node-lab-worker containerd[133]: time="2026-11-18T14:22:41.939728113Z" level=info msg="connecting to shim 7da978a8160342fb12d41f584999332c42c8def6fb40327a0041836ca10ea594" address="unix:///run/containerd/s/ab55821f9d066923c30806db3e5d5d017fc2f86e32f5f72b7b47246c5a303bbf" protocol=ttrpc version=3
+Nov 18 14:22:42 multi-node-lab-worker systemd[1]: Started cri-containerd-7da978a8160342fb12d41f584999332c42c8def6fb40327a0041836ca10ea594.scope - libcontainer container 7da978a8160342fb12d41f584999332c42c8def6fb40327a0041836ca10ea594.
+Nov 18 14:22:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:22:42.426652098Z" level=info msg="StartContainer for \"7da978a8160342fb12d41f584999332c42c8def6fb40327a0041836ca10ea594\" returns successfully"
+Nov 18 14:22:42 multi-node-lab-worker kubelet[236]: I1118 14:22:42.446010     236 server.go:177] "Pod update broadcasted" podUID="ba31c2d9-900b-4931-b256-1fc040238159" type="MODIFIED"
+Nov 18 14:22:42 multi-node-lab-worker kubelet[236]: I1118 14:22:42.520770     236 pod_startup_latency_tracker.go:144] "Observed pod startup duration" pod="kube-system/kube-proxy-qsmkp" podStartSLOduration=16.520749695 podStartE2EDuration="16.520749695s" totalImagesPullingTime="0s" totalInitContainerRuntime="0s" isStatefulPod=true podCreationTimestamp="2026-11-18 14:22:26 +0000 UTC" imagePullSessionsCount=0 imagePullSessionsStartsCount=0 observedRunningTime="2026-11-18 14:22:38.0488578 +0000 UTC m=+12.719691301" watchObservedRunningTime="2026-11-18 14:22:42.520749695 +0000 UTC m=+17.191583196"
+Nov 18 14:22:52 multi-node-lab-worker containerd[133]: time="2026-11-18T14:22:52.570244903Z" level=error msg="failed to reload cni configuration after receiving fs change event(WRITE         \"/etc/cni/net.d/10-kindnet.conflist.temp\")" error="cni config load failed: no network config found in /etc/cni/net.d: cni plugin not initialized: failed to load cni config"
+Nov 18 14:22:52 multi-node-lab-worker kubelet[236]: I1118 14:22:52.613057     236 kubelet_node_status.go:431] "Fast updating node status as it just became ready"
+Nov 18 14:24:00 multi-node-lab-worker kubelet[236]: I1118 14:24:00.421607     236 server.go:177] "Pod update broadcasted" podUID="ba31c2d9-900b-4931-b256-1fc040238159" type="MODIFIED"
+Nov 18 14:24:00 multi-node-lab-worker kubelet[236]: I1118 14:24:00.446443     236 pod_startup_latency_tracker.go:144] "Observed pod startup duration" pod="kube-system/kindnet-qlp6w" podStartSLOduration=94.446258267 podStartE2EDuration="1m34.446258267s" totalImagesPullingTime="0s" totalInitContainerRuntime="0s" isStatefulPod=true podCreationTimestamp="2026-11-18 14:22:26 +0000 UTC" imagePullSessionsCount=0 imagePullSessionsStartsCount=0 observedRunningTime="2026-11-18 14:22:42.527172995 +0000 UTC m=+17.198006596" watchObservedRunningTime="2026-11-18 14:24:00.446258267 +0000 UTC m=+95.117091768"
+Nov 18 14:27:30 multi-node-lab-worker containerd[133]: time="2026-11-18T14:27:30.859584877Z" level=info msg="container event discarded" container=2b1f8811819c7d727b1b4f63425561bb8faa3a9f31f4e32b431b12fe4e14ffee type=CONTAINER_CREATED_EVENT
+Nov 18 14:27:30 multi-node-lab-worker containerd[133]: time="2026-11-18T14:27:30.871879676Z" level=info msg="container event discarded" container=2b1f8811819c7d727b1b4f63425561bb8faa3a9f31f4e32b431b12fe4e14ffee type=CONTAINER_STARTED_EVENT
+Nov 18 14:27:30 multi-node-lab-worker containerd[133]: time="2026-11-18T14:27:30.889680476Z" level=info msg="container event discarded" container=a8ef94a941e59d9ecbd594570dc7e223bdf9412c58f89fba26fe30a2e8b7e55d type=CONTAINER_CREATED_EVENT
+Nov 18 14:27:30 multi-node-lab-worker containerd[133]: time="2026-11-18T14:27:30.889785076Z" level=info msg="container event discarded" container=a8ef94a941e59d9ecbd594570dc7e223bdf9412c58f89fba26fe30a2e8b7e55d type=CONTAINER_STARTED_EVENT
+Nov 18 14:27:36 multi-node-lab-worker containerd[133]: time="2026-11-18T14:27:36.554908112Z" level=info msg="container event discarded" container=cef56c093d2209e05b2a5a7a2a614ab07f405c7f6c65b081e9170a2110c2924b type=CONTAINER_CREATED_EVENT
+Nov 18 14:27:37 multi-node-lab-worker containerd[133]: time="2026-11-18T14:27:37.793469294Z" level=info msg="container event discarded" container=cef56c093d2209e05b2a5a7a2a614ab07f405c7f6c65b081e9170a2110c2924b type=CONTAINER_STARTED_EVENT
+Nov 18 14:27:41 multi-node-lab-worker containerd[133]: time="2026-11-18T14:27:41.932233837Z" level=info msg="container event discarded" container=7da978a8160342fb12d41f584999332c42c8def6fb40327a0041836ca10ea594 type=CONTAINER_CREATED_EVENT
+Nov 18 14:27:42 multi-node-lab-worker containerd[133]: time="2026-11-18T14:27:42.436137130Z" level=info msg="container event discarded" container=7da978a8160342fb12d41f584999332c42c8def6fb40327a0041836ca10ea594 type=CONTAINER_STARTED_EVENT
+Nov 18 14:36:41 multi-node-lab-worker systemd[1]: Starting systemd-tmpfiles-clean.service - Cleanup of Temporary Directories...
+Nov 18 14:36:41 multi-node-lab-worker systemd-tmpfiles[766]: /usr/lib/tmpfiles.d/legacy.conf:14: Duplicate line for path "/run/lock", ignoring.
+Nov 18 14:36:41 multi-node-lab-worker systemd[1]: systemd-tmpfiles-clean.service: Deactivated successfully.
+Nov 18 14:36:41 multi-node-lab-worker systemd[1]: Finished systemd-tmpfiles-clean.service - Cleanup of Temporary Directories.
+Nov 18 14:38:59 multi-node-lab-worker kubelet[236]: I1118 14:38:59.678133     236 server.go:177] "Pod update broadcasted" podUID="df600073-4761-4f55-a937-87be0daa5428" type="ADDED"
+Nov 18 14:38:59 multi-node-lab-worker kubelet[236]: I1118 14:38:59.684391     236 reconciler_common.go:251] "operationExecutor.VerifyControllerAttachedVolume started for volume \"kube-api-access-jcjt7\" (UniqueName: \"kubernetes.io/projected/df600073-4761-4f55-a937-87be0daa5428-kube-api-access-jcjt7\") pod \"nginx-demo-79984b5976-vq5v5\" (UID: \"df600073-4761-4f55-a937-87be0daa5428\") " pod="default/nginx-demo-79984b5976-vq5v5"
+Nov 18 14:38:59 multi-node-lab-worker systemd[1]: Created slice kubelet-kubepods-besteffort-poddf600073_4761_4f55_a937_87be0daa5428.slice - libcontainer container kubelet-kubepods-besteffort-poddf600073_4761_4f55_a937_87be0daa5428.slice.
+Nov 18 14:39:00 multi-node-lab-worker containerd[133]: time="2026-11-18T14:39:00.031875911Z" level=info msg="RunPodSandbox for name:\"nginx-demo-79984b5976-vq5v5\"  uid:\"df600073-4761-4f55-a937-87be0daa5428\"  namespace:\"default\""
+Nov 18 14:39:00 multi-node-lab-worker containerd[133]: time="2026-11-18T14:39:00.131053212Z" level=info msg="connecting to shim bb386685cd89231cba53dc29e6292eb260cddef7d4ea60ea69f6bdc12220423d" address="unix:///run/containerd/s/2a67fabcb63265f19ad24b5fc2faa24470552a39f2903c97c65a78d46a1a42ce" namespace=k8s.io protocol=ttrpc version=3
+Nov 18 14:39:00 multi-node-lab-worker systemd[1]: Started cri-containerd-bb386685cd89231cba53dc29e6292eb260cddef7d4ea60ea69f6bdc12220423d.scope - libcontainer container bb386685cd89231cba53dc29e6292eb260cddef7d4ea60ea69f6bdc12220423d.
+Nov 18 14:39:00 multi-node-lab-worker containerd[133]: time="2026-11-18T14:39:00.335826613Z" level=info msg="RunPodSandbox for name:\"nginx-demo-79984b5976-vq5v5\"  uid:\"df600073-4761-4f55-a937-87be0daa5428\"  namespace:\"default\" returns sandbox id \"bb386685cd89231cba53dc29e6292eb260cddef7d4ea60ea69f6bdc12220423d\""
+Nov 18 14:39:00 multi-node-lab-worker kubelet[236]: I1118 14:39:00.342285     236 server.go:177] "Pod update broadcasted" podUID="df600073-4761-4f55-a937-87be0daa5428" type="MODIFIED"
+Nov 18 14:39:00 multi-node-lab-worker containerd[133]: time="2026-11-18T14:39:00.356518814Z" level=info msg="PullImage \"nginx:1.27\""
+Nov 18 14:39:20 multi-node-lab-worker systemd[1]: var-lib-containerd-tmpmounts-containerd\x2dmount1588309596.mount: Deactivated successfully.
+Nov 18 14:39:36 multi-node-lab-worker containerd[133]: time="2026-11-18T14:39:36.360484084Z" level=info msg="ImageCreate event name:\"docker.io/library/nginx:1.27\"  labels:{key:\"io.cri-containerd.image\"  value:\"managed\"}"
+Nov 18 14:39:36 multi-node-lab-worker containerd[133]: time="2026-11-18T14:39:36.364445784Z" level=info msg="stop pulling image docker.io/library/nginx:1.27: active requests=0, bytes read=72417833"
+Nov 18 14:39:36 multi-node-lab-worker containerd[133]: time="2026-11-18T14:39:36.370635184Z" level=info msg="ImageCreate event name:\"sha256:1e5f3c5b981a9f91ca91cf13ce87c2eedfc7a083f4f279552084dd08fc477512\"  labels:{key:\"io.cri-containerd.image\"  value:\"managed\"}"
+Nov 18 14:39:36 multi-node-lab-worker containerd[133]: time="2026-11-18T14:39:36.389698584Z" level=info msg="ImageCreate event name:\"docker.io/library/nginx@sha256:6784fb0834aa7dbbe12e3d7471e69c290df3e6ba810dc38b34ae33d3c1c05f7d\"  labels:{key:\"io.cri-containerd.image\"  value:\"managed\"}"
+Nov 18 14:39:36 multi-node-lab-worker containerd[133]: time="2026-11-18T14:39:36.397994484Z" level=info msg="Pulled image \"nginx:1.27\" with image id \"sha256:1e5f3c5b981a9f91ca91cf13ce87c2eedfc7a083f4f279552084dd08fc477512\", repo tag \"docker.io/library/nginx:1.27\", repo digest \"docker.io/library/nginx@sha256:6784fb0834aa7dbbe12e3d7471e69c290df3e6ba810dc38b34ae33d3c1c05f7d\", size \"72406859\" in 36.04134907s"
+Nov 18 14:39:36 multi-node-lab-worker containerd[133]: time="2026-11-18T14:39:36.398479784Z" level=info msg="PullImage \"nginx:1.27\" returns image reference \"sha256:1e5f3c5b981a9f91ca91cf13ce87c2eedfc7a083f4f279552084dd08fc477512\""
+Nov 18 14:39:36 multi-node-lab-worker containerd[133]: time="2026-11-18T14:39:36.417266385Z" level=info msg="CreateContainer within sandbox \"bb386685cd89231cba53dc29e6292eb260cddef7d4ea60ea69f6bdc12220423d\" for container name:\"nginx\""
+Nov 18 14:39:36 multi-node-lab-worker containerd[133]: time="2026-11-18T14:39:36.473440186Z" level=info msg="CreateContainer within sandbox \"bb386685cd89231cba53dc29e6292eb260cddef7d4ea60ea69f6bdc12220423d\" for name:\"nginx\" returns container id \"5fe10bccc7ef3c5ef2a540a118ebf6301a96a4ee5c334aef463c8d5785bd22ce\""
+Nov 18 14:39:36 multi-node-lab-worker containerd[133]: time="2026-11-18T14:39:36.482978086Z" level=info msg="StartContainer for \"5fe10bccc7ef3c5ef2a540a118ebf6301a96a4ee5c334aef463c8d5785bd22ce\""
+Nov 18 14:39:36 multi-node-lab-worker containerd[133]: time="2026-11-18T14:39:36.485764386Z" level=info msg="connecting to shim 5fe10bccc7ef3c5ef2a540a118ebf6301a96a4ee5c334aef463c8d5785bd22ce" address="unix:///run/containerd/s/2a67fabcb63265f19ad24b5fc2faa24470552a39f2903c97c65a78d46a1a42ce" protocol=ttrpc version=3
+Nov 18 14:39:36 multi-node-lab-worker systemd[1]: Started cri-containerd-5fe10bccc7ef3c5ef2a540a118ebf6301a96a4ee5c334aef463c8d5785bd22ce.scope - libcontainer container 5fe10bccc7ef3c5ef2a540a118ebf6301a96a4ee5c334aef463c8d5785bd22ce.
+Nov 18 14:39:36 multi-node-lab-worker containerd[133]: time="2026-11-18T14:39:36.754197291Z" level=info msg="StartContainer for \"5fe10bccc7ef3c5ef2a540a118ebf6301a96a4ee5c334aef463c8d5785bd22ce\" returns successfully"
+Nov 18 14:39:36 multi-node-lab-worker kubelet[236]: I1118 14:39:36.775124     236 server.go:177] "Pod update broadcasted" podUID="df600073-4761-4f55-a937-87be0daa5428" type="MODIFIED"
+Nov 18 14:39:36 multi-node-lab-worker kubelet[236]: I1118 14:39:36.816639     236 pod_startup_latency_tracker.go:144] "Observed pod startup duration" pod="default/nginx-demo-79984b5976-vq5v5" podStartSLOduration=1.768375421 podStartE2EDuration="37.816613492s" totalImagesPullingTime="36.048238071s" totalInitContainerRuntime="0s" isStatefulPod=false podCreationTimestamp="2026-11-18 14:38:59 +0000 UTC" imagePullSessionsCount=1 imagePullSessionsStartsCount=0 observedRunningTime="2026-11-18 14:39:36.816105592 +0000 UTC m=+1031.486939193" watchObservedRunningTime="2026-11-18 14:39:36.816613492 +0000 UTC m=+1031.487446993"
+Nov 18 14:40:38 multi-node-lab-worker kubelet[236]: I1118 14:40:38.274695     236 server.go:177] "Pod update broadcasted" podUID="2c49306b-9615-42d8-a118-174885dfb0f4" type="ADDED"
+Nov 18 14:40:38 multi-node-lab-worker systemd[1]: Created slice kubelet-kubepods-besteffort-pod2c49306b_9615_42d8_a118_174885dfb0f4.slice - libcontainer container kubelet-kubepods-besteffort-pod2c49306b_9615_42d8_a118_174885dfb0f4.slice.
+Nov 18 14:40:38 multi-node-lab-worker kubelet[236]: I1118 14:40:38.373028     236 reconciler_common.go:251] "operationExecutor.VerifyControllerAttachedVolume started for volume \"kube-api-access-6wd5t\" (UniqueName: \"kubernetes.io/projected/2c49306b-9615-42d8-a118-174885dfb0f4-kube-api-access-6wd5t\") pod \"nginx-demo-79984b5976-c66hh\" (UID: \"2c49306b-9615-42d8-a118-174885dfb0f4\") " pod="default/nginx-demo-79984b5976-c66hh"
+Nov 18 14:40:38 multi-node-lab-worker containerd[133]: time="2026-11-18T14:40:38.634779368Z" level=info msg="RunPodSandbox for name:\"nginx-demo-79984b5976-c66hh\"  uid:\"2c49306b-9615-42d8-a118-174885dfb0f4\"  namespace:\"default\""
+Nov 18 14:40:38 multi-node-lab-worker containerd[133]: time="2026-11-18T14:40:38.808656766Z" level=info msg="connecting to shim 2716513abd6c6dc4e2fcc7b8938e19711fb22159a1025cd2d8b8437403aa79b4" address="unix:///run/containerd/s/1e0214f629ec105158887fe4134fc391678e79d873823d2f61333ff33a17a656" namespace=k8s.io protocol=ttrpc version=3
+Nov 18 14:40:38 multi-node-lab-worker systemd[1]: Started cri-containerd-2716513abd6c6dc4e2fcc7b8938e19711fb22159a1025cd2d8b8437403aa79b4.scope - libcontainer container 2716513abd6c6dc4e2fcc7b8938e19711fb22159a1025cd2d8b8437403aa79b4.
+Nov 18 14:40:39 multi-node-lab-worker containerd[133]: time="2026-11-18T14:40:39.102578162Z" level=info msg="RunPodSandbox for name:\"nginx-demo-79984b5976-c66hh\"  uid:\"2c49306b-9615-42d8-a118-174885dfb0f4\"  namespace:\"default\" returns sandbox id \"2716513abd6c6dc4e2fcc7b8938e19711fb22159a1025cd2d8b8437403aa79b4\""
+Nov 18 14:40:39 multi-node-lab-worker kubelet[236]: I1118 14:40:39.105313     236 server.go:177] "Pod update broadcasted" podUID="2c49306b-9615-42d8-a118-174885dfb0f4" type="MODIFIED"
+Nov 18 14:40:39 multi-node-lab-worker containerd[133]: time="2026-11-18T14:40:39.122648062Z" level=info msg="CreateContainer within sandbox \"2716513abd6c6dc4e2fcc7b8938e19711fb22159a1025cd2d8b8437403aa79b4\" for container name:\"nginx\""
+Nov 18 14:40:39 multi-node-lab-worker containerd[133]: time="2026-11-18T14:40:39.187438161Z" level=info msg="CreateContainer within sandbox \"2716513abd6c6dc4e2fcc7b8938e19711fb22159a1025cd2d8b8437403aa79b4\" for name:\"nginx\" returns container id \"c4432525be63b689ff9091461db560c9181c892925b06f106735701fcfd8fda0\""
+Nov 18 14:40:39 multi-node-lab-worker containerd[133]: time="2026-11-18T14:40:39.197638861Z" level=info msg="StartContainer for \"c4432525be63b689ff9091461db560c9181c892925b06f106735701fcfd8fda0\""
+Nov 18 14:40:39 multi-node-lab-worker containerd[133]: time="2026-11-18T14:40:39.207313361Z" level=info msg="connecting to shim c4432525be63b689ff9091461db560c9181c892925b06f106735701fcfd8fda0" address="unix:///run/containerd/s/1e0214f629ec105158887fe4134fc391678e79d873823d2f61333ff33a17a656" protocol=ttrpc version=3
+Nov 18 14:40:39 multi-node-lab-worker systemd[1]: Started cri-containerd-c4432525be63b689ff9091461db560c9181c892925b06f106735701fcfd8fda0.scope - libcontainer container c4432525be63b689ff9091461db560c9181c892925b06f106735701fcfd8fda0.
+Nov 18 14:40:39 multi-node-lab-worker containerd[133]: time="2026-11-18T14:40:39.348892259Z" level=info msg="StartContainer for \"c4432525be63b689ff9091461db560c9181c892925b06f106735701fcfd8fda0\" returns successfully"
+Nov 18 14:40:39 multi-node-lab-worker kubelet[236]: I1118 14:40:39.358242     236 server.go:177] "Pod update broadcasted" podUID="2c49306b-9615-42d8-a118-174885dfb0f4" type="MODIFIED"
+Nov 18 14:44:00 multi-node-lab-worker containerd[133]: time="2026-11-18T14:44:00.335979733Z" level=info msg="container event discarded" container=bb386685cd89231cba53dc29e6292eb260cddef7d4ea60ea69f6bdc12220423d type=CONTAINER_CREATED_EVENT
+Nov 18 14:44:00 multi-node-lab-worker containerd[133]: time="2026-11-18T14:44:00.336302233Z" level=info msg="container event discarded" container=bb386685cd89231cba53dc29e6292eb260cddef7d4ea60ea69f6bdc12220423d type=CONTAINER_STARTED_EVENT
+Nov 18 14:44:36 multi-node-lab-worker containerd[133]: time="2026-11-18T14:44:36.483265676Z" level=info msg="container event discarded" container=5fe10bccc7ef3c5ef2a540a118ebf6301a96a4ee5c334aef463c8d5785bd22ce type=CONTAINER_CREATED_EVENT
+Nov 18 14:44:36 multi-node-lab-worker containerd[133]: time="2026-11-18T14:44:36.763082675Z" level=info msg="container event discarded" container=5fe10bccc7ef3c5ef2a540a118ebf6301a96a4ee5c334aef463c8d5785bd22ce type=CONTAINER_STARTED_EVENT
+Nov 18 14:45:39 multi-node-lab-worker containerd[133]: time="2026-11-18T14:45:39.112530050Z" level=info msg="container event discarded" container=2716513abd6c6dc4e2fcc7b8938e19711fb22159a1025cd2d8b8437403aa79b4 type=CONTAINER_CREATED_EVENT
+Nov 18 14:45:39 multi-node-lab-worker containerd[133]: time="2026-11-18T14:45:39.112878550Z" level=info msg="container event discarded" container=2716513abd6c6dc4e2fcc7b8938e19711fb22159a1025cd2d8b8437403aa79b4 type=CONTAINER_STARTED_EVENT
+Nov 18 14:45:39 multi-node-lab-worker containerd[133]: time="2026-11-18T14:45:39.198873451Z" level=info msg="container event discarded" container=c4432525be63b689ff9091461db560c9181c892925b06f106735701fcfd8fda0 type=CONTAINER_CREATED_EVENT
+Nov 18 14:45:39 multi-node-lab-worker containerd[133]: time="2026-11-18T14:45:39.357474854Z" level=info msg="container event discarded" container=c4432525be63b689ff9091461db560c9181c892925b06f106735701fcfd8fda0 type=CONTAINER_STARTED_EVENT

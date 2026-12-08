@@ -1,0 +1,29 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: configmap-env-demo
+  namespace: config-lab
+spec:
+  containers:
+  - name: app
+    image: busybox:1.36
+    command:
+    - sh
+    - -c
+    - "env | sort && sleep 3600"
+    env:
+    - name: PORT
+      valueFrom:
+        configMapKeyRef:
+          name: fleetrify-config-yaml
+          key: PORT
+    - name: NODE_ENV
+      valueFrom:
+        configMapKeyRef:
+          name: fleetrify-config-yaml
+          key: NODE_ENV
+    - name: LOG_LEVEL
+      valueFrom:
+        configMapKeyRef:
+          name: fleetrify-config-yaml
+          key: LOG_LEVEL

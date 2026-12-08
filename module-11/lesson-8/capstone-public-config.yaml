@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: capstone-public-config
+  namespace: security-capstone
+data:
+  APP_MODE: security-lab

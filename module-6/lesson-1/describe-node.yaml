@@ -1,0 +1,280 @@
+Name:               multi-node-lab-control-plane
+Roles:              control-plane
+Labels:             beta.kubernetes.io/arch=amd64
+                    beta.kubernetes.io/os=linux
+                    kubernetes.io/arch=amd64
+                    kubernetes.io/hostname=multi-node-lab-control-plane
+                    kubernetes.io/os=linux
+                    node-role.kubernetes.io/control-plane=
+                    node.kubernetes.io/exclude-from-external-load-balancers=
+Annotations:        node.alpha.kubernetes.io/ttl: 0
+                    volumes.kubernetes.io/controller-managed-attach-detach: true
+CreationTimestamp:  Wed, 18 Nov 2026 15:22:06 +0100
+Taints:             node-role.kubernetes.io/control-plane:NoSchedule
+Unschedulable:      false
+Lease:
+  HolderIdentity:  multi-node-lab-control-plane
+  AcquireTime:     <unset>
+  RenewTime:       Tue, 24 Nov 2026 00:21:36 +0100
+Conditions:
+  Type             Status  LastHeartbeatTime                 LastTransitionTime                Reason                       Message
+  ----             ------  -----------------                 ------------------                ------                       -------
+  MemoryPressure   False   Tue, 24 Nov 2026 00:19:38 +0100   Wed, 18 Nov 2026 15:22:02 +0100   KubeletHasSufficientMemory   kubelet has sufficient memory available
+  DiskPressure     False   Tue, 24 Nov 2026 00:19:38 +0100   Wed, 18 Nov 2026 15:22:02 +0100   KubeletHasNoDiskPressure     kubelet has no disk pressure
+  PIDPressure      False   Tue, 24 Nov 2026 00:19:38 +0100   Wed, 18 Nov 2026 15:22:02 +0100   KubeletHasSufficientPID      kubelet has sufficient PID available
+  Ready            True    Tue, 24 Nov 2026 00:19:38 +0100   Fri, 20 Nov 2026 06:31:22 +0100   KubeletReady                 kubelet is posting ready status
+Addresses:
+  InternalIP:  172.18.0.3
+  Hostname:    multi-node-lab-control-plane
+Capacity:
+  cpu:                4
+  ephemeral-storage:  1081101176832
+  hugepages-1Gi:      0
+  hugepages-2Mi:      0
+  memory:             8077904Ki
+  pods:               110
+Allocatable:
+  cpu:                4
+  ephemeral-storage:  1081101176832
+  hugepages-1Gi:      0
+  hugepages-2Mi:      0
+  memory:             8077904Ki
+  pods:               110
+System Info:
+  Machine ID:                 35a7c21ac7814ff88fa0e5cda6f81922
+  System UUID:                35a7c21ac7814ff88fa0e5cda6f81922
+  Boot ID:                    9a80e33c-1ba2-475c-96b1-bf49559674e4
+  Kernel Version:             6.18.54.1-microsoft-standard-WSL2
+  OS Image:                   Debian GNU/Linux 13 (trixie)
+  Operating System:           linux
+  Architecture:               amd64
+  Container Runtime Version:  containerd://2.3.4
+  Kubelet Version:            v1.37.0
+PodCIDR:                      10.244.0.0/24
+PodCIDRs:                     10.244.0.0/24
+ProviderID:                   kind://docker/multi-node-lab/multi-node-lab-control-plane
+Non-terminated Pods:          (8 in total)
+  Namespace                   Name                                                    CPU Requests  CPU Limits  Memory Requests  Memory Limits  Age
+  ---------                   ----                                                    ------------  ----------  ---------------  -------------  ---
+  kube-system                 coredns-559f6c778d-vwzfp                                100m (2%)     0 (0%)      70Mi (0%)        170Mi (2%)     5d8h
+  kube-system                 coredns-559f6c778d-x7fbh                                100m (2%)     0 (0%)      70Mi (0%)        170Mi (2%)     5d8h
+  kube-system                 etcd-multi-node-lab-control-plane                       100m (2%)     0 (0%)      100Mi (1%)       0 (0%)         24m
+  kube-system                 kindnet-f24gc                                           100m (2%)     0 (0%)      50Mi (0%)        0 (0%)         5d8h
+  kube-system                 kube-apiserver-multi-node-lab-control-plane             250m (6%)     0 (0%)      0 (0%)           0 (0%)         24m
+  kube-system                 kube-controller-manager-multi-node-lab-control-plane    200m (5%)     0 (0%)      0 (0%)           0 (0%)         5d8h
+  kube-system                 kube-proxy-bhk7f                                        0 (0%)        0 (0%)      0 (0%)           0 (0%)         4h16m
+  kube-system                 kube-scheduler-multi-node-lab-control-plane             100m (2%)     0 (0%)      0 (0%)           0 (0%)         5d8h
+Allocated resources:
+  (Total limits may be over 100 percent, i.e., overcommitted.)
+  Resource           Requests    Limits
+  --------           --------    ------
+  cpu                950m (23%)  0 (0%)
+  memory             290Mi (3%)  340Mi (4%)
+  ephemeral-storage  0 (0%)      0 (0%)
+  hugepages-1Gi      0 (0%)      0 (0%)
+  hugepages-2Mi      0 (0%)      0 (0%)
+
+
+Name:               multi-node-lab-worker
+Roles:              <none>
+Labels:             beta.kubernetes.io/arch=amd64
+                    beta.kubernetes.io/os=linux
+                    kubernetes.io/arch=amd64
+                    kubernetes.io/hostname=multi-node-lab-worker
+                    kubernetes.io/os=linux
+Annotations:        node.alpha.kubernetes.io/ttl: 0
+                    volumes.kubernetes.io/controller-managed-attach-detach: true
+CreationTimestamp:  Wed, 18 Nov 2026 15:22:26 +0100
+Taints:             <none>
+Unschedulable:      false
+Lease:
+  HolderIdentity:  multi-node-lab-worker
+  AcquireTime:     <unset>
+  RenewTime:       Tue, 24 Nov 2026 00:21:27 +0100
+Conditions:
+  Type             Status  LastHeartbeatTime                 LastTransitionTime                Reason                       Message
+  ----             ------  -----------------                 ------------------                ------                       -------
+  MemoryPressure   False   Tue, 24 Nov 2026 00:17:19 +0100   Wed, 18 Nov 2026 15:22:26 +0100   KubeletHasSufficientMemory   kubelet has sufficient memory available
+  DiskPressure     False   Tue, 24 Nov 2026 00:17:19 +0100   Wed, 18 Nov 2026 15:22:26 +0100   KubeletHasNoDiskPressure     kubelet has no disk pressure
+  PIDPressure      False   Tue, 24 Nov 2026 00:17:19 +0100   Wed, 18 Nov 2026 15:22:26 +0100   KubeletHasSufficientPID      kubelet has sufficient PID available
+  Ready            True    Tue, 24 Nov 2026 00:17:19 +0100   Fri, 20 Nov 2026 06:31:32 +0100   KubeletReady                 kubelet is posting ready status
+Addresses:
+  InternalIP:  172.18.0.4
+  Hostname:    multi-node-lab-worker
+Capacity:
+  cpu:                4
+  ephemeral-storage:  1081101176832
+  hugepages-1Gi:      0
+  hugepages-2Mi:      0
+  memory:             8077904Ki
+  pods:               110
+Allocatable:
+  cpu:                4
+  ephemeral-storage:  1081101176832
+  hugepages-1Gi:      0
+  hugepages-2Mi:      0
+  memory:             8077904Ki
+  pods:               110
+System Info:
+  Machine ID:                 8b846a37ea7a4bbe83fea7c5c1c0b1c8
+  System UUID:                8b846a37ea7a4bbe83fea7c5c1c0b1c8
+  Boot ID:                    9a80e33c-1ba2-475c-96b1-bf49559674e4
+  Kernel Version:             6.18.54.1-microsoft-standard-WSL2
+  OS Image:                   Debian GNU/Linux 13 (trixie)
+  Operating System:           linux
+  Architecture:               amd64
+  Container Runtime Version:  containerd://2.3.4
+  Kubelet Version:            v1.37.0
+PodCIDR:                      10.244.1.0/24
+PodCIDRs:                     10.244.1.0/24
+ProviderID:                   kind://docker/multi-node-lab/multi-node-lab-worker
+Non-terminated Pods:          (36 in total)
+  Namespace                   Name                                       CPU Requests  CPU Limits  Memory Requests  Memory Limits  Age
+  ---------                   ----                                       ------------  ----------  ---------------  -------------  ---
+  backend                     api-7c5b468964-z6dcw                       0 (0%)        0 (0%)      0 (0%)           0 (0%)         2d12h
+  blue-green-lab              fleetrify-blue-66ff6f9478-g5hvd            0 (0%)        0 (0%)      0 (0%)           0 (0%)         21h
+  blue-green-lab              fleetrify-green-7dc9544d84-5nxv8           0 (0%)        0 (0%)      0 (0%)           0 (0%)         21h
+  blue-green-lab              fleetrify-green-7dc9544d84-mvt9z           0 (0%)        0 (0%)      0 (0%)           0 (0%)         21h
+  configmap-lab               configmap-demo-78999c9f-l2jvf              0 (0%)        0 (0%)      0 (0%)           0 (0%)         2d10h
+  daemon-lab                  node-agent-85jcp                           50m (1%)      200m (5%)   64Mi (0%)        128Mi (1%)     24h
+  default                     nginx-demo-79984b5976-c66hh                0 (0%)        0 (0%)      0 (0%)           0 (0%)         5d8h
+  default                     nginx-demo-79984b5976-vq5v5                0 (0%)        0 (0%)      0 (0%)           0 (0%)         5d8h
+  development                 autoscaling-lab-56b677764c-62xh9           200m (5%)     500m (12%)  64Mi (0%)        128Mi (1%)     12h
+  dns-lab                     web-69c6f74b8b-8nm6b                       0 (0%)        0 (0%)      0 (0%)           0 (0%)         2d12h
+  fleetrify                   fleetrify-api-bdc8dc59d-n89f7              100m (2%)     500m (12%)  64Mi (0%)        128Mi (1%)     4h56m
+  fleetrify                   fleetrify-frontend-5cf6d9d664-kqvc4        50m (1%)      200m (5%)   64Mi (0%)        128Mi (1%)     4h50m
+  fleetrify                   mongodb-0                                  100m (2%)     0 (0%)      256Mi (3%)       0 (0%)         4h2m
+  fleetrify                   node-log-agent-rgvbv                       10m (0%)      100m (2%)   16Mi (0%)        64Mi (0%)      4h44m
+  ingress-lab                 backend-6cb94cb99c-zqrsm                   0 (0%)        0 (0%)      0 (0%)           0 (0%)         3d15h
+  ingress-lab                 frontend-5b954cccf7-7sbwx                  0 (0%)        0 (0%)      0 (0%)           0 (0%)         3d15h
+  kube-system                 kindnet-qlp6w                              100m (2%)     0 (0%)      50Mi (0%)        0 (0%)         5d8h
+  kube-system                 kube-proxy-jt6cv                           0 (0%)        0 (0%)      0 (0%)           0 (0%)         4h16m
+  local-path-storage          local-path-provisioner-54d6bbf559-m7zfp    0 (0%)        0 (0%)      0 (0%)           0 (0%)         4h16m
+  probes-lab                  nginx-probes-774c576458-6jbvn              0 (0%)        0 (0%)      0 (0%)           0 (0%)         30h
+  resource-lab                besteffort-pod                             0 (0%)        0 (0%)      0 (0%)           0 (0%)         31h
+  resource-lab                nginx-resource-demo-7dd4d9c6d4-nhv88       100m (2%)     500m (12%)  128Mi (1%)       256Mi (3%)     31h
+  rollback-lab                fleetrify-api-846fdf687-psl4l              0 (0%)        0 (0%)      0 (0%)           0 (0%)         22h
+  rollout-config-lab          fleetrify-api-6875fbb776-5frwc             100m (2%)     300m (7%)   64Mi (0%)        128Mi (1%)     22h
+  rollout-config-lab          fleetrify-api-6875fbb776-njpsq             100m (2%)     300m (7%)   64Mi (0%)        128Mi (1%)     22h
+  rollout-lab                 fleetrify-api-999987bdd-c5hst              100m (2%)     500m (12%)  128Mi (1%)       256Mi (3%)     23h
+  rollout-lab                 fleetrify-api-999987bdd-v97kk              100m (2%)     500m (12%)  128Mi (1%)       256Mi (3%)     23h
+  stateful-lab                identity-0                                 0 (0%)        0 (0%)      0 (0%)           0 (0%)         11h
+  stateful-lab                web-0                                      0 (0%)        0 (0%)      0 (0%)           0 (0%)         24h
+  stateful-lab                web-2                                      0 (0%)        0 (0%)      0 (0%)           0 (0%)         24h
+  traefik                     traefik-588ffcd847-qfn98                   0 (0%)        0 (0%)      0 (0%)           0 (0%)         3d15h
+  workloads-lab               blog-api-68d8656694-jtgrl                  100m (2%)     250m (6%)   64Mi (0%)        128Mi (1%)     4d11h
+  workloads-lab               blog-api-68d8656694-qhhhx                  100m (2%)     250m (6%)   64Mi (0%)        128Mi (1%)     4d11h
+  workloads-lab               logging-agent-vkrrl                        0 (0%)        0 (0%)      0 (0%)           0 (0%)         3d16h
+  yaml-lab                    nginx-development-5fcc4bc67d-qkdvf         100m (2%)     250m (6%)   64Mi (0%)        128Mi (1%)     4d12h
+  yaml-lab                    nginx-development-5fcc4bc67d-vpf7p         100m (2%)     250m (6%)   64Mi (0%)        128Mi (1%)     4d12h
+Allocated resources:
+  (Total limits may be over 100 percent, i.e., overcommitted.)
+  Resource           Requests      Limits
+  --------           --------      ------
+  cpu                1510m (37%)   4600m (114%)
+  memory             1346Mi (17%)  2112Mi (26%)
+  ephemeral-storage  0 (0%)        0 (0%)
+  hugepages-1Gi      0 (0%)        0 (0%)
+  hugepages-2Mi      0 (0%)        0 (0%)
+
+
+Name:               multi-node-lab-worker2
+Roles:              <none>
+Labels:             beta.kubernetes.io/arch=amd64
+                    beta.kubernetes.io/os=linux
+                    kubernetes.io/arch=amd64
+                    kubernetes.io/hostname=multi-node-lab-worker2
+                    kubernetes.io/os=linux
+Annotations:        node.alpha.kubernetes.io/ttl: 0
+                    volumes.kubernetes.io/controller-managed-attach-detach: true
+CreationTimestamp:  Wed, 18 Nov 2026 15:22:26 +0100
+Taints:             <none>
+Unschedulable:      false
+Lease:
+  HolderIdentity:  multi-node-lab-worker2
+  AcquireTime:     <unset>
+  RenewTime:       Tue, 24 Nov 2026 00:21:36 +0100
+Conditions:
+  Type             Status  LastHeartbeatTime                 LastTransitionTime                Reason                       Message
+  ----             ------  -----------------                 ------------------                ------                       -------
+  MemoryPressure   False   Tue, 24 Nov 2026 00:19:51 +0100   Wed, 18 Nov 2026 15:22:26 +0100   KubeletHasSufficientMemory   kubelet has sufficient memory available
+  DiskPressure     False   Tue, 24 Nov 2026 00:19:51 +0100   Wed, 18 Nov 2026 15:22:26 +0100   KubeletHasNoDiskPressure     kubelet has no disk pressure
+  PIDPressure      False   Tue, 24 Nov 2026 00:19:51 +0100   Wed, 18 Nov 2026 15:22:26 +0100   KubeletHasSufficientPID      kubelet has sufficient PID available
+  Ready            True    Tue, 24 Nov 2026 00:19:51 +0100   Fri, 20 Nov 2026 06:31:22 +0100   KubeletReady                 kubelet is posting ready status
+Addresses:
+  InternalIP:  172.18.0.2
+  Hostname:    multi-node-lab-worker2
+Capacity:
+  cpu:                4
+  ephemeral-storage:  1081101176832
+  hugepages-1Gi:      0
+  hugepages-2Mi:      0
+  memory:             8077904Ki
+  pods:               110
+Allocatable:
+  cpu:                4
+  ephemeral-storage:  1081101176832
+  hugepages-1Gi:      0
+  hugepages-2Mi:      0
+  memory:             8077904Ki
+  pods:               110
+System Info:
+  Machine ID:                 71f93ab97a7840fe95ce4cd93ae07892
+  System UUID:                71f93ab97a7840fe95ce4cd93ae07892
+  Boot ID:                    9a80e33c-1ba2-475c-96b1-bf49559674e4
+  Kernel Version:             6.18.54.1-microsoft-standard-WSL2
+  OS Image:                   Debian GNU/Linux 13 (trixie)
+  Operating System:           linux
+  Architecture:               amd64
+  Container Runtime Version:  containerd://2.3.4
+  Kubelet Version:            v1.37.0
+PodCIDR:                      10.244.2.0/24
+PodCIDRs:                     10.244.2.0/24
+ProviderID:                   kind://docker/multi-node-lab/multi-node-lab-worker2
+Non-terminated Pods:          (35 in total)
+  Namespace                   Name                                    CPU Requests  CPU Limits   Memory Requests  Memory Limits  Age
+  ---------                   ----                                    ------------  ----------   ---------------  -------------  ---
+  blue-green-lab              fleetrify-blue-66ff6f9478-lh22k         0 (0%)        0 (0%)       0 (0%)           0 (0%)         21h
+  blue-green-lab              fleetrify-blue-66ff6f9478-nph27         0 (0%)        0 (0%)       0 (0%)           0 (0%)         21h
+  blue-green-lab              fleetrify-green-7dc9544d84-tbssj        0 (0%)        0 (0%)       0 (0%)           0 (0%)         21h
+  configmap-lab               configmap-demo-78999c9f-xmbgf           0 (0%)        0 (0%)       0 (0%)           0 (0%)         2d10h
+  daemon-lab                  node-agent-cjrml                        50m (1%)      200m (5%)    64Mi (0%)        128Mi (1%)     24h
+  default                     nginx-demo-79984b5976-g6pmz             0 (0%)        0 (0%)       0 (0%)           0 (0%)         5d8h
+  default                     nginx-demo-79984b5976-g76p6             0 (0%)        0 (0%)       0 (0%)           0 (0%)         5d8h
+  development                 autoscaling-lab-56b677764c-lq6dv        200m (5%)     500m (12%)   64Mi (0%)        128Mi (1%)     12h
+  development                 blog-api-pod                            0 (0%)        0 (0%)       0 (0%)           0 (0%)         5d
+  dns-lab                     web-69c6f74b8b-2zz2v                    0 (0%)        0 (0%)       0 (0%)           0 (0%)         2d12h
+  dynamic-storage-lab         dynamic-storage-pod                     0 (0%)        0 (0%)       0 (0%)           0 (0%)         35h
+  fleetrify                   fleetrify-api-bdc8dc59d-4cgz5           100m (2%)     500m (12%)   64Mi (0%)        128Mi (1%)     4h56m
+  fleetrify                   fleetrify-frontend-5cf6d9d664-dqqw5     50m (1%)      200m (5%)    64Mi (0%)        128Mi (1%)     4h50m
+  fleetrify                   node-log-agent-cjmhg                    10m (0%)      100m (2%)    16Mi (0%)        64Mi (0%)      4h44m
+  ingress-lab                 backend-6cb94cb99c-tmcgp                0 (0%)        0 (0%)       0 (0%)           0 (0%)         3d15h
+  ingress-lab                 frontend-5b954cccf7-9wtx5               0 (0%)        0 (0%)       0 (0%)           0 (0%)         3d15h
+  kube-system                 kindnet-bv7x5                           100m (2%)     0 (0%)       50Mi (0%)        0 (0%)         5d8h
+  kube-system                 kube-proxy-784m2                        0 (0%)        0 (0%)       0 (0%)           0 (0%)         4h16m
+  networking-lab              backend                                 0 (0%)        0 (0%)       0 (0%)           0 (0%)         5m54s
+  networking-lab              frontend                                0 (0%)        0 (0%)       0 (0%)           0 (0%)         5m54s
+  probes-lab                  liveness-demo                           0 (0%)        0 (0%)       0 (0%)           0 (0%)         30h
+  probes-lab                  nginx-probes-774c576458-74q5d           0 (0%)        0 (0%)       0 (0%)           0 (0%)         30h
+  resource-lab                guaranteed-pod                          100m (2%)     100 (2500%)  128Mi (1%)       128Mi (1%)     31h
+  resource-lab                nginx-resource-demo-7dd4d9c6d4-6vp8t    100m (2%)     500m (12%)   128Mi (1%)       256Mi (3%)     31h
+  rollback-lab                fleetrify-api-846fdf687-q29qk           0 (0%)        0 (0%)       0 (0%)           0 (0%)         22h
+  rollback-lab                fleetrify-api-846fdf687-zth85           0 (0%)        0 (0%)       0 (0%)           0 (0%)         22h
+  rollout-config-lab          fleetrify-api-6875fbb776-khs59          100m (2%)     300m (7%)    64Mi (0%)        128Mi (1%)     22h
+  rollout-config-lab          fleetrify-api-6875fbb776-vwbwt          100m (2%)     300m (7%)    64Mi (0%)        128Mi (1%)     22h
+  rollout-lab                 fleetrify-api-999987bdd-zgmn4           100m (2%)     500m (12%)   128Mi (1%)       256Mi (3%)     23h
+  stateful-lab                identity-1                              0 (0%)        0 (0%)       0 (0%)           0 (0%)         11h
+  stateful-lab                identity-2                              0 (0%)        0 (0%)       0 (0%)           0 (0%)         11h
+  stateful-lab                web-1                                   0 (0%)        0 (0%)       0 (0%)           0 (0%)         24h
+  workloads-lab               blog-api-68d8656694-tjr6s               100m (2%)     250m (6%)    64Mi (0%)        128Mi (1%)     4d11h
+  workloads-lab               logging-agent-66mhm                     0 (0%)        0 (0%)       0 (0%)           0 (0%)         3d16h
+  yaml-lab                    nginx-development-5fcc4bc67d-87str      100m (2%)     250m (6%)    64Mi (0%)        128Mi (1%)     4d12h
+Allocated resources:
+  (Total limits may be over 100 percent, i.e., overcommitted.)
+  Resource           Requests     Limits
+  --------           --------     ------
+  cpu                1210m (30%)  103600m (2590%)
+  memory             962Mi (12%)  1728Mi (21%)
+  ephemeral-storage  0 (0%)       0 (0%)
+  hugepages-1Gi      0 (0%)       0 (0%)
+  hugepages-2Mi      0 (0%)       0 (0%)

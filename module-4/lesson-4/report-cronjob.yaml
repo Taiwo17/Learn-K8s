@@ -1,0 +1,28 @@
+apiVersion: batch/v1
+kind: CronJob
+
+metadata:
+  name: daily-report
+  namespace: workloads-lab
+
+spec:
+  schedule: "0 2 * * *" # Runs every day at 2 AM
+
+  concurrencyPolicy: Forbid
+
+  jobTemplate:
+    spec:
+      template:
+        spec:
+          restartPolicy: Never
+
+          containers:
+          - name: report-generator
+            image: busybox:1.36
+            command:
+            - sh
+            - -c
+            - |
+              echo "Generating daily report..."
+              date
+              echo "Report generation completed..."

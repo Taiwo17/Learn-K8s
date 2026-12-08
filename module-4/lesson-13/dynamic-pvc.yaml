@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: PersistentVolumeClaim
+
+metadata:
+  name: dynamic-storage-pvc
+  namespace: dynamic-storage-lab
+
+spec:
+  accessModes:
+  - ReadWriteOnce
+
+  storageClassName: local-path
+
+  resources:
+    requests:
+      storage: 1Gi

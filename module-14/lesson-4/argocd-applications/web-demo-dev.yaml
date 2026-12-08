@@ -1,0 +1,21 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: web-demo-dev
+  namespace: argocd
+spec:
+
+  project: default
+
+  source:
+    repoURL: https://github.com/Taiwo17/Kubernetes-Gitops-Lab.git
+    targetRevision: main
+    path: apps/web-demo/overlays/development
+
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: web-demo-dev 
+  
+  syncPolicy:
+    syncOptions:
+      - CreateNamespace=true

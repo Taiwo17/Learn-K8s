@@ -1,0 +1,72 @@
+{
+    "Volumes": [
+        {
+            "AvailabilityZoneId": "eun1-az3",
+            "Iops": 3000,
+            "Tags": [
+                {
+                    "Key": "Name",
+                    "Value": "ebs-storage-lab-dynamic-pvc-14fc7327-b425-4ec8-bb3b-70243211d35a"
+                },
+                {
+                    "Key": "kubernetes.io/created-for/pvc/namespace",
+                    "Value": "storage-aws-lab"
+                },
+                {
+                    "Key": "KubernetesCluster",
+                    "Value": "ebs-storage-lab"
+                },
+                {
+                    "Key": "CSIVolumeName",
+                    "Value": "pvc-14fc7327-b425-4ec8-bb3b-70243211d35a"
+                },
+                {
+                    "Key": "kubernetes.io/created-for/pv/name",
+                    "Value": "pvc-14fc7327-b425-4ec8-bb3b-70243211d35a"
+                },
+                {
+                    "Key": "ebs.csi.aws.com/cluster-name",
+                    "Value": "ebs-storage-lab"
+                },
+                {
+                    "Key": "kubernetes.io/cluster/ebs-storage-lab",
+                    "Value": "owned"
+                },
+                {
+                    "Key": "kubernetes.io/created-for/pvc/name",
+                    "Value": "app-data"
+                },
+                {
+                    "Key": "ebs.csi.aws.com/cluster",
+                    "Value": "true"
+                }
+            ],
+            "VolumeType": "gp3",
+            "MultiAttachEnabled": false,
+            "Throughput": 125,
+            "Operator": {
+                "Managed": false,
+                "HiddenByDefault": false
+            },
+            "VolumeId": "vol-04ff2a361a9e6e132",
+            "Size": 5,
+            "SnapshotId": "",
+            "AvailabilityZone": "eu-north-1c",
+            "State": "in-use",
+            "CreateTime": "2026-11-27T12:39:30.002000+00:00",
+            "Attachments": [
+                {
+                    "DeleteOnTermination": false,
+                    "EbsCardIndex": 0,
+                    "VolumeId": "vol-04ff2a361a9e6e132",
+                    "InstanceId": "i-014f5f99a0492b010",
+                    "Device": "/dev/xvdaa",
+                    "State": "attached",
+                    "AttachTime": "2026-11-27T12:49:50+00:00"
+                }
+            ],
+            "Encrypted": true,
+            "KmsKeyId": "arn:aws:kms:eu-north-1:824892928800:key/bb719bf0-7258-4aab-8e39-9f34856788ca"
+        }
+    ]
+}

@@ -1,0 +1,23 @@
+aws_region         = "eu-north-1"
+cluster_name       = "learning-eks"
+kubernetes_version = "1.37"
+
+# Replace with your own public IPv4 address and /32 prefix.
+admin_cidr = "105.113.89.63/32"
+
+vpc_cidr = "10.20.0.0/16"
+
+public_subnet_cidrs = [
+  "10.20.0.0/24",
+  "10.20.1.0/24"
+]
+
+private_subnet_cidrs = [
+  "10.20.16.0/20",
+  "10.20.32.0/20"
+]
+
+node_instance_types = ["t3.small"]
+node_desired_size   = 1
+node_min_size       = 1
+node_max_size       = 2

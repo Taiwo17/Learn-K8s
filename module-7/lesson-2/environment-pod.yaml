@@ -1,0 +1,18 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: environment-demo
+  namespace: config-lab
+spec:
+  containers:
+  - name: app
+    image: busybox:1.36
+    command:
+    - sh
+    - -c
+    - "echo PORT=$PORT; echo NODE_ENV=$NODE_ENV; sleep 3600"
+    env:
+    - name: PORT
+      value: "5000"
+    - name: NODE_ENV
+      value: "production"

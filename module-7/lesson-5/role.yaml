@@ -1,0 +1,10 @@
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  name: fleetrify-secret-reader
+  namespace: secret-lab
+rules:
+- apiGroups: [ "" ]
+  resources: [ "secrets" ]
+  resourceNames: [ "fleetrify-db-secret" ]
+  verbs: [ "get" ]

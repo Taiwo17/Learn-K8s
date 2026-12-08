@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  creationTimestamp: "2026-11-29T11:20:56Z"
+  name: config-reader
+  namespace: rbac-lab
+  resourceVersion: "359705"
+  uid: ab6a2518-d321-47fb-b9d9-9b66a9d2fa9d

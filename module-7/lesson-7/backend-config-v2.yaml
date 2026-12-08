@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: backend-config-v2
+  namespace: config-versioning-lab
+immutable: true
+data:
+  APP_MODE: production
+  LOG_LEVEL: warn
+  CONFIG_VERSION: v2

@@ -1,0 +1,13 @@
+Name:         allow-backend-to-database
+Namespace:    fleetrify
+Created on:   2026-11-24 17:27:15 +0100 WAT
+Labels:       <none>
+Annotations:  <none>
+Spec:
+  PodSelector:     app=database
+  Allowing ingress traffic:
+    To Port: 6379/TCP
+    From:
+      PodSelector: app=backend
+  Not affecting egress traffic
+  Policy Types: Ingress
